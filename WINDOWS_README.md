@@ -1,4 +1,4 @@
-# 🎉 **增强版 README.md（可直接复制）**
+# 🎉 **WINDOWS_README.md（可直接复制）**
 
 ```markdown
 # 雾凇拼音自动部署（Windows 版）
