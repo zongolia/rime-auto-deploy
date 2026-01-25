@@ -3,11 +3,6 @@
 ```markdown
 # 雾凇拼音自动部署（Windows 版）
 
-[![License](https://img.shields.io/github/license/你的用户名/rime-auto-deploy)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/你的用户名/rime-auto-deploy)](https://github.com/你的用户名/rime-auto-deploy/stargazers)
-[![Last Commit](https://img.shields.io/github/last-commit/你的用户名/rime-auto-deploy)](https://github.com/你的用户名/rime-auto-deploy)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)]()
-[![Ruby](https://img.shields.io/badge/Ruby-3.2%2B-red)]()
 
 ---
 
