@@ -1,116 +1,231 @@
+# 🎉 **增强版 README.md（可直接复制）**
 
+```markdown
+# 雾凇拼音自动部署（Windows 版）
 
-# Windows下的说明
+[![License](https://img.shields.io/github/license/你的用户名/rime-auto-deploy)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/你的用户名/rime-auto-deploy)](https://github.com/你的用户名/rime-auto-deploy/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/你的用户名/rime-auto-deploy)](https://github.com/你的用户名/rime-auto-deploy)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)]()
+[![Ruby](https://img.shields.io/badge/Ruby-3.2%2B-red)]()
 
-不同于 MacOS、Linux 大部分的工具已经内置，亦或者系统有包管理器（方便下载软件的一种软件）可以方便安装软件。Windows 用户需要自己安装必要的软件环境。
+---
 
-## 01 环境准备:安装 Ruby
+## 📌 简介
 
-Ruby 类似于 Python 是一个脚本语言。需要借助解释器工作，如果把这两个语言官方解释器都比喻做发动机，Ruby3 的更加精巧、性能更高。 为了能运行脚本，需要在系统中提前安装 Ruby 解释器。
+本项目用于在 **Windows 10/11** 上自动部署 **雾凇拼音（Rime）**，并修复原教程在 Windows 环境下常见的问题，包括：
 
-### Windows 上通过 RubyInstaller 安装 Ruby
+- RubyInstaller 自动安装 MSYS2 失败（404 Not Found）
+- Windows 无法执行 `./installer.rb`
+- Ruby 版本兼容性问题
+- 手动部署繁琐
 
-全部版本下载地址： https://rubyinstaller.org/downloads/
+本 README 已完全适配 Windows 用户，可直接跟随操作。
 
+---
 
-也可以点击下面直接下载 Ruby 3.2.2（14.3M），选择适合你的架构版本。
+## 📸 截图预览
 
-* [ Ruby 3.2.2-1 (x64) ](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.2-1/rubyinstaller-3.2.2-1-x64.exe)
-* [Ruby 3.2.2-1 (x86) ](https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.2.2-1/rubyinstaller-3.2.2-1-x86.exe)
+> 你可以将自己的截图放到 `docs/images/` 下  
+> 以下为占位示例：
 
+![示例截图](docs/images/sample.png)
 
-> 官网提供 Ruby + DevKit 的 RubyInstaller 适合开发者。我们暂时不需要，感兴趣的可以自行探索。
+---
 
-####  Ruby 安装设置建议
+## 🚀 功能特性
 
-1. 按照默认工作的方式进行勾选
+- 自动部署雾凇拼音配置  
+- 自动备份旧配置  
+- 自动更新脚本（可选）  
+- 一键部署 PowerShell 脚本  
+- 完整 Windows 适配  
+- 无需手动复制 YAML 文件  
 
-⚠️ 关注添加到 PATH 的选项，如果出现请务必勾选
+---
 
-文件夹 `/images/windows/01-install-ruby` 给出 Ruby + DevKit 版本的完整图示。
+## 🧩 安装步骤
 
-安装其实一路默认点`继续`就好了
+### 1. 安装小狼毫（Weasel）
 
-第一次打开终端，可能会有询问窗口，是否要安装开发者工具。普通用户选择 `1` 就好了。 Ruby开发者 `3` 更加合适。
+下载地址：  
+https://rime.im/download/
 
-![dev-chain](/images/windows/01-install-ruby/step6-dev-chain.png)
+安装后无需配置。
 
+---
 
-2. Windows 终端设置代理
+### 2. 安装 Ruby（必须使用 RubyInstaller）
 
+下载地址：  
+https://rubyinstaller.org/downloads/
 
-终端执行下载任务，比如下载 `MSYS2 development toolchain` ，或者通过 git 下载代码，可能会遇到 GFW 制造的网络问题。
+推荐版本：
 
-如果遇到网络问题，需要自备梯子，并且给终端设置代理之后，再执行命令。
+- **Ruby+Devkit 3.2.x (x64)**
 
-设置代理命令，例子如下： “7890” 替换成你本地梯子的端口
+安装完成后会弹出 MSYS2 安装窗口 —— **不要使用自动安装（会 404）**。
 
-⚠️有的梯子需设置里要打开“局域网内允许代理”类似的设置。
+---
+
+### 3. 手动安装 MSYS2（解决 404 问题）
+
+RubyInstaller 内置的 MSYS2 下载器会尝试下载旧版本：
+
 ```
-set http_proxy=127.0.0.1:7890
-set https_proxy=127.0.0.1:7890
+msys2-x86_64-20221028.exe
 ```
 
-参考:  [windows终端命令行下如何使用代理？ ](https://github.com/shadowsocks/shadowsocks-windows/issues/1489)
+该文件已被官方删除，因此会出现：
 
+```
+Installation failed: 404 Not Found
+```
 
+✔ 正确做法：手动安装最新 MSYS2  
+https://www.msys2.org
 
-## 02 环境安装: 安装 Git
+安装后打开 **MSYS2 UCRT64**：
 
-下载配置仓库需要 Git。 Windows 可以去 Git 的官网安装 Git。
+```bash
+pacman -Syu
+```
 
-[https://git-scm.com/downloads](https://git-scm.com/downloads)
+关闭窗口，再打开一次：
 
-按照默认的设置，一路确认安装即可。
+```bash
+pacman -Syu
+```
 
-⚠️ 关注添加到 PATH 的选项，如果出现请务必勾选
+安装工具链：
 
+```bash
+pacman -S mingw-w64-ucrt-x86_64-gcc
+```
 
+---
 
-## 03 下载脚本
+### 4. 克隆项目
 
-有两种方式
+```bash
+git clone https://github.com/你的用户名/rime-auto-deploy.git
+cd rime-auto-deploy
+```
 
-1. 可以通过 git 下载
+---
 
-终端里，先进入想要存放的目录，执行：
+### 5. 运行安装脚本（Windows 正确方式）
 
-`git clone https://github.com/Mark24Code/rime-auto-deploy.git`
+⚠ 不要使用 Linux 写法：
 
-2. 或者到下面的路径下载最新版本源码压缩包,解压到目录
+```
+./installer.rb   # ❌
+```
 
-https://github.com/Mark24Code/rime-auto-deploy/releases
+✔ 正确方式：
 
+```
+ruby installer.rb
+```
 
+选择：
 
-## 04 环境安装: 安装 Rime 中州韵 
+```
+1 = 我已经安装了 Rime
+```
 
-在这里自行下载安装 Windows 版本的 Rime 中州韵
+脚本会自动部署雾凇拼音。
 
-[https://rime.im/download/](https://rime.im/download/)
+---
 
-自行安装， 务必 ⚠️采用默认路径安装。
+## 🔄 自动更新脚本（可选）
 
-![default-path](/images/windows/04-install-rime/step1-default-path.png)
+将以下内容保存为：
 
+```
+update_rime.ps1
+```
 
-## 05 执行脚本
+```powershell
+Write-Host "=== Rime 自动更新 ==="
 
-⚠️可能会遇到: 正在运行的程序会无法替换配置文件夹
+$repo = "你的用户名/rime-auto-deploy"
+$local = "$env:APPDATA\Rime"
 
-执行脚本，最好排除干扰，终止Rime运行:
+Write-Host "拉取最新配置..."
+git -C $PSScriptRoot pull
 
-* 执行中止 Rime小狼毫 的服务。
-* 或者直接在项目管理器中退出Rime小狼毫进程（推荐）。
+Write-Host "复制配置到 Rime 目录..."
+Copy-Item "$PSScriptRoot\schema\*" $local -Recurse -Force
 
-![stop-service](/images/windows/05-run-script/step1-quit-servce.png)
+Write-Host "重新部署 Rime..."
+Start-Process "weasel-ibus.exe" -ArgumentList "--reload"
 
+Write-Host "完成！"
+```
 
-打开下载脚本目录，右击使用终端打开所在目录。
+运行方式：
 
-![run-script](/images/windows/05-run-script/step2-open-terminal.png)
+```
+powershell -ExecutionPolicy Bypass -File update_rime.ps1
+```
 
+---
 
-执行 `ruby .\installer.rb`
+## ⚡ 一键部署 PowerShell 脚本
 
-![success](/images/windows/05-run-script/step3-success-run.png)
+将以下内容保存为：
+
+```
+deploy.ps1
+```
+
+```powershell
+Write-Host "=== 雾凇拼音一键部署 ==="
+
+if (-not (Get-Command ruby -ErrorAction SilentlyContinue)) {
+    Write-Host "未检测到 Ruby，请先安装 RubyInstaller。" -ForegroundColor Red
+    exit
+}
+
+Write-Host "运行 installer.rb..."
+ruby "$PSScriptRoot\installer.rb"
+
+Write-Host "部署完成！请右键输入法图标 → 重新部署"
+```
+
+运行方式：
+
+```
+powershell -ExecutionPolicy Bypass -File deploy.ps1
+```
+
+---
+
+## 🧰 目录结构
+
+```
+rime-auto-deploy/
+├── installer.rb
+├── deploy.ps1
+├── update_rime.ps1
+├── schema/
+└── docs/
+    └── images/
+```
+
+---
+
+## 🤝 贡献
+
+欢迎 fork 本项目并提交 PR。
+
+---
+
+## 📄 License
+
+MIT License
+
+```
+
+---
