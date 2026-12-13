@@ -1,0 +1,5 @@
+patch:
+  schema_list:
+    - schema: rime_ice
+  script_translator/comment_format: []
+  translator/spelling_hints: true
