@@ -20,7 +20,7 @@ irm https://raw.githubusercontent.com/zongolia/rime-auto-deploy/my-skin-sync/one
 
 缺 git / 小狼毫时会尝试用 winget 自动安装；最后触发小狼毫重新部署。
 
-> Windows 小狼毫的皮肤走 `weasel.custom.yaml` 里的配色方案，不是 Linux fcitx5 的 `theme.conf + png` 目录，所以 147 个 fcitx5 主题不会搬到 Windows；个人配色方案、词库和固定词条都会同步。
+> Windows 小狼毫的皮肤走 `weasel.custom.yaml` 里的配色方案，不是 Linux fcitx5 的 `theme.conf + png` 目录，所以 主题皮肤不会搬到 Windows；个人配色方案、词库和固定词条都会同步。
 
 ## 为什么以后原作者更新不会冲掉我的词库和皮肤
 
@@ -31,7 +31,7 @@ irm https://raw.githubusercontent.com/zongolia/rime-auto-deploy/my-skin-sync/one
 | 上游雾凇配置 | Linux `~/.local/share/fcitx5/rime`<br>Windows `%APPDATA%\Rime` | `iDvel/rime-ice` | `git pull` |
 | 个人词库/皮肤/配置 | Linux `~/.local/share/fcitx5/rime-my`<br>Windows `%LOCALAPPDATA%\Rime-my` | `zongolia/rime-auto-deploy@my-skin-sync` | `git pull` |
 
-每次重跑同一条命令，会依次 pull 两边，再把个人层叠加到配置目录，并幂等补回 `rime_ice.dict.yaml` 的 `import_tables` 挂载行。因此：
+每次重跑同一条命令，会依次 pull 两边，再把个人扩展层叠加到配置目录，并幂等补回 `rime_ice.dict.yaml` 的 `import_tables` 挂载行。因此：
 
 - 上游雾凇更新了新词条、新 schema → 自动吃到；
 - 上游有可能重置 `rime_ice.dict.yaml` → 自动重新挂上我的 5 个词库；
@@ -45,13 +45,10 @@ irm https://raw.githubusercontent.com/zongolia/rime-auto-deploy/my-skin-sync/one
 - [install.sh](./install.sh)
 - [install.ps1](./install.ps1)
 
-## 个人层内容
+## 个人扩展层内容
 
-- `cn_dicts/medical_respiratory.dict.yaml`（呼吸内科 3,097 条）
-- `cn_dicts/medical_icd_yibao.dict.yaml`（医保 ICD-10 J00–J99，1,456 条）
-- `cn_dicts/medical_nuclear_lab.dict.yaml`（核医学/检验/影像/西药，2,720 条）
-- `cn_dicts/medical_clinical.dict.yaml`（医疗文书/通用临床，4,706 条）
-- `cn_dicts/sichuan_nanchong.dict.yaml`（南充本地词库）
+- `cn_dicts/custom_dict_1.dict.yaml` ~ `custom_dict_5.dict.yaml`（5 个自定义分类词库）
+- `cn_dicts/local_extra.dict.yaml`、`cn_dicts/local_extra_2.dict.yaml`（本地补充词库）
 - `my-skins/themes/`（147 个 fcitx5 皮肤，Linux）
 - `custom/*.yaml`（模糊拼音、皮肤、快捷键定制）
 - `my-skins/rime/custom_phrase.txt`（已脱敏固定词条）

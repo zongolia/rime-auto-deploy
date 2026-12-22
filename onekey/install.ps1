@@ -13,7 +13,7 @@ $Mine = 'https://github.com/zongolia/rime-auto-deploy.git'
 $Branch = 'my-skin-sync'
 $RimeDir = Join-Path $env:APPDATA 'Rime'
 $OverlayDir = Join-Path $env:LOCALAPPDATA 'Rime-my'
-$MyDicts = @('medical_respiratory', 'medical_icd_yibao', 'medical_nuclear_lab', 'medical_clinical', 'sichuan_nanchong')
+$MyDicts = @('custom_dict_1', 'custom_dict_2', 'custom_dict_3', 'custom_dict_4', 'custom_dict_5', 'local_extra', 'local_extra_2')
 
 function Say($msg) { Write-Host "`n==> $msg" -ForegroundColor Cyan }
 function Die($msg) { Write-Host "`n[ERROR] $msg" -ForegroundColor Red; exit 1 }
