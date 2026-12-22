@@ -104,7 +104,9 @@ rime_deployer --build "$RIME_DIR" >/dev/null 2>&1 || die "rime_deployer 编译�
 echo "编译完成"
 
 say "[6/6] 重启 fcitx5 并切回 rime"
-if [ -n "${XDG_RUNTIME_DIR:-}" ] || [ -n "${DISPLAY:-}" ] || [ -n "${WAYLAND_DISPLAY:-}" ]; then
+if [ "${ONEKEY_NO_RESTART:-0}" = "1" ]; then
+  echo "  ONEKEY_NO_RESTART=1，跳过重启"
+elif [ -n "${XDG_RUNTIME_DIR:-}" ] || [ -n "${DISPLAY:-}" ] || [ -n "${WAYLAND_DISPLAY:-}" ]; then
   export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
   export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=${XDG_RUNTIME_DIR}/bus}"
   pkill -u "$(id -un)" -x fcitx5 2>/dev/null || true
