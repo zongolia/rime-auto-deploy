@@ -1,7 +1,7 @@
-# 医疗文书/医生常用词汇/ICD-10疾病编码词库
-# 来源：搜狗词库 + 国家医保局《医疗保障疾病诊断分类与代码》ICD-10医保版2.0
+# 自定义分类词库
+# 来源：公开词库整理
 ---
-name: medical_clinical
+name: custom_dict_4
 version: "2026.12.22"
 sort: by_weight
 ...

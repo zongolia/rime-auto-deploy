@@ -1,7 +1,6 @@
-# 国家医保版ICD-10 J00-J99呼吸系统标准诊断名与编码
-# 来源：搜狗词库 + 国家医保局《医疗保障疾病诊断分类与代码》ICD-10医保版2.0
+# 来源：公开词库整理
 ---
-name: medical_icd_yibao
+name: custom_dict_2
 version: "2026.12.22"
 sort: by_weight
 ...
