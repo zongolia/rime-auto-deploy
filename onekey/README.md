@@ -40,6 +40,11 @@ irm https://raw.githubusercontent.com/zongolia/rime-auto-deploy/my-skin-sync/one
 
 **更新频率**：想更新时重跑同一条命令即可，也可挂系统定时任务每月跑一次。
 
+## 直接下载脚本
+
+- [install.sh](./install.sh)
+- [install.ps1](./install.ps1)
+
 ## 个人层内容
 
 - `cn_dicts/medical_respiratory.dict.yaml`（呼吸内科 3,097 条）
