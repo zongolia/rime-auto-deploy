@@ -1,0 +1,6955 @@
+# Rime dictionary
+# encoding: utf-8
+#
+#
+# https://github.com/iDvel/rime-ice
+# ------- 《通用规范汉字表》8105 字字表 -------
+#
+#
+# 使用的数据：https://zh.wiktionary.org/wiki/Appendix:%E6%B1%89%E8%AF%AD%E6%8B%BC%E9%9F%B3%E7%B4%A2%E5%BC%95/%E9%80%9A%E7%94%A8%E8%A7%84%E8%8C%83%E6%B1%89%E5%AD%97%E8%A1%A8
+# 使用的字频：[25亿字语料汉字字频表](https://faculty.blcu.edu.cn/xinghb/zh_CN/article/167473/content/1437.htm)
+#
+#
+# 这个数据、《现代汉语词典》、《现代汉语规范词典》之间的注音并不都相同，使用前请注意，参照《现汉》增加了一些原数据中没有的读音。
+#
+#
+# 注音：
+# 「nüe 虐」「lüe 略」使用「nve lve」的注音。
+# 「句、去、需、与」使用「ju qu xu yu」的注音。
+#
+#
+# 多音字的注音问题：
+# 对于没有注音的词汇，如 tencent.dict.yaml 词库，
+# Rime 按照方案中字表自动注音，多音字的权重比值大于 5:100 的就会参与注音。
+# 目前的解决方案，例如「的 de di」，手动注音 di，然后确保字表权重 de * 0.05 > di
+#              即手动注音所有发 di 音的词汇，只让 de 参与自动注音。
+#              对于「长 chang zhang」这样不易区分的，全部注音并用勤劳的双手完成校对。
+# 需要注音的字词设定在 others/script/rime/需要注音.txt
+---
+name: nanchong_city
+version: "2026-03-03"
+sort: by_weight
+...
+### 按需启用
+# 「这、那」的口语读音
+艾格	ai ge	1
+爱国村	ai guo cun	1
+艾家沟	ai jia gou	1
+矮桥	ai qiao	1
+矮桥村	ai qiao cun	1
+安德医院	an de yi yuan	1
+安福村	an fu cun	1
+安福镇	an fu zhen	1
+安固乡	an gu xiang	1
+安汉广场	an han guang chang	1
+安化乡	an hua xiang	1
+安家坝	an jia ba	1
+安家坝村	an jia ba cun	1
+安家沟	an jia gou	1
+安家梁	an jia liang	1
+安家坪	an jia ping	1
+安家湾	an jia wan	1
+安乐坝	an le ba	1
+安乐村	an le cun	1
+安乐乡	an le xiang	1
+安坪村	an ping cun	1
+安平镇	an ping zhen	1
+安全村	an quan cun	1
+安仁村	an ren cun	1
+安仁乡	an ren xiang	1
+鞍山村	an shan cun	1
+安踏体育	an ta ti yu	1
+安子沟	an zi gou	1
+鞍子沟	an zi gou	1
+鞍子岭村	an zi ling cun	1
+安子坪	an zi ping	1
+鞍子山	an zi shan	1
+安子山村	an zi shan cun	1
+鞍子山村	an zi shan cun	1
+敖家沟	ao jia gou	1
+奥康	ao kang	1
+奥斯汀小镇	ao si ting xiao zhen	1
+巴巴寺	ba ba si	1
+八德村	ba de cun	1
+坝底下	ba di xia	1
+八角村	ba jiao cun	1
+八角店村	ba jiao dian cun	1
+芭蕉沟	ba jiao gou	1
+八角井村	ba jiao jing cun	1
+八角楼	ba jiao lou	1
+八角楼村	ba jiao lou cun	1
+八角庙	ba jiao miao	1
+八角庙村	ba jiao miao cun	1
+八角亭村	ba jiao ting cun	1
+芭蕉湾	ba jiao wan	1
+八角乡	ba jiao xiang	1
+芭蕉乡	ba jiao xiang	1
+八角寨	ba jiao zhai	1
+八里湾	ba li wan	1
+芭茅村	ba mao cun	1
+八庙村	ba miao cun	1
+八庙梁	ba miao liang	1
+巴山村	ba shan cun	1
+八四三二	ba si san er	1
+八台山	ba tai shan	1
+巴岩村	ba yan cun	1
+八一村	ba yi cun	1
+白安村	bai an cun	1
+白堡村	bai bao cun	1
+百步街	bai bu jie	1
+百步街口	bai bu jie kou	1
+白草坪	bai cao ping	1
+百草坪村	bai cao ping cun	1
+白鸽村	bai ge cun	1
+白鸽湾	bai ge wan	1
+白鸽嘴	bai ge zui	1
+白果村	bai guo cun	1
+白果庙	bai guo miao	1
+白果坪	bai guo ping	1
+白果山	bai guo shan	1
+白果树村	bai guo shu cun	1
+白果湾	bai guo wan	1
+白果湾村	bai guo wan cun	1
+白鹤村	bai he cun	1
+白鹤观村	bai he guan cun	1
+白鹤林	bai he lin	1
+白鹤林村	bai he lin cun	1
+白鹤岭村	bai he ling cun	1
+白河桥	bai he qiao	1
+白鹤桥	bai he qiao	1
+白鹤桥村	bai he qiao cun	1
+白鹤山	bai he shan	1
+白鹤湾	bai he wan	1
+白鹤嘴村	bai he zui cun	1
+白虎村	bai hu cun	1
+白虎咀	bai hu ju	1
+白虎山	bai hu shan	1
+百花村	bai hua cun	1
+白桦山	bai hua shan	1
+百货铺	bai huo pu	1
+柏家村	bai jia cun	1
+百家店	bai jia dian	1
+白家沟	bai jia gou	1
+百家沟	bai jia gou	1
+百家沟村	bai jia gou cun	1
+白家梁	bai jia liang	1
+白家梁村	bai jia liang cun	1
+白家山村	bai jia shan cun	1
+白家湾	bai jia wan	1
+白家乡	bai jia xiang	1
+白家院	bai jia yuan	1
+柏江村	bai jiang cun	1
+白井	bai jing	1
+白井村	bai jing cun	1
+百乐	bai le	1
+百丽	bai li	1
+白龙	bai long	1
+白龙村	bai long cun	1
+白鹭宾馆	bai lu bin guan	1
+白马村	bai ma cun	1
+白马洞	bai ma dong	1
+白马沟	bai ma gou	1
+白马庙	bai ma miao	1
+白马庙村	bai ma miao cun	1
+白马寨	bai ma zhai	1
+白庙	bai miao	1
+白庙村	bai miao cun	1
+白庙子	bai miao zi	1
+白庙子村	bai miao zi cun	1
+柏木村	bai mu cun	1
+柏木沟	bai mu gou	1
+柏木山	bai mu shan	1
+柏坪乡	bai ping xiang	1
+白坡村	bai po cun	1
+白桥	bai qiao	1
+白桥村	bai qiao cun	1
+白沙坝	bai sha ba	1
+白沙村	bai sha cun	1
+白沙坎村	bai sha kan cun	1
+白山	bai shan	1
+柏山村	bai shan cun	1
+白山村	bai shan cun	1
+白山沟	bai shan gou	1
+白山沟村	bai shan gou cun	1
+白山寺	bai shan si	1
+白山子	bai shan zi	1
+白石包	bai shi bao	1
+白石岩	bai shi yan	1
+柏树村	bai shu cun	1
+柏树沟	bai shu gou	1
+柏树沟村	bai shu gou cun	1
+柏树林村	bai shu lin cun	1
+柏树岭	bai shu ling	1
+柏树坪村	bai shu ping cun	1
+柏树坡	bai shu po	1
+柏树山	bai shu shan	1
+柏树塘	bai shu tang	1
+柏树湾	bai shu wan	1
+柏树垭	bai shu ya	1
+柏树垭村	bai shu ya cun	1
+白水村	bai shui cun	1
+白水滩	bai shui tan	1
+白塔	bai ta	1
+白塔村	bai ta cun	1
+白塔大桥	bai ta da qiao	1
+白塔公园	bai ta gong yuan	1
+白塔路	bai ta lu	1
+白塔路口	bai ta lu kou	1
+白塔寺村	bai ta si cun	1
+白塔乡	bai ta xiang	1
+白土坝路	bai tu ba lu	1
+白土村	bai tu cun	1
+白土地	bai tu di	1
+白瓦房	bai wa fang	1
+白湾	bai wan	1
+白溪乡	bai xi xiang	1
+百姓鞋业	bai xing xie ye	1
+柏垭村	bai ya cun	1
+柏垭镇	bai ya zhen	1
+柏垭子	bai ya zi	1
+白岩	bai yan	1
+白岩村	bai yan cun	1
+白岩洞	bai yan dong	1
+白岩沟	bai yan gou	1
+白岩山	bai yan shan	1
+白岩头	bai yan tou	1
+白岩寨	bai yan zhai	1
+白杨	bai yang	1
+柏杨坝	bai yang ba	1
+白杨坝	bai yang ba	1
+柏杨村	bai yang cun	1
+白杨村	bai yang cun	1
+柏杨沟	bai yang gou	1
+白杨沟	bai yang gou	1
+柏杨坪	bai yang ping	1
+白羊坪	bai yang ping	1
+白羊桥村	bai yang qiao cun	1
+白羊山	bai yang shan	1
+白衣庵	bai yi an	1
+白衣庵村	bai yi an cun	1
+白衣村	bai yi cun	1
+白衣山	bai yi shan	1
+白鱼村	bai yu cun	1
+白玉乡	bai yu xiang	1
+白云村	bai yun cun	1
+白云寺	bai yun si	1
+白云寨	bai yun zhai	1
+板板桥	ban ban qiao	1
+半边街	ban bian jie	1
+半边山	ban bian shan	1
+半边山村	ban bian shan cun	1
+半边寺	ban bian si	1
+板凳村	ban deng cun	1
+板凳垭	ban deng ya	1
+板凳垭村	ban deng ya cun	1
+班家沟	ban jia gou	1
+半街村	ban jie cun	1
+半截沟	ban jie gou	1
+半截沟村	ban jie gou cun	1
+斑鸠湾	ban jiu wan	1
+半坡里	ban po li	1
+半坡子	ban po zi	1
+板墙村	ban qiang cun	1
+板桥	ban qiao	1
+板桥村	ban qiao cun	1
+板桥沟	ban qiao gou	1
+板桥沟村	ban qiao gou cun	1
+板桥河	ban qiao he	1
+板桥湾	ban qiao wan	1
+板桥乡	ban qiao xiang	1
+板桥子	ban qiao zi	1
+搬罾镇	ban zeng zhen	1
+斑竹村	ban zhu cun	1
+斑竹林	ban zhu lin	1
+斑竹林村	ban zhu lin cun	1
+斑竹山	ban zhu shan	1
+斑竹湾村	ban zhu wan cun	1
+斑竹乡	ban zhu xiang	1
+斑竹园	ban zhu yuan	1
+板子山	ban zi shan	1
+宝安村	bao an cun	1
+包包田	bao bao tian	1
+宝城村	bao cheng cun	1
+保城乡	bao cheng xiang	1
+宝定村	bao ding cun	1
+宝顶村	bao ding cun	1
+宝顶山	bao ding shan	1
+报恩寺	bao en si	1
+包儿梁	bao er liang	1
+宝峰村	bao feng cun	1
+宝丰寨	bao feng zhai	1
+包家坝	bao jia ba	1
+宝林山	bao lin shan	1
+宝马加油站	bao ma jia you zhan	1
+宝马镇	bao ma zhen	1
+保宁镇	bao ning zhen	1
+宝瓶村	bao ping cun	1
+保平桥	bao ping qiao	1
+保平镇	bao ping zhen	1
+保沙庙村	bao sha miao cun	1
+宝山村	bao shan cun	1
+宝胜路口	bao sheng lu kou	1
+宝塔村	bao ta cun	1
+宝台乡	bao tai xiang	1
+报喜鸟	bao xi niao	1
+报业大厦	bao ye da sha	1
+宝婴堂	bao ying tang	1
+宝玉山	bao yu shan	1
+宝藏村	bao zang cun	1
+宝珠村	bao zhu cun	1
+宝珠寺	bao zhu si	1
+北坝村	bei ba cun	1
+北斗坪	bei dou ping	1
+北斗坪村	bei dou ping cun	1
+北斗山	bei dou shan	1
+北斗山村	bei dou shan cun	1
+北斗巷口	bei dou xiang kou	1
+北湖宾馆	bei hu bin guan	1
+北湖公园	bei hu gong yuan	1
+北湖路	bei hu lu	1
+北湖路西段	bei hu lu xi duan	1
+北门坝	bei men ba	1
+北门村	bei men cun	1
+北门沟	bei men gou	1
+北门山	bei men shan	1
+北门乡	bei men xiang	1
+北庙山	bei miao shan	1
+碑坪村	bei ping cun	1
+北山寺	bei shan si	1
+北山湾	bei shan wan	1
+北台村	bei tai cun	1
+碑亭子村	bei ting zi cun	1
+北星街口	bei xing jie kou	1
+碑垭	bei ya	1
+碑垭村	bei ya cun	1
+碑垭合村	bei ya he cun	1
+碑垭口	bei ya kou	1
+碑垭乡	bei ya xiang	1
+北岩寺	bei yan si	1
+碑院镇	bei yuan zhen	1
+奔驰宾馆	ben chi bin guan	1
+本库	ben ku	1
+崩山村	beng shan cun	1
+彼岸村	bi an cun	1
+碧富园	bi fu yuan	1
+毕家沟	bi jia gou	1
+笔架山	bi jia shan	1
+笔架山村	bi jia shan cun	1
+毕家湾	bi jia wan	1
+碧龙乡	bi long xiang	1
+碧泉乡	bi quan xiang	1
+壁山村	bi shan cun	1
+碧山村	bi shan cun	1
+碧溪乡	bi xi xiang	1
+碧云村	bi yun cun	1
+篦子沟	bi zi gou	1
+扁担弯	bian dan wan	1
+变电所	bian dian suo	1
+滨河人家	bin he ren jia	1
+滨江北路一段	bin jiang bei lu yi duan	1
+滨江公园	bin jiang gong yuan	1
+滨江加油站	bin jiang jia you zhan	1
+滨江名城	bin jiang ming cheng	1
+滨江中路三段	bin jiang zhong lu san duan	1
+滨江中路四段	bin jiang zhong lu si duan	1
+兵马堂村	bing ma tang cun	1
+簸箕岩	bo ji yan	1
+博康大药房	bo kang da yao fang	1
+玻璃寺	bo li si	1
+柏林村	bo lin cun	1
+柏林山	bo lin shan	1
+柏林湾	bo lin wan	1
+柏林乡	bo lin xiang	1
+柏林子	bo lin zi	1
+博美装饰城	bo mei zhuang shi cheng	1
+波司登男装	bo si deng nan zhuang	1
+波特曼	bo te man	1
+擦耳岩	ca er yan	1
+擦耳镇	ca er zhen	1
+裁缝沟	cai feng gou	1
+菜根香	cai gen xiang	1
+菜河村	cai he cun	1
+蔡家坝	cai jia ba	1
+蔡家坝村	cai jia ba cun	1
+蔡家店	cai jia dian	1
+蔡家坟	cai jia fen	1
+蔡家沟	cai jia gou	1
+蔡家沟村	cai jia gou cun	1
+蔡家梁	cai jia liang	1
+蔡家岭	cai jia ling	1
+蔡家坪村	cai jia ping cun	1
+蔡家桥	cai jia qiao	1
+蔡家山	cai jia shan	1
+蔡家湾	cai jia wan	1
+蔡庙村	cai miao cun	1
+财神楼	cai shen lou	1
+财神庙	cai shen miao	1
+采芝林大药房	cai zhi lin da yao fang	1
+菜子沟	cai zi gou	1
+菜子沟村	cai zi gou cun	1
+仓房沟村	cang fang gou cun	1
+仓子沟	cang zi gou	1
+草庵村	cao an cun	1
+草坝场	cao ba chang	1
+草坝场村	cao ba chang cun	1
+曹家	cao jia	1
+曹家坝	cao jia ba	1
+曹家坝村	cao jia ba cun	1
+曹家店	cao jia dian	1
+曹家沟	cao jia gou	1
+曹家沟村	cao jia gou cun	1
+曹家咀	cao jia ju	1
+曹家庙村	cao jia miao cun	1
+曹家坪	cao jia ping	1
+曹家山村	cao jia shan cun	1
+曹家弯	cao jia wan	1
+曹家湾	cao jia wan	1
+曹家巷	cao jia xiang	1
+曹家垭	cao jia ya	1
+曹家院子	cao jia yuan zi	1
+曹家寨	cao jia zhai	1
+草坪村	cao ping cun	1
+曾家湾	ceng jia wan	1
+茶坊村	cha fang cun	1
+茶房乡	cha fang xiang	1
+茶花沟	cha hua gou	1
+岔路口	cha lu kou	1
+茶盘村	cha pan cun	1
+茶盘路	cha pan lu	1
+茶盘路口	cha pan lu kou	1
+茶盘乡	cha pan xiang	1
+茶坪村	cha ping cun	1
+插旗村	cha qi cun	1
+插旗山	cha qi shan	1
+插旗山村	cha qi shan cun	1
+茶亭乡	cha ting xiang	1
+茶言观色	cha yan guan se	1
+柴家沟	chai jia gou	1
+柴家湾	chai jia wan	1
+柴井乡	chai jing xiang	1
+禅林村	chan lin cun	1
+长安村	chang an cun	1
+长城路	chang cheng lu	1
+长城路口	chang cheng lu kou	1
+长春村	chang chun cun	1
+场底下	chang di xia	1
+长房子	chang fang zi	1
+长峰村	chang feng cun	1
+长干岭	chang gan ling	1
+长岗岭	chang gang ling	1
+长高山	chang gao shan	1
+场沟	chang gou	1
+长沟	chang gou	1
+场沟村	chang gou cun	1
+长沟村	chang gou cun	1
+长河村	chang he cun	1
+长虹村	chang hong cun	1
+常家桥	chang jia qiao	1
+常家湾	chang jia wan	1
+常家营村	chang jia ying cun	1
+常家院子	chang jia yuan zi	1
+长江汽修厂	chang jiang qi xiu chang	1
+长乐村	chang le cun	1
+长乐区	chang le qu	1
+长乐镇	chang le zhen	1
+长梁村	chang liang cun	1
+长梁乡	chang liang xiang	1
+长梁子	chang liang zi	1
+常林乡	chang lin xiang	1
+长林子	chang lin zi	1
+长岭	chang ling	1
+长岭村	chang ling cun	1
+长岭岗	chang ling gang	1
+长岭埂	chang ling geng	1
+长灵山	chang ling shan	1
+长流村	chang liu cun	1
+长流河	chang liu he	1
+常绿村	chang lv cun	1
+长坪村	chang ping cun	1
+长坪山	chang ping shan	1
+长平山	chang ping shan	1
+长坪镇	chang ping zhen	1
+长桥村	chang qiao cun	1
+长青村	chang qing cun	1
+长庆街口	chang qing jie kou	1
+长青寺	chang qing si	1
+长渠	chang qu	1
+长渠村	chang qu cun	1
+长渠沟	chang qu gou	1
+长胜村	chang sheng cun	1
+长生沟	chang sheng gou	1
+长生桥村	chang sheng qiao cun	1
+长石村	chang shi cun	1
+长石梯	chang shi ti	1
+长寿村	chang shou cun	1
+长寿路口	chang shou lu kou	1
+长寿堂大药房	chang shou tang da yao fang	1
+长滩村	chang tan cun	1
+长天沟	chang tian gou	1
+长田沟	chang tian gou	1
+长亭村	chang ting cun	1
+长岩洞	chang yan dong	1
+长远村	chang yuan cun	1
+长远井村	chang yuan jing cun	1
+长征路	chang zheng lu	1
+朝门村	chao men cun	1
+潮水坝	chao shui ba	1
+朝天子	chao tian zi	1
+朝阳沟	chao yang gou	1
+车龙乡	che long xiang	1
+车桥厂	che qiao chang	1
+陈店村	chen dian cun	1
+陈家坝	chen jia ba	1
+陈家坝村	chen jia ba cun	1
+陈家边	chen jia bian	1
+陈家场	chen jia chang	1
+陈家祠	chen jia ci	1
+陈家祠村	chen jia ci cun	1
+陈家祠堂	chen jia ci tang	1
+陈家店	chen jia dian	1
+陈家店村	chen jia dian cun	1
+陈家沟	chen jia gou	1
+陈家沟村	chen jia gou cun	1
+陈家河	chen jia he	1
+陈家河村	chen jia he cun	1
+陈家户	chen jia hu	1
+陈家咀	chen jia ju	1
+陈家咀村	chen jia ju cun	1
+陈家坎	chen jia kan	1
+陈家口	chen jia kou	1
+陈家梁	chen jia liang	1
+陈家梁村	chen jia liang cun	1
+陈家林	chen jia lin	1
+陈家岭	chen jia ling	1
+陈家岭村	chen jia ling cun	1
+陈家庙	chen jia miao	1
+陈家坪	chen jia ping	1
+陈家坪村	chen jia ping cun	1
+陈家坡	chen jia po	1
+陈家桥	chen jia qiao	1
+陈家桥村	chen jia qiao cun	1
+陈家山	chen jia shan	1
+陈家山边	chen jia shan bian	1
+陈家山村	chen jia shan cun	1
+陈家弯	chen jia wan	1
+陈家湾	chen jia wan	1
+陈家垭	chen jia ya	1
+陈家丫口	chen jia ya kou	1
+陈家岩	chen jia yan	1
+陈家寨	chen jia zhai	1
+陈家嘴	chen jia zui	1
+陈桥村	chen qiao cun	1
+陈寿路	chen shou lu	1
+陈寿中路	chen shou zhong lu	1
+陈寿中学	chen shou zhong xue	1
+晨钟	chen zhong	1
+晨钟村	chen zhong cun	1
+城东村	cheng dong cun	1
+城东加油站	cheng dong jia you zhan	1
+城隍岭	cheng huang ling	1
+城隍庙	cheng huang miao	1
+城隍垭	cheng huang ya	1
+程家坝	cheng jia ba	1
+成家沟	cheng jia gou	1
+程家沟	cheng jia gou	1
+程家湾	cheng jia wan	1
+城南村	cheng nan cun	1
+城南加油站	cheng nan jia you zhan	1
+成南路口	cheng nan lu kou	1
+城南镇政府	cheng nan zhen zheng fu	1
+城市宝宝	cheng shi bao bao	1
+城市之心	cheng shi zhi xin	1
+城西镇	cheng xi zhen	1
+崇庆村	chong qing cun	1
+重庆鱼庄	chong qing yu zhuang	1
+冲天山	chong tian shan	1
+初级山	chu ji shan	1
+川北大厦	chuan bei da sha	1
+川北建材市场	chuan bei jian cai shi chang	1
+川北凉粉	chuan bei liang fen	1
+川北医学院	chuan bei yi xue yuan	1
+川洞村	chuan dong cun	1
+川东子	chuan dong zi	1
+川江号子	chuan jiang hao zi	1
+川石	chuan shi	1
+川师北门	chuan shi bei men	1
+川石村	chuan shi cun	1
+穿石孔	chuan shi kong	1
+穿心村	chuan xin cun	1
+穿心店村	chuan xin dian cun	1
+川星村	chuan xing cun	1
+川主村	chuan zhu cun	1
+川主庙	chuan zhu miao	1
+川主庙村	chuan zhu miao cun	1
+川祖庙	chuan zu miao	1
+创新村	chuang xin cun	1
+吹角	chui jiao	1
+吹角村	chui jiao cun	1
+春风村	chun feng cun	1
+淳风村	chun feng cun	1
+春风玫瑰园	chun feng mei gui yuan	1
+春光超市	chun guang chao shi	1
+春光村	chun guang cun	1
+春晖村	chun hui cun	1
+春江路	chun jiang lu	1
+春江路口	chun jiang lu kou	1
+春江路一段	chun jiang lu yi duan	1
+刺巴毛	ci ba mao	1
+刺门	ci men	1
+祠堂坝	ci tang ba	1
+祠堂村	ci tang cun	1
+祠堂湾	ci tang wan	1
+慈云村	ci yun cun	1
+刺竹沟	ci zhu gou	1
+丛树村	cong shu cun	1
+翠堤小筑	cui di xiao zhu	1
+崔家坝	cui jia ba	1
+崔家沟	cui jia gou	1
+崔家坪	cui jia ping	1
+崔家湾	cui jia wan	1
+崔家垭	cui jia ya	1
+翠屏村	cui ping cun	1
+翠屏山	cui ping shan	1
+大坝村	da ba cun	1
+大坝口	da ba kou	1
+大坝里	da ba li	1
+大坝头	da ba tou	1
+大坝子	da ba zi	1
+大柏山	da bai shan	1
+大白山村	da bai shan cun	1
+大柏树	da bai shu	1
+大柏树村	da bai shu cun	1
+大包村	da bao cun	1
+大包梁	da bao liang	1
+大包山	da bao shan	1
+大碑村	da bei cun	1
+大北街	da bei jie	1
+大不同	da bu tong	1
+大仓坝	da cang ba	1
+大仓村	da cang cun	1
+大草坝	da cao ba	1
+大草坪	da cao ping	1
+大岔沟	da cha gou	1
+大长沟村	da chang gou cun	1
+大成寺	da cheng si	1
+大大山	da da shan	1
+大地坝	da di ba	1
+大地景秀	da di jing xiu	1
+大地弯	da di wan	1
+大地湾	da di wan	1
+大顶村	da ding cun	1
+大顶山	da ding shan	1
+大顶山村	da ding shan cun	1
+大洞	da dong	1
+大东村	da dong cun	1
+大洞村	da dong cun	1
+大洞沟	da dong gou	1
+大东山	da dong shan	1
+大洞山	da dong shan	1
+大房沟	da fang gou	1
+大方沟	da fang gou	1
+大房湾	da fang wan	1
+大坟坝	da fen ba	1
+大坟包	da fen bao	1
+大坟岭	da fen ling	1
+大坟山	da fen shan	1
+大坟头	da fen tou	1
+大风乡	da feng xiang	1
+大佛村	da fo cun	1
+大佛洞	da fo dong	1
+大佛寺	da fo si	1
+大佛岩	da fo yan	1
+达芙妮	da fu ni	1
+大富乡	da fu xiang	1
+大拱桥	da gong qiao	1
+大沟	da gou	1
+大沟村	da gou cun	1
+大沟里	da gou li	1
+大沟头	da gou tou	1
+大沟头村	da gou tou cun	1
+大沟湾	da gou wan	1
+打鼓村	da gu cun	1
+打鼓岭	da gu ling	1
+打鼓山	da gu shan	1
+打鼓山村	da gu shan cun	1
+大观村	da guan cun	1
+大观服务区	da guan fu wu qu	1
+大观山	da guan shan	1
+大观乡	da guan xiang	1
+大光明村	da guang ming cun	1
+大河坝	da he ba	1
+大河坎	da he kan	1
+大河溪	da he xi	1
+大河堰村	da he yan cun	1
+大河镇	da he zhen	1
+大红包	da hong bao	1
+大红村	da hong cun	1
+大红山	da hong shan	1
+大花场	da hua chang	1
+大华村	da hua cun	1
+大花园	da hua yuan	1
+大黄沟	da huang gou	1
+大尖包	da jian bao	1
+大尖山	da jian shan	1
+大匠包装	da jiang bao zhuang	1
+大金山	da jin shan	1
+大井坝	da jing ba	1
+大井村	da jing cun	1
+大井沟	da jing gou	1
+大奎山	da kui shan	1
+大岚山村	da lan shan cun	1
+大李沟	da li gou	1
+大李沟村	da li gou cun	1
+大立山	da li shan	1
+大梁包	da liang bao	1
+大梁村	da liang cun	1
+大梁坡	da liang po	1
+大梁山	da liang shan	1
+大梁子	da liang zi	1
+大林山	da lin shan	1
+大林乡	da lin xiang	1
+大灵山村	da ling shan cun	1
+大刘沟	da liu gou	1
+大刘寨	da liu zhai	1
+大龙山	da long shan	1
+大楼村	da lou cun	1
+大锣村	da luo cun	1
+大锣山	da luo shan	1
+大罗乡	da luo xiang	1
+大马坪	da ma ping	1
+大毛坪	da mao ping	1
+大茅坪	da mao ping	1
+大茅坪村	da mao ping cun	1
+大茅山	da mao shan	1
+大门村	da men cun	1
+大庙场	da miao chang	1
+大庙村	da miao cun	1
+大庙山	da miao shan	1
+大庙乡	da miao xiang	1
+大明村	da ming cun	1
+大磨村	da mo cun	1
+大磨沟	da mo gou	1
+大木桥	da mu qiao	1
+大木桥村	da mu qiao cun	1
+大木垭	da mu ya	1
+大泥村	da ni cun	1
+大碾坊	da nian fang	1
+大盘沟	da pan gou	1
+大鹏山	da peng shan	1
+大坪	da ping	1
+大坪店	da ping dian	1
+大坪梁	da ping liang	1
+大坪山	da ping shan	1
+大屏山	da ping shan	1
+大平山	da ping shan	1
+大坪山村	da ping shan cun	1
+大坪镇	da ping zhen	1
+大坡梁	da po liang	1
+大坡山	da po shan	1
+大旗山	da qi shan	1
+大旗山村	da qi shan cun	1
+大桥	da qiao	1
+大桥坝	da qiao ba	1
+大桥村	da qiao cun	1
+大桥河	da qiao he	1
+大桥镇	da qiao zhen	1
+大清沟	da qing gou	1
+大青沟村	da qing gou cun	1
+大庆乡	da qing xiang	1
+大清子	da qing zi	1
+大全镇	da quan zhen	1
+打雀山	da que shan	1
+大桑树	da sang shu	1
+大沙坝	da sha ba	1
+大山	da shan	1
+大山包	da shan bao	1
+大山村	da shan cun	1
+大山顶	da shan ding	1
+大山沟	da shan gou	1
+大山梁	da shan liang	1
+大山梁子	da shan liang zi	1
+大山坪	da shan ping	1
+大山坡	da shan po	1
+大山上	da shan shang	1
+大山湾	da shan wan	1
+大山岩	da shan yan	1
+大山寨	da shan zhai	1
+大深沟	da shen gou	1
+大生桥	da sheng qiao	1
+大石坝村	da shi ba cun	1
+大石板	da shi ban	1
+大石板村	da shi ban cun	1
+大石堡	da shi bao	1
+大石壁	da shi bi	1
+打石厂	da shi chang	1
+大石村	da shi cun	1
+大石沟	da shi gou	1
+大石沟村	da shi gou cun	1
+大世界家具城	da shi jie jia ju cheng	1
+大石坎	da shi kan	1
+大石坎村	da shi kan cun	1
+大石口	da shi kou	1
+打石岭	da shi ling	1
+大石庙	da shi miao	1
+大石庙村	da shi miao cun	1
+大石坪	da shi ping	1
+大石桥	da shi qiao	1
+大石桥村	da shi qiao cun	1
+大石山	da shi shan	1
+大石头村	da shi tou cun	1
+大石湾	da shi wan	1
+大石湾村	da shi wan cun	1
+大石岩	da shi yan	1
+大狮子	da shi zi	1
+大书村	da shu cun	1
+大树村	da shu cun	1
+大树沟	da shu gou	1
+大树乡	da shu xiang	1
+大树垭	da shu ya	1
+大树垭村	da shu ya cun	1
+大水坝	da shui ba	1
+大水村	da shui cun	1
+大水塘	da shui tang	1
+大塘沟	da tang gou	1
+大田坝	da tian ba	1
+大田坝村	da tian ba cun	1
+大田村	da tian cun	1
+大天沟	da tian gou	1
+大田沟	da tian gou	1
+大田弯	da tian wan	1
+大田湾	da tian wan	1
+大田岩	da tian yan	1
+打铁沟	da tie gou	1
+打铁铺	da tie pu	1
+打铁垭	da tie ya	1
+大同村	da tong cun	1
+大通寺	da tong si	1
+大通镇	da tong zhen	1
+大塆	da wan	1
+大弯	da wan	1
+大湾	da wan	1
+大湾村	da wan cun	1
+大湾丘	da wan qiu	1
+大弯头	da wan tou	1
+大湾头	da wan tou	1
+大王加油站	da wang jia you zhan	1
+大王庙	da wang miao	1
+大王镇	da wang zhen	1
+大窝山	da wo shan	1
+大窝头	da wo tou	1
+大屋村	da wu cun	1
+大屋沟	da wu gou	1
+大屋基	da wu ji	1
+大屋脊	da wu ji	1
+大屋基村	da wu ji cun	1
+大屋坪	da wu ping	1
+大西门	da xi men	1
+大兴村	da xing cun	1
+大兴乡	da xing xiang	1
+大兴寨	da xing zhai	1
+大垭	da ya	1
+大垭村	da ya cun	1
+大垭口	da ya kou	1
+大牙口	da ya kou	1
+大垭口村	da ya kou cun	1
+大垭山	da ya shan	1
+大垭乡	da ya xiang	1
+大堰坝	da yan ba	1
+大堰村	da yan cun	1
+大岩村	da yan cun	1
+大堰沟村	da yan gou cun	1
+大堰坎	da yan kan	1
+大堰口	da yan kou	1
+大岩山	da yan shan	1
+大雁山	da yan shan	1
+大堰乡	da yan xiang	1
+大阳山	da yang shan	1
+大仪村	da yi cun	1
+大仪镇	da yi zhen	1
+大银包	da yin bao	1
+大寅镇	da yin zhen	1
+大营	da ying	1
+大营村	da ying cun	1
+大营寨	da ying zhai	1
+大游村	da you cun	1
+打油湾	da you wan	1
+大玉村	da yu cun	1
+打渔人家	da yu ren jia	1
+大鱼塘	da yu tang	1
+大鱼塘村	da yu tang cun	1
+大院坝	da yuan ba	1
+大圆山	da yuan shan	1
+大院子	da yuan zi	1
+大云寺村	da yun si cun	1
+大寨门	da zhai men	1
+大寨子	da zhai zi	1
+大张湾	da zhang wan	1
+大中坝	da zhong ba	1
+大众村	da zhong cun	1
+大子沟	da zi gou	1
+大字山	da zi shan	1
+大嘴村	da zui cun	1
+带河乡	dai he xiang	1
+代家坝	dai jia ba	1
+戴家坝	dai jia ba	1
+戴家店	dai jia dian	1
+代家沟	dai jia gou	1
+戴家沟	dai jia gou	1
+戴家梁	dai jia liang	1
+戴家坪村	dai jia ping cun	1
+代家湾	dai jia wan	1
+戴家湾	dai jia wan	1
+戴家寨	dai jia zhai	1
+岱林乡	dai lin xiang	1
+带天山	dai tian shan	1
+代销店	dai xiao dian	1
+党家坝	dang jia ba	1
+党家沟	dang jia gou	1
+党家坪	dang jia ping	1
+党家湾	dang jia wan	1
+刀背梁	dao bei liang	1
+道河沟	dao he gou	1
+倒虹村	dao hong cun	1
+道角湾	dao jiao wan	1
+倒开门	dao kai men	1
+道林村	dao lin cun	1
+倒马沟	dao ma gou	1
+倒马坎	dao ma kan	1
+倒马坎村	dao ma kan cun	1
+道坪村	dao ping cun	1
+倒石桥	dao shi qiao	1
+倒湾	dao wan	1
+稻香路	dao xiang lu	1
+道子坪	dao zi ping	1
+德尔地板	de er di ban	1
+德阳村	de yang cun	1
+灯草村	deng cao cun	1
+登高山	deng gao shan	1
+邓家	deng jia	1
+邓家坝	deng jia ba	1
+邓家坝村	deng jia ba cun	1
+邓家包	deng jia bao	1
+邓家祠堂	deng jia ci tang	1
+邓家店	deng jia dian	1
+邓家沟	deng jia gou	1
+邓家沟村	deng jia gou cun	1
+邓家河	deng jia he	1
+邓家河村	deng jia he cun	1
+邓家咀	deng jia ju	1
+邓家口	deng jia kou	1
+邓家梁	deng jia liang	1
+邓家庙村	deng jia miao cun	1
+邓家坪	deng jia ping	1
+邓家坡	deng jia po	1
+邓家山	deng jia shan	1
+邓家弯	deng jia wan	1
+邓家湾	deng jia wan	1
+邓家岩	deng jia yan	1
+灯笼村	deng long cun	1
+灯笼石	deng long shi	1
+灯塔村	deng ta cun	1
+灯塔乡	deng ta xiang	1
+灯台村	deng tai cun	1
+灯台山	deng tai shan	1
+灯台乡	deng tai xiang	1
+灯盏窝	deng zhan wo	1
+第二人民医院	di er ren min yi yuan	1
+滴水村	di shui cun	1
+滴水岩	di shui yan	1
+滴水岩村	di shui yan cun	1
+底下沟	di xia gou	1
+底下弯	di xia wan	1
+迪信通手机连锁	di xin tong shou ji lian suo	1
+地藏寺	di zang si	1
+地中海蓝	di zhong hai lan	1
+靛池沟村	dian chi gou cun	1
+电光村	dian guang cun	1
+电信广场	dian xin guang chang	1
+店垭乡	dian ya xiang	1
+店子	dian zi	1
+店子村	dian zi cun	1
+店子湾	dian zi wan	1
+刁家湾	diao jia wan	1
+吊脚楼村	diao jiao lou cun	1
+吊马坝村	diao ma ba cun	1
+吊索湾	diao suo wan	1
+钓鱼村	diao yu cun	1
+顶级咖啡	ding ji ka fei	1
+丁家坝	ding jia ba	1
+丁家沟	ding jia gou	1
+丁家咀	ding jia ju	1
+丁家庙	ding jia miao	1
+丁家山	ding jia shan	1
+丁家湾	ding jia wan	1
+顶山村	ding shan cun	1
+定水镇	ding shui zhen	1
+定顺村	ding shun cun	1
+丁月玉兔王	ding yue yu tu wang	1
+顶子村	ding zi cun	1
+丁子桥	ding zi qiao	1
+丁字桥村	ding zi qiao cun	1
+丁字桥镇	ding zi qiao zhen	1
+顶子山	ding zi shan	1
+东庵村	dong an cun	1
+东坝镇	dong ba zhen	1
+东北村	dong bei cun	1
+东北店	dong bei dian	1
+东岱乡	dong dai xiang	1
+东方大道	dong fang da dao	1
+东方电脑学校	dong fang dian nao xue xiao	1
+东方花园	dong fang hua yuan	1
+东方花园酒店	dong fang hua yuan jiu dian	1
+东方龙宾馆	dong fang long bin guan	1
+东方旗舰	dong fang qi jian	1
+东方伊甸园	dong fang yi dian yuan	1
+东方医院	dong fang yi yuan	1
+东方幼儿园	dong fang you er yuan	1
+东风村	dong feng cun	1
+东岗山	dong gang shan	1
+东岗山村	dong gang shan cun	1
+东皋山	dong gao shan	1
+东沟	dong gou	1
+洞沟	dong gou	1
+东沟村	dong gou cun	1
+东沟垭	dong gou ya	1
+冬瓜梁	dong gua liang	1
+东观村	dong guan cun	1
+东观镇	dong guan zhen	1
+东河	dong he	1
+东河口	dong he kou	1
+东华大厦	dong hua da sha	1
+董家坝	dong jia ba	1
+董家店	dong jia dian	1
+董家店村	dong jia dian cun	1
+董家沟	dong jia gou	1
+董家沟村	dong jia gou cun	1
+董家梁	dong jia liang	1
+董家坪	dong jia ping	1
+董家桥	dong jia qiao	1
+东家湾	dong jia wan	1
+董家弯	dong jia wan	1
+董家湾	dong jia wan	1
+董家湾村	dong jia wan cun	1
+董家乡	dong jia xiang	1
+董家岩	dong jia yan	1
+董家营	dong jia ying	1
+董家营村	dong jia ying cun	1
+东江大酒店	dong jiang da jiu dian	1
+洞口村	dong kou cun	1
+东来村	dong lai cun	1
+栋梁路口	dong liang lu kou	1
+东林村	dong lin cun	1
+东林寺	dong lin si	1
+东岭村	dong ling cun	1
+东灵山	dong ling shan	1
+东龙山村	dong long shan cun	1
+东门村	dong men cun	1
+东南村	dong nan cun	1
+东坪山	dong ping shan	1
+洞桥	dong qiao	1
+东三教村	dong san jiao cun	1
+东山村	dong shan cun	1
+洞山村	dong shan cun	1
+东山观	dong shan guan	1
+东山梁	dong shan liang	1
+东升村	dong sheng cun	1
+东升镇	dong sheng zhen	1
+东升镇政府	dong sheng zhen zheng fu	1
+东太乡	dong tai xiang	1
+洞天山	dong tian shan	1
+洞庭村	dong ting cun	1
+洞湾	dong wan	1
+洞湾村	dong wan cun	1
+东兴加油站	dong xing jia you zhan	1
+东兴路	dong xing lu	1
+东兴路口	dong xing lu kou	1
+东兴乡	dong xing xiang	1
+东垭村	dong ya cun	1
+东岩村	dong yan cun	1
+东阳村	dong yang cun	1
+东阳路口	dong yang lu kou	1
+东狱庙	dong yu miao	1
+东岳村	dong yue cun	1
+东岳庙	dong yue miao	1
+东岳庙村	dong yue miao cun	1
+洞子沟	dong zi gou	1
+洞子口	dong zi kou	1
+洞子口村	dong zi kou cun	1
+洞子湾	dong zi wan	1
+洞子岩	dong zi yan	1
+斗沟子	dou gou zi	1
+都家湾	dou jia wan	1
+都京镇	dou jing zhen	1
+陡咀	dou ju	1
+陡咀子	dou ju zi	1
+陡坎子	dou kan zi	1
+陡坑乡	dou keng xiang	1
+陡滩村	dou tan cun	1
+陡梯子	dou ti zi	1
+豆芽井	dou ya jing	1
+斗子山	dou zi shan	1
+陡嘴子	dou zui zi	1
+陡嘴子村	dou zui zi cun	1
+独柏树	du bai shu	1
+独柏树村	du bai shu cun	1
+杜村沟	du cun gou	1
+渡河	du he	1
+渡河村	du he cun	1
+杜家	du jia	1
+杜家坝	du jia ba	1
+杜家坝村	du jia ba cun	1
+杜家店	du jia dian	1
+杜家店村	du jia dian cun	1
+杜家沟	du jia gou	1
+杜家沟村	du jia gou cun	1
+杜家河	du jia he	1
+杜家河村	du jia he cun	1
+杜家街	du jia jie	1
+杜家咀	du jia ju	1
+杜家梁	du jia liang	1
+杜家庙	du jia miao	1
+杜家坪	du jia ping	1
+杜家坪村	du jia ping cun	1
+杜家桥	du jia qiao	1
+杜家桥村	du jia qiao cun	1
+杜家山	du jia shan	1
+杜家山村	du jia shan cun	1
+杜家湾	du jia wan	1
+杜家岩	du jia yan	1
+杜家嘴村	du jia zui cun	1
+独立村	du li cun	1
+度门镇	du men zhen	1
+都市女秀	du shi nv xiu	1
+都市情人	du shi qing ren	1
+都市水乡	du shi shui xiang	1
+堵水坝	du shui ba	1
+都尉路	du wei lu	1
+都尉路口	du wei lu kou	1
+段家坝	duan jia ba	1
+段家沟	duan jia gou	1
+段家沟村	duan jia gou cun	1
+段家坪	duan jia ping	1
+段家湾	duan jia wan	1
+段家院子	duan jia yuan zi	1
+断桥	duan qiao	1
+断桥村	duan qiao cun	1
+断石桥	duan shi qiao	1
+断垭口	duan ya kou	1
+对房店	dui fang dian	1
+对河山	dui he shan	1
+对门沟	dui men gou	1
+对门山	dui men shan	1
+对门弯	dui men wan	1
+对弯头	dui wan tou	1
+墩子村	dun zi cun	1
+墩子河	dun zi he	1
+多宝村	duo bao cun	1
+多扶	duo fu	1
+多扶场口	duo fu chang kou	1
+多扶镇	duo fu zhen	1
+鹅公包	e gong bao	1
+鹅颈村	e jing cun	1
+鹅项颈	e xiang jing	1
+鹅项岭	e xiang ling	1
+二道	er dao	1
+二道沟	er dao gou	1
+二道河	er dao he	1
+二道镇	er dao zhen	1
+二房坪	er fang ping	1
+二河沟	er he gou	1
+二家乡	er jia xiang	1
+二教寺	er jiao si	1
+二郎坝	er lang ba	1
+二郎村	er lang cun	1
+二郎庙	er lang miao	1
+二郎庙村	er lang miao cun	1
+二郎坪	er lang ping	1
+二郎山	er lang shan	1
+二龙场	er long chang	1
+二龙村	er long cun	1
+二龙宫	er long gong	1
+二龙沟	er long gou	1
+二龙加油站	er long jia you zhan	1
+二龙桥	er long qiao	1
+二龙山	er long shan	1
+二龙山村	er long shan cun	1
+二龙镇	er long zhen	1
+耳岩	er yan	1
+二岩脚	er yan jiao	1
+二中医院	er zhong yi yuan	1
+耳子沟	er zi gou	1
+发光村	fa guang cun	1
+法华寺	fa hua si	1
+法华寺村	fa hua si cun	1
+法堂村	fa tang cun	1
+法堂乡	fa tang xiang	1
+梵殿乡	fan dian xiang	1
+樊沟	fan gou	1
+樊沟村	fan gou cun	1
+樊家坝	fan jia ba	1
+范家坝	fan jia ba	1
+樊家沟	fan jia gou	1
+范家沟	fan jia gou	1
+樊家沟村	fan jia gou cun	1
+范家沟村	fan jia gou cun	1
+范家咀	fan jia ju	1
+樊家坪	fan jia ping	1
+范家坪	fan jia ping	1
+樊家桥	fan jia qiao	1
+范家桥	fan jia qiao	1
+范家山	fan jia shan	1
+樊家湾	fan jia wan	1
+范家湾	fan jia wan	1
+范家岩	fan jia yan	1
+繁荣村	fan rong cun	1
+翻身村	fan shen cun	1
+范氏	fan shi	1
+方坝村	fang ba cun	1
+方便桥	fang bian qiao	1
+方草坪	fang cao ping	1
+方顶山	fang ding shan	1
+方斗山	fang dou shan	1
+方沟	fang gou	1
+方广村	fang guang cun	1
+方家坝	fang jia ba	1
+方家边	fang jia bian	1
+方家沟	fang jia gou	1
+方家坪	fang jia ping	1
+方家桥	fang jia qiao	1
+方井村	fang jing cun	1
+方咀村	fang ju cun	1
+方山	fang shan	1
+方山村	fang shan cun	1
+方山寺	fang shan si	1
+方山乡	fang shan xiang	1
+方山寨	fang shan zhai	1
+方土地	fang tu di	1
+方寨	fang zhai	1
+方寨村	fang zhai cun	1
+翡翠明珠	fei cui ming zhu	1
+飞凤村	fei feng cun	1
+飞凤山	fei feng shan	1
+飞凤镇	fei feng zhen	1
+费家沟	fei jia gou	1
+飞龙村	fei long cun	1
+飞龙庙	fei long miao	1
+飞马桥	fei ma qiao	1
+飞山庙	fei shan miao	1
+坟坝头	fen ba tou	1
+粉笔村	fen bi cun	1
+奋斗村	fen dou cun	1
+粉坊湾	fen fang wan	1
+坟山包	fen shan bao	1
+坟山湾	fen shan wan	1
+分水村	fen shui cun	1
+分水梁	fen shui liang	1
+分水岭村	fen shui ling cun	1
+丰产乡	feng chan xiang	1
+冯大山	feng da shan	1
+丰登路	feng deng lu	1
+丰登路口	feng deng lu kou	1
+风洞山	feng dong shan	1
+凤和乡	feng he xiang	1
+凤凰坝	feng huang ba	1
+凤凰村	feng huang cun	1
+凤凰宫	feng huang gong	1
+凤凰沟	feng huang gou	1
+凤凰观	feng huang guan	1
+凤凰咀	feng huang ju	1
+凤凰梁	feng huang liang	1
+凤凰桥	feng huang qiao	1
+凤凰山	feng huang shan	1
+凤皇山	feng huang shan	1
+凤凰山村	feng huang shan cun	1
+凤凰山大酒店	feng huang shan da jiu dian	1
+凤凰寺	feng huang si	1
+凤凰乡	feng huang xiang	1
+凤凰苑	feng huang yuan	1
+凤凰寨	feng huang zhai	1
+凤凰嘴	feng huang zui	1
+凤凰嘴村	feng huang zui cun	1
+烽火村	feng huo cun	1
+冯家坝	feng jia ba	1
+冯家坝村	feng jia ba cun	1
+冯家店	feng jia dian	1
+冯家沟	feng jia gou	1
+冯家沟村	feng jia gou cun	1
+冯家咀	feng jia ju	1
+冯家咀村	feng jia ju cun	1
+冯家梁	feng jia liang	1
+冯家坪	feng jia ping	1
+冯家坡村	feng jia po cun	1
+冯家桥	feng jia qiao	1
+冯家桥村	feng jia qiao cun	1
+冯家山	feng jia shan	1
+冯家弯	feng jia wan	1
+冯家湾	feng jia wan	1
+封家湾	feng jia wan	1
+冯家湾村	feng jia wan cun	1
+冯家岩	feng jia yan	1
+冯家嘴	feng jia zui	1
+风景村	feng jing cun	1
+风雷山	feng lei shan	1
+凤鸣村	feng ming cun	1
+凤鸣镇	feng ming zhen	1
+丰南村	feng nan cun	1
+枫坪村	feng ping cun	1
+凤山乡	feng shan xiang	1
+凤石乡	feng shi xiang	1
+丰收村	feng shou cun	1
+峰台	feng tai	1
+峰台村	feng tai cun	1
+凤台乡	feng tai xiang	1
+凤天路	feng tian lu	1
+凤天路口	feng tian lu kou	1
+凤亭村	feng ting cun	1
+蜂桶岩	feng tong yan	1
+凤头村	feng tou cun	1
+凤头山	feng tou shan	1
+凤王村	feng wang cun	1
+枫香村	feng xiang cun	1
+凤翔山	feng xiang shan	1
+凤翔山庄	feng xiang shan zhuang	1
+凤垭山	feng ya shan	1
+峰岩村	feng yan cun	1
+凤阳村	feng yang cun	1
+凤仪村	feng yi cun	1
+凤仪乡	feng yi xiang	1
+风云村	feng yun cun	1
+峰占乡	feng zhan xiang	1
+蜂子岩	feng zi yan	1
+佛耳村	fo er cun	1
+佛尔岩	fo er yan	1
+佛耳岩	fo er yan	1
+佛山村	fo shan cun	1
+佛寺院	fo si yuan	1
+佛岩村	fo yan cun	1
+佛爷岩	fo ye yan	1
+佛子山	fo zi shan	1
+福安村	fu an cun	1
+富安娜家纺	fu an na jia fang	1
+复安乡	fu an xiang	1
+福祠	fu ci	1
+福德村	fu de cun	1
+福德镇	fu de zhen	1
+富贵鸟男装	fu gui niao nan zhuang	1
+伏虎镇	fu hu zhen	1
+福家坝	fu jia ba	1
+傅家店	fu jia dian	1
+付家沟	fu jia gou	1
+傅家沟	fu jia gou	1
+符家沟	fu jia gou	1
+傅家梁	fu jia liang	1
+伏家坡	fu jia po	1
+付家湾	fu jia wan	1
+伏家湾	fu jia wan	1
+傅家湾	fu jia wan	1
+符家湾	fu jia wan	1
+涪江路	fu jiang lu	1
+涪江路口	fu jiang lu kou	1
+涪江路小学	fu jiang lu xiao xue	1
+府街口	fu jie kou	1
+扶君乡	fu jun xiang	1
+富乐村	fu le cun	1
+福乐村	fu le cun	1
+福乐小区	fu le xiao qu	1
+富利镇	fu li zhen	1
+福临乡	fu lin xiang	1
+伏岭村	fu ling cun	1
+富隆超市	fu long chao shi	1
+府南医院	fu nan yi yuan	1
+福宁村	fu ning cun	1
+扶农村	fu nong cun	1
+扶农乡	fu nong xiang	1
+芙蓉村	fu rong cun	1
+芙蓉面馆	fu rong mian guan	1
+芙蓉寺	fu rong si	1
+妇孺医院	fu ru yi yuan	1
+浮山	fu shan	1
+富山村	fu shan cun	1
+浮山村	fu shan cun	1
+福寿庵	fu shou an	1
+福星场	fu xing chang	1
+复兴村	fu xing cun	1
+复兴加油站	fu xing jia you zhan	1
+福星庙	fu xing miao	1
+福星乡	fu xing xiang	1
+复兴镇	fu xing zhen	1
+富阳村	fu yang cun	1
+福音圣堂	fu yin sheng tang	1
+富裕村	fu yu cun	1
+富源超市	fu yuan chao shi	1
+复元村	fu yuan cun	1
+福源乡	fu yuan xiang	1
+父子桥	fu zi qiao	1
+改板沟	gai ban gou	1
+干坝村	gan ba cun	1
+干坝子	gan ba zi	1
+干坝子村	gan ba zi cun	1
+干柏树	gan bai shu	1
+干洞	gan dong	1
+干洞村	gan dong cun	1
+干沟	gan gou	1
+干沟梁	gan gou liang	1
+干河	gan he	1
+干河村	gan he cun	1
+干家沟	gan jia gou	1
+甘家沟	gan jia gou	1
+甘家弯	gan jia wan	1
+甘家湾	gan jia wan	1
+干家寨	gan jia zhai	1
+干井村	gan jing cun	1
+干井沟	gan jing gou	1
+干牧场	gan mu chang	1
+干田沟	gan tian gou	1
+干田湾	gan tian wan	1
+干堰塘	gan yan tang	1
+柑园村	gan yuan cun	1
+杆子园	gan zi yuan	1
+柑子园	gan zi yuan	1
+柑子园村	gan zi yuan cun	1
+钢铁村	gang tie cun	1
+高坝村	gao ba cun	1
+高板村	gao ban cun	1
+高板桥	gao ban qiao	1
+高板桥村	gao ban qiao cun	1
+高邦	gao bang	1
+高成山	gao cheng shan	1
+高峰村	gao feng cun	1
+高峰山村	gao feng shan cun	1
+高峰寺	gao feng si	1
+高高山	gao gao shan	1
+高拱桥	gao gong qiao	1
+高沟村	gao gou cun	1
+高挂山	gao gua shan	1
+高观村	gao guan cun	1
+高观山	gao guan shan	1
+高观乡	gao guan xiang	1
+高观寨	gao guan zhai	1
+高河村	gao he cun	1
+高家坝	gao jia ba	1
+高家坝村	gao jia ba cun	1
+高家边	gao jia bian	1
+高家店	gao jia dian	1
+高家沟	gao jia gou	1
+高家沟村	gao jia gou cun	1
+高家河	gao jia he	1
+高家河村	gao jia he cun	1
+高家咀	gao jia ju	1
+高家坎	gao jia kan	1
+高家坡村	gao jia po cun	1
+高家山	gao jia shan	1
+高家山村	gao jia shan cun	1
+高家弯	gao jia wan	1
+高家湾	gao jia wan	1
+高家岩	gao jia yan	1
+高家嘴	gao jia zui	1
+高阶沿	gao jie yan	1
+高坎村	gao kan cun	1
+高立村	gao li cun	1
+高岭村	gao ling cun	1
+高龙村	gao long cun	1
+高龙山	gao long shan	1
+高楼村	gao lou cun	1
+高马村	gao ma cun	1
+高码乡	gao ma xiang	1
+高门坎	gao men kan	1
+高庙	gao miao	1
+高庙村	gao miao cun	1
+高庙乡	gao miao xiang	1
+高庙镇	gao miao zhen	1
+高庙子	gao miao zi	1
+高庙子村	gao miao zi cun	1
+高坪坝	gao ping ba	1
+高坪村	gao ping cun	1
+高坪机场	gao ping ji chang	1
+高坪驾校	gao ping jia xiao	1
+高坪七小	gao ping qi xiao	1
+高坪区	gao ping qu	1
+高坪镇	gao ping zhen	1
+高坪中学	gao ping zhong xue	1
+高坪子	gao ping zi	1
+高坡	gao po	1
+高坡村	gao po cun	1
+高桥	gao qiao	1
+高桥坝	gao qiao ba	1
+高桥坝村	gao qiao ba cun	1
+高桥村	gao qiao cun	1
+高山村	gao shan cun	1
+高山观	gao shan guan	1
+高山寨	gao shan zhai	1
+高升村	gao sheng cun	1
+高石	gao shi	1
+高石村	gao shi cun	1
+高石坎	gao shi kan	1
+高石坎村	gao shi kan cun	1
+高石梯	gao shi ti	1
+高石梯村	gao shi ti cun	1
+高笋村	gao sun cun	1
+高笋塘村	gao sun tang cun	1
+高滩	gao tan	1
+高滩村	gao tan cun	1
+高梯村	gao ti cun	1
+高梯子	gao ti zi	1
+高屋村	gao wu cun	1
+高屋基	gao wu ji	1
+高屋基村	gao wu ji cun	1
+高垭村	gao ya cun	1
+高岩口村	gao yan kou cun	1
+高阳村	gao yang cun	1
+高阳山	gao yang shan	1
+高椅村	gao yi cun	1
+高院镇	gao yuan zhen	1
+高云乡	gao yun xiang	1
+哥弟	ge di	1
+格兰春天	ge lan chun tian	1
+阁老坟村	ge lao fen cun	1
+葛子沟	ge zi gou	1
+鸽子山	ge zi shan	1
+鸽子湾	ge zi wan	1
+跟步垭	gen bu ya	1
+更生村	geng sheng cun	1
+拱背村	gong bei cun	1
+拱背桥	gong bei qiao	1
+公厕	gong ce	1
+共和村	gong he cun	1
+共和乡	gong he xiang	1
+龚家沟	gong jia gou	1
+龚家沟村	gong jia gou cun	1
+龚家咀	gong jia ju	1
+龚家坪	gong jia ping	1
+龚家桥	gong jia qiao	1
+龚家山	gong jia shan	1
+龚家沱	gong jia tuo	1
+龚家湾	gong jia wan	1
+公交公司	gong jiao gong si	1
+公交公司新区	gong jiao gong si xin qu	1
+公交清泉站	gong jiao qing quan zhan	1
+工农村	gong nong cun	1
+拱桥村	gong qiao cun	1
+拱桥沟	gong qiao gou	1
+拱桥河	gong qiao he	1
+拱桥湾	gong qiao wan	1
+贡山	gong shan	1
+公山村	gong shan cun	1
+共兴	gong xing	1
+共兴场口	gong xing chang kou	1
+共兴镇	gong xing zhen	1
+公子山	gong zi shan	1
+苟家沟	gou jia gou	1
+苟家沟村	gou jia gou cun	1
+苟家河	gou jia he	1
+苟家坪	gou jia ping	1
+苟家桥	gou jia qiao	1
+苟家山	gou jia shan	1
+苟家湾	gou jia wan	1
+苟家营	gou jia ying	1
+狗头寨	gou tou zhai	1
+狗推磨	gou tui mo	1
+沟湾	gou wan	1
+构溪河	gou xi he	1
+谷仓村	gu cang cun	1
+古坟嘴	gu fen zui	1
+古峰村	gu feng cun	1
+古佛村	gu fo cun	1
+古佛洞	gu fo dong	1
+顾家村	gu jia cun	1
+顾家店	gu jia dian	1
+顾家沟	gu jia gou	1
+谷家庙	gu jia miao	1
+顾家坪	gu jia ping	1
+谷家湾	gu jia wan	1
+古井村	gu jing cun	1
+古井沟	gu jing gou	1
+古井湾	gu jing wan	1
+古林山	gu lin shan	1
+古楼村	gu lou cun	1
+鼓楼村	gu lou cun	1
+古楼沟	gu lou gou	1
+古楼山	gu lou shan	1
+鼓楼山	gu lou shan	1
+鼓楼山村	gu lou shan cun	1
+古楼镇	gu lou zhen	1
+牯牛山	gu niu shan	1
+古水村	gu shui cun	1
+寡妇桥	gua fu qiao	1
+观宝山	guan bao shan	1
+棺材沟	guan cai gou	1
+官地坝村	guan di ba cun	1
+关帝村	guan di cun	1
+关帝庙	guan di miao	1
+关帝庙村	guan di miao cun	1
+官斗山村	guan dou shan cun	1
+官儿沟	guan er gou	1
+观凤乡	guan feng xiang	1
+关公山	guan gong shan	1
+官家沟	guan jia gou	1
+管家桥村	guan jia qiao cun	1
+关门石	guan men shi	1
+关门岩	guan men yan	1
+关门子	guan men zi	1
+关庙沟	guan miao gou	1
+关木山	guan mu shan	1
+关坪村	guan ping cun	1
+官山	guan shan	1
+罐山村	guan shan cun	1
+观山村	guan shan cun	1
+关山梁	guan shan liang	1
+官山坪	guan shan ping	1
+灌水子	guan shui zi	1
+关田坝	guan tian ba	1
+关文镇	guan wen zhen	1
+罐垭乡	guan ya xiang	1
+观音庵	guan yin an	1
+观音坝	guan yin ba	1
+观音坝村	guan yin ba cun	1
+观音场	guan yin chang	1
+观音村	guan yin cun	1
+观音店	guan yin dian	1
+观音洞	guan yin dong	1
+观音阁	guan yin ge	1
+观音阁村	guan yin ge cun	1
+观音沟	guan yin gou	1
+观音沟村	guan yin gou cun	1
+观音河	guan yin he	1
+观音井村	guan yin jing cun	1
+观音庙	guan yin miao	1
+观音庙村	guan yin miao cun	1
+观音坪	guan yin ping	1
+观音桥	guan yin qiao	1
+观音桥村	guan yin qiao cun	1
+观音山	guan yin shan	1
+观音山村	guan yin shan cun	1
+观音寺	guan yin si	1
+观音寺村	guan yin si cun	1
+观音滩	guan yin tan	1
+观音堂	guan yin tang	1
+观音堂村	guan yin tang cun	1
+观音湾	guan yin wan	1
+观音乡	guan yin xiang	1
+观音岩	guan yin yan	1
+观音岩村	guan yin yan cun	1
+观音寨	guan yin zhai	1
+官扎营	guan zha ying	1
+罐子沟	guan zi gou	1
+罐子岭	guan zi ling	1
+关子门	guan zi men	1
+罐子坪	guan zi ping	1
+罐子山	guan zi shan	1
+罐子垭	guan zi ya	1
+观紫镇	guan zi zhen	1
+光彩大市场	guang cai da shi chang	1
+光彩大市场北站	guang cai da shi chang bei zhan	1
+光彩大市场西站	guang cai da shi chang xi zhan	1
+广慈寺	guang ci si	1
+广德村	guang de cun	1
+广电大厦	guang dian da sha	1
+广东湾	guang dong wan	1
+广法	guang fa	1
+广福村	guang fu cun	1
+光华乡	guang hua xiang	1
+光辉村	guang hui cun	1
+光临村	guang lin cun	1
+光芒村	guang mang cun	1
+光明村	guang ming cun	1
+光荣村	guang rong cun	1
+光中乡	guang zhong xiang	1
+桂花村	gui hua cun	1
+桂花沟	gui hua gou	1
+桂花井村	gui hua jing cun	1
+桂花路口	gui hua lu kou	1
+桂花坪	gui hua ping	1
+桂花桥	gui hua qiao	1
+桂花水库	gui hua shui ku	1
+桂花湾	gui hua wan	1
+桂花乡	gui hua xiang	1
+桂花园	gui hua yuan	1
+桂花园村	gui hua yuan cun	1
+桂林桥	gui lin qiao	1
+龟龙山	gui long shan	1
+桂山村	gui shan cun	1
+龟山村	gui shan cun	1
+桂子山	gui zi shan	1
+滚龙桥	gun long qiao	1
+锅厂村	guo chang cun	1
+果城路	guo cheng lu	1
+锅顶山	guo ding shan	1
+国光村	guo guang cun	1
+郭家坝	guo jia ba	1
+郭家沟	guo jia gou	1
+郭家沟村	guo jia gou cun	1
+郭家咀村	guo jia ju cun	1
+郭家梁	guo jia liang	1
+郭家庙	guo jia miao	1
+郭家坪	guo jia ping	1
+郭家坡	guo jia po	1
+郭家山	guo jia shan	1
+郭家台	guo jia tai	1
+郭家弯	guo jia wan	1
+郭家湾	guo jia wan	1
+郭家窝	guo jia wo	1
+郭家岩	guo jia yan	1
+郭家寨	guo jia zhai	1
+国桥村	guo qiao cun	1
+果山村	guo shan cun	1
+果山公园	guo shan gong yuan	1
+果山街口	guo shan jie kou	1
+果山乡	guo shan xiang	1
+国税源	guo shui yuan	1
+国投大厦	guo tou da sha	1
+果园村	guo yuan cun	1
+国乐村	guo yue cun	1
+国中石油	guo zhong shi you	1
+海德花园	hai de hua yuan	1
+海会村	hai hui cun	1
+海家湾	hai jia wan	1
+海澜之家	hai lan zhi jia	1
+海螺村	hai luo cun	1
+海螺桥	hai luo qiao	1
+海桥村	hai qiao cun	1
+海山半岛	hai shan ban dao	1
+海棠村	hai tang cun	1
+海田乡	hai tian xiang	1
+海印村	hai yin cun	1
+海源村	hai yuan cun	1
+海源寺	hai yuan si	1
+海韵	hai yun	1
+韩村	han cun	1
+韩家坝村	han jia ba cun	1
+韩家包	han jia bao	1
+韩家村	han jia cun	1
+韩家沟	han jia gou	1
+韩家沟村	han jia gou cun	1
+韩家河	han jia he	1
+韩家梁	han jia liang	1
+韩家坪	han jia ping	1
+韩家坡	han jia po	1
+韩家桥	han jia qiao	1
+韩家山	han jia shan	1
+韩家弯	han jia wan	1
+韩家湾	han jia wan	1
+韩家湾村	han jia wan cun	1
+韩家院子	han jia yuan zi	1
+韩家嘴	han jia zui	1
+翰林村	han lin cun	1
+寒坡岭	han po ling	1
+寒坡乡	han po xiang	1
+寒水村	han shui cun	1
+寒水沟	han shui gou	1
+汉塘村	han tang cun	1
+旱田村	han tian cun	1
+航空港西区站	hang kong gang xi qu zhan	1
+好利蛋糕	hao li dan gao	1
+号山	hao shan	1
+好又多量贩	hao you duo liang fan	1
+好又来超市	hao you lai chao shi	1
+蒿子坝	hao zi ba	1
+河坝上	he ba shang	1
+河坝头	he ba tou	1
+河坝镇	he ba zhen	1
+河边店	he bian dian	1
+河边上	he bian shang	1
+鹤长村	he chang cun	1
+河东加油站	he dong jia you zhan	1
+河东街	he dong jie	1
+河东街口	he dong jie kou	1
+河东镇	he dong zhen	1
+鹤峰乡	he feng xiang	1
+和光村	he guang cun	1
+荷花村	he hua cun	1
+荷花坪	he hua ping	1
+荷花坪村	he hua ping cun	1
+贺家	he jia	1
+何家坝	he jia ba	1
+何家坝村	he jia ba cun	1
+何家边	he jia bian	1
+何家祠	he jia ci	1
+何家店	he jia dian	1
+贺家店	he jia dian	1
+何家店村	he jia dian cun	1
+何家店子	he jia dian zi	1
+何家洞	he jia dong	1
+何家沟	he jia gou	1
+贺家沟	he jia gou	1
+何家沟村	he jia gou cun	1
+贺家沟村	he jia gou cun	1
+何家观	he jia guan	1
+何家角	he jia jiao	1
+何家咀	he jia ju	1
+何家梁	he jia liang	1
+何家庙	he jia miao	1
+何家坪	he jia ping	1
+何家坡	he jia po	1
+何家山	he jia shan	1
+何家山村	he jia shan cun	1
+何家弯	he jia wan	1
+何家湾	he jia wan	1
+贺家湾	he jia wan	1
+何家湾村	he jia wan cun	1
+何家窝	he jia wo	1
+何家垭	he jia ya	1
+何家岩	he jia yan	1
+何家堰村	he jia yan cun	1
+何家院	he jia yuan	1
+何家院子	he jia yuan zi	1
+何家寨	he jia zhai	1
+何家嘴	he jia zui	1
+河咀	he ju	1
+河口村	he kou cun	1
+河口上	he kou shang	1
+合力村	he li cun	1
+鹤林村	he lin cun	1
+河楼乡	he lou xiang	1
+鹤鸣宾馆	he ming bin guan	1
+鹤鸣大道	he ming da dao	1
+鹤鸣东路	he ming dong lu	1
+鹤鸣东路口	he ming dong lu kou	1
+鹤鸣观	he ming guan	1
+鹤鸣花园	he ming hua yuan	1
+鹤鸣西路	he ming xi lu	1
+和平村	he ping cun	1
+和平东路	he ping dong lu	1
+和平路小学	he ping lu xiao xue	1
+和平桥	he ping qiao	1
+和平桥村	he ping qiao cun	1
+和平西路	he ping xi lu	1
+和平乡	he ping xiang	1
+和尚沟	he shang gou	1
+和尚沟村	he shang gou cun	1
+和尚塘	he shang tang	1
+和尚湾	he shang wan	1
+和尚岩	he shang yan	1
+河舒镇	he shu zhen	1
+河水冲	he shui chong	1
+合水村	he shui cun	1
+合水口	he shui kou	1
+核桃坝	he tao ba	1
+核桃坝村	he tao ba cun	1
+核桃岭	he tao ling	1
+核桃湾	he tao wan	1
+和天	he tian	1
+河西村	he xi cun	1
+河西乡	he xi xiang	1
+河溪镇	he xi zhen	1
+和谐宾馆	he xie bin guan	1
+合心村	he xin cun	1
+和鑫园	he xin yuan	1
+和兴场	he xing chang	1
+何兴村	he xing cun	1
+合兴村	he xing cun	1
+合兴乡	he xing xiang	1
+和兴证券	he xing zheng quan	1
+河堰村	he yan cun	1
+河堰口	he yan kou	1
+荷叶坝	he ye ba	1
+河源村	he yuan cun	1
+河中坝	he zhong ba	1
+河子沟	he zi gou	1
+河嘴上	he zui shang	1
+合作村	he zuo cun	1
+合作乡	he zuo xiang	1
+黑白寺	hei bai si	1
+黑包包	hei bao bao	1
+黑沟	hei gou	1
+黑沟村	hei gou cun	1
+黑龙滩	hei long tan	1
+黑马村	hei ma cun	1
+黑马沟	hei ma gou	1
+黑马山	hei ma shan	1
+黑山	hei shan	1
+黑山村	hei shan cun	1
+黑山沟	hei shan gou	1
+黑山寨	hei shan zhai	1
+黑山子	hei shan zi	1
+黑石村	hei shi cun	1
+黑石溪	hei shi xi	1
+黑石岩	hei shi yan	1
+黑水塘	hei shui tang	1
+黑水塘村	hei shui tang cun	1
+黑水弯	hei shui wan	1
+黑松林	hei song lin	1
+黑塔沟	hei ta gou	1
+黑滩	hei tan	1
+黑滩村	hei tan cun	1
+黑滩子	hei tan zi	1
+黑塆	hei wan	1
+黑湾村	hei wan cun	1
+黑竹林村	hei zhu lin cun	1
+恒爱医院	heng ai yi yuan	1
+横沟	heng gou	1
+衡家坪	heng jia ping	1
+横街口	heng jie kou	1
+横梁山	heng liang shan	1
+横梁上	heng liang shang	1
+横山村	heng shan cun	1
+恒泰花园	heng tai hua yuan	1
+宏达汽修厂	hong da qi xiu chang	1
+红豆村	hong dou cun	1
+洪丰村	hong feng cun	1
+红棺材	hong guan cai	1
+宏观乡	hong guan xiang	1
+红光	hong guang	1
+红光村	hong guang cun	1
+洪湖村	hong hu cun	1
+红花	hong hua	1
+红华村	hong hua cun	1
+红花村	hong hua cun	1
+红花沟	hong hua gou	1
+红花街口	hong hua jie kou	1
+红花坪村	hong hua ping cun	1
+红花铺	hong hua pu	1
+红花桥	hong hua qiao	1
+洪家坝	hong jia ba	1
+洪家桥	hong jia qiao	1
+洪家嘴	hong jia zui	1
+红金村	hong jin cun	1
+宏立家园	hong li jia yuan	1
+红梁村	hong liang cun	1
+红岭村	hong ling cun	1
+洪龙村	hong long cun	1
+红庙村	hong miao cun	1
+红庙沟	hong miao gou	1
+红庙河	hong miao he	1
+红庙子	hong miao zi	1
+红庙子村	hong miao zi cun	1
+宏农村	hong nong cun	1
+红牌楼	hong pai lou	1
+红坪村	hong ping cun	1
+红旗村	hong qi cun	1
+红旗加油站	hong qi jia you zhan	1
+红旗水库	hong qi shui ku	1
+宏桥乡	hong qiao xiang	1
+虹桥小学	hong qiao xiao xue	1
+虹桥幼儿园	hong qiao you er yuan	1
+红蜻蜓	hong qing ting	1
+鸿山村	hong shan cun	1
+洪山庙	hong shan miao	1
+红山庙	hong shan miao	1
+洪山庙村	hong shan miao cun	1
+洪山镇	hong shan zhen	1
+红苕店	hong shao dian	1
+红石坎村	hong shi kan cun	1
+红石岩	hong shi yan	1
+红寺村	hong si cun	1
+鸿泰小区	hong tai xiao qu	1
+洪洞湾	hong tong wan	1
+宏图村	hong tu cun	1
+红土地	hong tu di	1
+红土地村	hong tu di cun	1
+红土乡	hong tu xiang	1
+红瓦店	hong wa dian	1
+红瓦店村	hong wa dian cun	1
+红星村	hong xing cun	1
+红杏公寓	hong xing gong yu	1
+红堰村	hong yan cun	1
+红岩村	hong yan cun	1
+红岩洞	hong yan dong	1
+红岩水库	hong yan shui ku	1
+红岩子	hong yan zi	1
+鸿运宾馆	hong yun bin guan	1
+红庄村	hong zhuang cun	1
+后坝	hou ba	1
+猴包	hou bao	1
+后地村	hou di cun	1
+后沟	hou gou	1
+侯家坝	hou jia ba	1
+侯家沟	hou jia gou	1
+候家沟	hou jia gou	1
+候家沟村	hou jia gou cun	1
+侯家河	hou jia he	1
+侯家梁	hou jia liang	1
+侯家坪	hou jia ping	1
+侯家坡	hou jia po	1
+侯家桥村	hou jia qiao cun	1
+侯家山	hou jia shan	1
+侯家湾	hou jia wan	1
+侯家岩	hou jia yan	1
+候家院子	hou jia yuan zi	1
+侯坪村	hou ping cun	1
+侯头沟	hou tou gou	1
+后头沟	hou tou gou	1
+猴头沟	hou tou gou	1
+后头湾	hou tou wan	1
+后塆	hou wan	1
+后溪沟	hou xi gou	1
+猴子包	hou zi bao	1
+猴子石	hou zi shi	1
+胡家坝	hu jia ba	1
+胡家扁	hu jia bian	1
+胡家祠堂	hu jia ci tang	1
+胡家坟	hu jia fen	1
+胡家沟	hu jia gou	1
+胡家沟村	hu jia gou cun	1
+胡家浩	hu jia hao	1
+胡家河	hu jia he	1
+胡家咀	hu jia ju	1
+胡家梁	hu jia liang	1
+胡家坪	hu jia ping	1
+胡家桥	hu jia qiao	1
+胡家桥村	hu jia qiao cun	1
+胡家山	hu jia shan	1
+胡家塆	hu jia wan	1
+胡家弯	hu jia wan	1
+胡家湾	hu jia wan	1
+胡家湾村	hu jia wan cun	1
+胡家岩	hu jia yan	1
+胡家院子	hu jia yuan zi	1
+葫芦坝	hu lu ba	1
+葫芦村	hu lu cun	1
+葫芦咀	hu lu ju	1
+葫芦山	hu lu shan	1
+葫芦弯	hu lu wan	1
+虎坪	hu ping	1
+胡坪村	hu ping cun	1
+虎坪村	hu ping cun	1
+护山乡	hu shan xiang	1
+虎头山	hu tou shan	1
+虎溪村	hu xi cun	1
+护垭乡	hu ya xiang	1
+互助村	hu zhu cun	1
+虎嘴村	hu zui cun	1
+花斑竹	hua ban zhu	1
+花碑湾	hua bei wan	1
+花厂村	hua chang cun	1
+铧厂村	hua chang cun	1
+铧厂沟	hua chang gou	1
+花房子	hua fang zi	1
+花坟山	hua fen shan	1
+花坟湾	hua fen wan	1
+华丰村	hua feng cun	1
+华凤镇	hua feng zhen	1
+花冠村	hua guan cun	1
+花罐镇	hua guan zhen	1
+华光村	hua guang cun	1
+华光乡	hua guang xiang	1
+花果村	hua guo cun	1
+花花山	hua hua shan	1
+华家坝	hua jia ba	1
+花家坝	hua jia ba	1
+华家沟	hua jia gou	1
+花江狗肉	hua jiang gou rou	1
+花椒坝	hua jiao ba	1
+花椒湾	hua jiao wan	1
+化林村	hua lin cun	1
+华龙大酒店	hua long da jiu dian	1
+化马乡	hua ma xiang	1
+花庙沟	hua miao gou	1
+花庙子	hua miao zi	1
+桦木沟	hua mu gou	1
+华南村	hua nan cun	1
+花牌村	hua pai cun	1
+华强超市	hua qiang chao shi	1
+花桥村	hua qiao cun	1
+华荣村	hua rong cun	1
+华山村	hua shan cun	1
+花山村	hua shan cun	1
+华山街口	hua shan jie kou	1
+滑石板	hua shi ban	1
+花石板	hua shi ban	1
+花石村	hua shi cun	1
+花石沟	hua shi gou	1
+花石街	hua shi jie	1
+桦树村	hua shu cun	1
+华塑	hua su	1
+华泰大酒店	hua tai da jiu dian	1
+花坛村	hua tan cun	1
+滑滩沟	hua tan gou	1
+华堂村	hua tang cun	1
+华铁宾馆	hua tie bin guan	1
+华西超市	hua xi chao shi	1
+华兴村	hua xing cun	1
+华兴石油	hua xing shi you	1
+华兴乡	hua xing xiang	1
+华严寺村	hua yan si cun	1
+华阳村	hua yang cun	1
+花园村	hua yuan cun	1
+花园沟	hua yuan gou	1
+花园沟村	hua yuan gou cun	1
+花园酒店	hua yuan jiu dian	1
+花寨村	hua zhai cun	1
+花子岭	hua zi ling	1
+华子山	hua zi shan	1
+槐花村	huai hua cun	1
+槐树	huai shu	1
+槐树村	huai shu cun	1
+槐树沟村	huai shu gou cun	1
+槐树湾	huai shu wan	1
+槐树湾村	huai shu wan cun	1
+槐树镇	huai shu zhen	1
+槐子山	huai zi shan	1
+环城加油站	huan cheng jia you zhan	1
+环峰路	huan feng lu	1
+环山乡	huan shan xiang	1
+环塔路	huan ta lu	1
+桓子河大桥	huan zi he da qiao	1
+黄包梁	huang bao liang	1
+荒草坝	huang cao ba	1
+黄草村	huang cao cun	1
+黄草坪	huang cao ping	1
+黄渡镇	huang du zhen	1
+黄花村	huang hua cun	1
+黄家庵	huang jia an	1
+黄家坝	huang jia ba	1
+黄家坝村	huang jia ba cun	1
+黄家包	huang jia bao	1
+黄家祠堂	huang jia ci tang	1
+黄家村	huang jia cun	1
+黄家大院子	huang jia da yuan zi	1
+黄家店	huang jia dian	1
+黄家堆	huang jia dui	1
+黄家沟	huang jia gou	1
+黄家沟村	huang jia gou cun	1
+黄家河	huang jia he	1
+黄家咀	huang jia ju	1
+黄家梁	huang jia liang	1
+黄家庙	huang jia miao	1
+黄家庙村	huang jia miao cun	1
+黄家坪	huang jia ping	1
+黄家坡	huang jia po	1
+黄家桥村	huang jia qiao cun	1
+黄家山	huang jia shan	1
+黄家塆	huang jia wan	1
+黄家弯	huang jia wan	1
+黄家湾	huang jia wan	1
+黄家湾村	huang jia wan cun	1
+黄家垭口	huang jia ya kou	1
+黄家堰	huang jia yan	1
+黄家院子	huang jia yuan zi	1
+黄家寨	huang jia zhai	1
+黄角垭	huang jiao ya	1
+黄金村	huang jin cun	1
+黄金沟	huang jin gou	1
+黄金沟村	huang jin gou cun	1
+黄金岭	huang jin ling	1
+黄金桥	huang jin qiao	1
+黄金山	huang jin shan	1
+黄金湾	huang jin wan	1
+黄金乡	huang jin xiang	1
+黄金寨	huang jin zhai	1
+黄金镇	huang jin zhen	1
+黄桷村	huang jue cun	1
+黄桷树	huang jue shu	1
+黄桷嘴	huang jue zui	1
+黄梨村	huang li cun	1
+黄莲坝	huang lian ba	1
+黄连村	huang lian cun	1
+黄连桥	huang lian qiao	1
+黄连桥村	huang lian qiao cun	1
+黄连山	huang lian shan	1
+黄莲树	huang lian shu	1
+黄连树村	huang lian shu cun	1
+黄连湾	huang lian wan	1
+黄连垭	huang lian ya	1
+黄林桥	huang lin qiao	1
+黄岭村	huang ling cun	1
+黄柳村	huang liu cun	1
+黄龙村	huang long cun	1
+黄龙沟	huang long gou	1
+黄龙观	huang long guan	1
+黄泥包	huang ni bao	1
+黄泥村	huang ni cun	1
+黄泥沟	huang ni gou	1
+黄泥咀	huang ni ju	1
+黄泥坪	huang ni ping	1
+黄泥嘴	huang ni zui	1
+黄牛窝	huang niu wo	1
+黄坪乡	huang ping xiang	1
+黄桑坪	huang sang ping	1
+荒山	huang shan	1
+黄山沟	huang shan gou	1
+黄山子	huang shan zi	1
+皇室会所	huang shi hui suo	1
+黄石岩	huang shi yan	1
+荒田沟	huang tian gou	1
+黄通村	huang tong cun	1
+黄土包	huang tu bao	1
+黄土岭	huang tu ling	1
+黄土坡	huang tu po	1
+黄土山村	huang tu shan cun	1
+黄溪村	huang xi cun	1
+黄溪桥	huang xi qiao	1
+黄溪乡	huang xi xiang	1
+回春镇	hui chun zhen	1
+惠家沟	hui jia gou	1
+辉景乡	hui jing xiang	1
+回龙	hui long	1
+回龙庵	hui long an	1
+回龙庵村	hui long an cun	1
+回龙场	hui long chang	1
+回龙场村	hui long chang cun	1
+回龙村	hui long cun	1
+回龙沟	hui long gou	1
+回龙沟村	hui long gou cun	1
+回龙观	hui long guan	1
+回龙观村	hui long guan cun	1
+回龙庙	hui long miao	1
+回龙庙村	hui long miao cun	1
+回龙铺	hui long pu	1
+回龙铺村	hui long pu cun	1
+回龙桥	hui long qiao	1
+会龙桥村	hui long qiao cun	1
+回龙桥村	hui long qiao cun	1
+回龙寺	hui long si	1
+回龙寺村	hui long si cun	1
+会龙镇	hui long zhen	1
+回龙镇	hui long zhen	1
+惠民超市	hui min chao shi	1
+惠民大药房	hui min da yao fang	1
+惠明村	hui ming cun	1
+回水村	hui shui cun	1
+会仙桥	hui xian qiao	1
+火车东站	huo che dong zhan	1
+火车客站	huo che ke zhan	1
+火地沟	huo di gou	1
+火烽村	huo feng cun	1
+火风山	huo feng shan	1
+火峰乡	huo feng xiang	1
+火光村	huo guang cun	1
+火红村	huo hong cun	1
+火花路	huo hua lu	1
+火花乡	huo hua xiang	1
+火花镇	huo hua zhen	1
+火箭村	huo jian cun	1
+火井村	huo jing cun	1
+火盆山	huo pen shan	1
+火山村	huo shan cun	1
+火山沟	huo shan gou	1
+火烧坝	huo shao ba	1
+火烧房子	huo shao fang zi	1
+火烧龙	huo shao long	1
+火烧庙	huo shao miao	1
+火烧坪	huo shao ping	1
+火烧坡	huo shao po	1
+火烧桥	huo shao qiao	1
+火烧湾	huo shao wan	1
+火神庙村	huo shen miao cun	1
+火石岭	huo shi ling	1
+火石垭	huo shi ya	1
+火星村	huo xing cun	1
+火焰山	huo yan shan	1
+吉安镇	ji an zhen	1
+鸡煲轩	ji bao xuan	1
+机场路口	ji chang lu kou	1
+济川村	ji chuan cun	1
+济川乡	ji chuan xiang	1
+济渡乡	ji du xiang	1
+机房沟	ji fang gou	1
+集凤镇	ji feng zhen	1
+鸡公咀	ji gong ju	1
+鸡公梁	ji gong liang	1
+鸡公岭	ji gong ling	1
+鸡公岭村	ji gong ling cun	1
+纪公庙村	ji gong miao cun	1
+鸡公山	ji gong shan	1
+鸡公嘴	ji gong zui	1
+脊骨梁	ji gu liang	1
+鸡冠梁	ji guan liang	1
+继红村	ji hong cun	1
+季候风	ji hou feng	1
+积极村	ji ji cun	1
+吉家沟	ji jia gou	1
+纪家沟	ji jia gou	1
+纪家湾	ji jia wan	1
+疾控中心	ji kong zhong xin	1
+吉隆街口	ji long jie kou	1
+鸡山	ji shan	1
+积善村	ji shan cun	1
+鸡山村	ji shan cun	1
+积善乡	ji shan xiang	1
+济政驾校	ji zheng jia xiao	1
+稽征所	ji zheng suo	1
+鸡子山	ji zi shan	1
+贾坝村	jia ba cun	1
+嘉禾苑	jia he yuan	1
+贾家坝	jia jia ba	1
+贾家店	jia jia dian	1
+贾家店村	jia jia dian cun	1
+贾家沟	jia jia gou	1
+贾家河	jia jia he	1
+贾家梁	jia jia liang	1
+佳家绿城	jia jia lv cheng	1
+贾家坡	jia jia po	1
+贾家桥	jia jia qiao	1
+贾家山	jia jia shan	1
+贾家山村	jia jia shan cun	1
+贾家湾	jia jia wan	1
+贾家湾村	jia jia wan cun	1
+佳佳旺	jia jia wang	1
+贾家窑	jia jia yao	1
+家乐小区	jia le xiao qu	1
+家乐园超市	jia le yuan chao shi	1
+嘉陵村	jia ling cun	1
+嘉陵大酒店	jia ling da jiu dian	1
+嘉陵花园	jia ling hua yuan	1
+嘉陵江	jia ling jiang	1
+嘉陵江二桥	jia ling jiang er qiao	1
+嘉陵江三桥	jia ling jiang san qiao	1
+嘉陵美食街二段	jia ling mei shi jie er duan	1
+嘉陵美食街一段	jia ling mei shi jie yi duan	1
+嘉陵区	jia ling qu	1
+嘉陵一中	jia ling yi zhong	1
+嘉陵幼儿园	jia ling you er yuan	1
+嘉南路口	jia nan lu kou	1
+贾坪村	jia ping cun	1
+加强村	jia qiang cun	1
+家旺超市	jia wang chao shi	1
+嘉西路	jia xi lu	1
+嘉西路口	jia xi lu kou	1
+嘉翔纺织	jia xiang fang zhi	1
+家友超市	jia you chao shi	1
+加油站	jia you zhan	1
+家园超市	jia yuan chao shi	1
+加州宾馆	jia zhou bin guan	1
+甲子沟	jia zi gou	1
+贾子山	jia zi shan	1
+尖包岭	jian bao ling	1
+建材市场	jian cai shi chang	1
+涧槽沟	jian cao gou	1
+尖刀山	jian dao shan	1
+尖顶山	jian ding shan	1
+尖峰村	jian feng cun	1
+建行第一支行	jian hang di yi zhi hang	1
+建华村	jian hua cun	1
+建华中学	jian hua zhong xue	1
+简家梁	jian jia liang	1
+简家湾	jian jia wan	1
+尖坡	jian po	1
+尖坡村	jian po cun	1
+尖山包	jian shan bao	1
+尖山村	jian shan cun	1
+尖山顶	jian shan ding	1
+尖山沟村	jian shan gou cun	1
+尖山寺	jian shan si	1
+尖山子	jian shan zi	1
+尖山子村	jian shan zi cun	1
+建设村	jian she cun	1
+建通村	jian tong cun	1
+建新村	jian xin cun	1
+建兴镇	jian xing zhen	1
+简阳羊肉汤锅	jian yang yang rou tang guo	1
+建业路	jian ye lu	1
+建业路口	jian ye lu kou	1
+尖子山	jian zi shan	1
+江长村	jiang chang cun	1
+江东村	jiang dong cun	1
+江东大酒店	jiang dong da jiu dian	1
+姜公庙	jiang gong miao	1
+江湖人家	jiang hu ren jia	1
+江家坝	jiang jia ba	1
+蒋家坝	jiang jia ba	1
+蒋家祠堂	jiang jia ci tang	1
+蒋家大院	jiang jia da yuan	1
+蒋家店	jiang jia dian	1
+姜家沟	jiang jia gou	1
+蒋家沟	jiang jia gou	1
+江家沟村	jiang jia gou cun	1
+蒋家沟村	jiang jia gou cun	1
+蒋家咀	jiang jia ju	1
+蒋家梁	jiang jia liang	1
+蒋家坪	jiang jia ping	1
+蒋家坡	jiang jia po	1
+江家桥村	jiang jia qiao cun	1
+蒋家山	jiang jia shan	1
+江家山村	jiang jia shan cun	1
+蒋家山村	jiang jia shan cun	1
+蒋家滩	jiang jia tan	1
+姜家湾	jiang jia wan	1
+蒋家湾	jiang jia wan	1
+姜家堰	jiang jia yan	1
+将军碑村	jiang jun bei cun	1
+将军村	jiang jun cun	1
+将军路	jiang jun lu	1
+将军庙	jiang jun miao	1
+将军庙村	jiang jun miao cun	1
+将军山	jiang jun shan	1
+将军岩	jiang jun yan	1
+将军寨	jiang jun zhai	1
+江陵坝	jiang ling ba	1
+江陵镇	jiang ling zhen	1
+江南村	jiang nan cun	1
+江南镇	jiang nan zhen	1
+江中村	jiang zhong cun	1
+轿顶村	jiao ding cun	1
+轿顶山	jiao ding shan	1
+轿顶山村	jiao ding shan cun	1
+叫花岩	jiao hua yan	1
+焦家沟村	jiao jia gou cun	1
+交通村	jiao tong cun	1
+教育大厦	jiao yu da sha	1
+轿子顶	jiao zi ding	1
+解放村	jie fang cun	1
+解放街	jie fang jie	1
+界河村	jie he cun	1
+界牌村	jie pai cun	1
+界牌垭村	jie pai ya cun	1
+接吻猫	jie wen mao	1
+解元乡	jie yuan xiang	1
+劲霸男装	jin ba nan zhuang	1
+金宝村	jin bao cun	1
+金宝栋	jin bao dong	1
+金宝镇	jin bao zhen	1
+金贝村	jin bei cun	1
+金伯利钻石	jin bo li zuan shi	1
+金城寺	jin cheng si	1
+金城乡	jin cheng xiang	1
+金城寨	jin cheng zhai	1
+金城镇政府	jin cheng zhen zheng fu	1
+金鼎村	jin ding cun	1
+金顶山	jin ding shan	1
+金斗村	jin dou cun	1
+金都村	jin du cun	1
+金都大酒店	jin du da jiu dian	1
+金鹅村	jin e cun	1
+金凤村	jin feng cun	1
+金凤桥村	jin feng qiao cun	1
+金凤山	jin feng shan	1
+金风山	jin feng shan	1
+金凤山村	jin feng shan cun	1
+金凤滩	jin feng tan	1
+金凤镇	jin feng zhen	1
+金佛寺	jin fo si	1
+金夫人婚纱摄影	jin fu ren hun sha she ying	1
+金刚村	jin gang cun	1
+金钩村	jin gou cun	1
+金鼓村	jin gu cun	1
+金光村	jin guang cun	1
+金龟坝	jin gui ba	1
+金龟村	jin gui cun	1
+金龟寺	jin gui si	1
+金龟寺村	jin gui si cun	1
+金锅	jin guo	1
+金海岸	jin hai an	1
+金鹤村	jin he cun	1
+金猴村	jin hou cun	1
+金华村	jin hua cun	1
+金花村	jin hua cun	1
+金华山	jin hua shan	1
+金花寨	jin hua zhai	1
+金鸡村	jin ji cun	1
+金鸡洞	jin ji dong	1
+金鸡沟	jin ji gou	1
+金鸡沟村	jin ji gou cun	1
+金鸡口	jin ji kou	1
+金鸡门	jin ji men	1
+金鸡庙	jin ji miao	1
+金鸡桥	jin ji qiao	1
+金鸡山	jin ji shan	1
+金鸡山村	jin ji shan cun	1
+金鸡垭村	jin ji ya cun	1
+金家村	jin jia cun	1
+金家店	jin jia dian	1
+金家沟	jin jia gou	1
+金家沟村	jin jia gou cun	1
+金家梁	jin jia liang	1
+金家弯	jin jia wan	1
+金家湾	jin jia wan	1
+金甲乡	jin jia xiang	1
+金莱克	jin lai ke	1
+金岭街	jin ling jie	1
+金龙	jin long	1
+金龙坝	jin long ba	1
+金龙村	jin long cun	1
+金龙大酒店	jin long da jiu dian	1
+金龙加油站	jin long jia you zhan	1
+金龙山村	jin long shan cun	1
+金龙寺村	jin long si cun	1
+金马村	jin ma cun	1
+金马乡	jin ma xiang	1
+金牛村	jin niu cun	1
+金牛山	jin niu shan	1
+金牛山村	jin niu shan cun	1
+金盆村	jin pen cun	1
+锦屏村	jin ping cun	1
+锦屏山	jin ping shan	1
+锦屏镇	jin ping zhen	1
+金钱寺	jin qian si	1
+金桥	jin qiao	1
+金桥村	jin qiao cun	1
+金泉大酒店	jin quan da jiu dian	1
+金泉沟	jin quan gou	1
+金泉花园	jin quan hua yuan	1
+金泉路	jin quan lu	1
+金泉路口	jin quan lu kou	1
+金泉食府	jin quan shi fu	1
+金泉乡	jin quan xiang	1
+今日良缘	jin ri liang yuan	1
+金色愿景	jin se yuan jing	1
+金山	jin shan	1
+金山村	jin shan cun	1
+金山沟	jin shan gou	1
+金山桥	jin shan qiao	1
+金山寺	jin shan si	1
+金山乡	jin shan xiang	1
+金狮村	jin shi cun	1
+金石村	jin shi cun	1
+金石桥	jin shi qiao	1
+金水岸	jin shui an	1
+金水村	jin shui cun	1
+金水观	jin shui guan	1
+浸水湾	jin shui wan	1
+浸水乡	jin shui xiang	1
+金台	jin tai	1
+金泰宾馆	jin tai bin guan	1
+金台村	jin tai cun	1
+锦泰绢纺	jin tai juan fang	1
+金台山	jin tai shan	1
+金台寺	jin tai si	1
+金台镇	jin tai zhen	1
+金堂村	jin tang cun	1
+金堂乡	jin tang xiang	1
+金天山	jin tian shan	1
+金溪镇	jin xi zhen	1
+金仙村	jin xian cun	1
+金线村	jin xian cun	1
+金星场	jin xing chang	1
+金星村	jin xing cun	1
+金星桥	jin xing qiao	1
+金垭村	jin ya cun	1
+金垭镇	jin ya zhen	1
+金垭子	jin ya zi	1
+金岩村	jin yan cun	1
+金叶宾馆	jin ye bin guan	1
+金益路口	jin yi lu kou	1
+金印村	jin yin cun	1
+金银台	jin yin tai	1
+金玉村	jin yu cun	1
+金鱼岭	jin yu ling	1
+金鱼岭路	jin yu ling lu	1
+金鱼岭正街	jin yu ling zheng jie	1
+金鱼桥村	jin yu qiao cun	1
+金鱼乡	jin yu xiang	1
+金源乡	jin yuan xiang	1
+金枝垭村	jin zhi ya cun	1
+金竹村	jin zhu cun	1
+金竹沟	jin zhu gou	1
+金竹桥	jin zhu qiao	1
+金竹滩	jin zhu tan	1
+金子坝村	jin zi ba cun	1
+金子村	jin zi cun	1
+金子沟	jin zi gou	1
+金子山	jin zi shan	1
+金字山	jin zi shan	1
+金子山村	jin zi shan cun	1
+金子乡	jin zi xiang	1
+金棕榈	jin zong lv	1
+井场村	jing chang cun	1
+井沟	jing gou	1
+井沟村	jing gou cun	1
+经济学院	jing ji xue yuan	1
+景家沟	jing jia gou	1
+敬家山	jing jia shan	1
+景家湾	jing jia wan	1
+劲浪体育	jing lang ti yu	1
+井坪村	jing ping cun	1
+竞赛村	jing sai cun	1
+荆溪村	jing xi cun	1
+荆溪道班	jing xi dao ban	1
+荆溪河	jing xi he	1
+荆溪老场口	jing xi lao chang kou	1
+井溪乡	jing xi xiang	1
+荆溪镇	jing xi zhen	1
+景祥路	jing xiang lu	1
+景阳	jing yang	1
+景阳村	jing yang cun	1
+静阳村	jing yang cun	1
+景阳大酒店	jing yang da jiu dian	1
+景阳山	jing yang shan	1
+晶莹路口	jing ying lu kou	1
+旧板桥	jiu ban qiao	1
+九道拐	jiu dao guai	1
+酒店垭村	jiu dian ya cun	1
+九缸村	jiu gang cun	1
+九家沟	jiu jia gou	1
+九间房村	jiu jian fang cun	1
+九里飘香	jiu li piao xiang	1
+九岭村	jiu ling cun	1
+九岭山	jiu ling shan	1
+九岭子	jiu ling zi	1
+九龙	jiu long	1
+九龙坝	jiu long ba	1
+九龙场	jiu long chang	1
+九龙村	jiu long cun	1
+九龙洞	jiu long dong	1
+九龙沟	jiu long gou	1
+九龙观	jiu long guan	1
+九龙观村	jiu long guan cun	1
+九龙咀村	jiu long ju cun	1
+九龙庙	jiu long miao	1
+九龙山	jiu long shan	1
+九龙山村	jiu long shan cun	1
+九龙寺	jiu long si	1
+九龙乡	jiu long xiang	1
+九龙寨	jiu long zhai	1
+九曲村	jiu qu cun	1
+九树村	jiu shu cun	1
+九头沟	jiu tou gou	1
+九湾村	jiu wan cun	1
+九湾子	jiu wan zi	1
+久阳山村	jiu yang shan cun	1
+桔凤垭	ju feng ya	1
+炬光	ju guang	1
+炬光村	ju guang cun	1
+炬光乡	ju guang xiang	1
+居家超市	ju jia chao shi	1
+聚龙砂锅居	ju long sha guo ju	1
+巨龙镇	ju long zhen	1
+巨石乡	ju shi xiang	1
+聚仙宫	ju xian gong	1
+卷洞村	juan dong cun	1
+卷洞门	juan dong men	1
+卷洞桥	juan dong qiao	1
+绢纺厂	juan fang chang	1
+骏达小区	jun da xiao qu	1
+骏马村	jun ma cun	1
+军民桥	jun min qiao	1
+开汉楼景区	kai han lou jing qu	1
+开河村	kai he cun	1
+开山村	kai shan cun	1
+开山寺	kai shan si	1
+开源村	kai yuan cun	1
+开元乡	kai yuan xiang	1
+康达汽配	kang da qi pei	1
+康河村	kang he cun	1
+康家坝	kang jia ba	1
+康家沟	kang jia gou	1
+康家河	kang jia he	1
+康家梁	kang jia liang	1
+康家庙	kang jia miao	1
+康家湾	kang jia wan	1
+康路汽配	kang lu qi pei	1
+康奈	kang nai	1
+康宁村	kang ning cun	1
+康寨	kang zhai	1
+康寨村	kang zhai cun	1
+康庄村	kang zhuang cun	1
+考试山	kao shi shan	1
+柯家沟	ke jia gou	1
+柯家湾	ke jia wan	1
+柯家垭村	ke jia ya cun	1
+科苑街口	ke yuan jie kou	1
+孔家坝	kong jia ba	1
+孔家山	kong jia shan	1
+孔雀村	kong que cun	1
+孔雀洞	kong que dong	1
+孔雀乡	kong que xiang	1
+崆峒村	kong tong cun	1
+孔子山	kong zi shan	1
+寇家沟	kou jia gou	1
+寇家湾	kou jia wan	1
+口腔医院	kou qiang yi yuan	1
+库楼坝	ku lou ba	1
+苦竹沟	ku zhu gou	1
+苦主林	ku zhu lin	1
+苦竹林	ku zhu lin	1
+垮石岩	kua shi yan	1
+快活岭	kuai huo ling	1
+快活岭村	kuai huo ling cun	1
+匡威	kuang wei	1
+葵花村	kui hua cun	1
+奎星村	kui xing cun	1
+奎星街	kui xing jie	1
+奎星苑	kui xing yuan	1
+昆龙山	kun long shan	1
+昆山村	kun shan cun	1
+喇叭咀	la ba ju	1
+来顶	lai ding	1
+来凤村	lai feng cun	1
+赖家坝	lai jia ba	1
+赖家沟	lai jia gou	1
+来龙村	lai long cun	1
+来龙桥	lai long qiao	1
+来龙桥村	lai long qiao cun	1
+来龙山	lai long shan	1
+来龙山村	lai long shan cun	1
+来苏乡	lai su xiang	1
+来仪乡	lai yi xiang	1
+癞子沟	lai zi gou	1
+兰沟	lan gou	1
+兰花村	lan hua cun	1
+兰家坝	lan jia ba	1
+兰家沟	lan jia gou	1
+兰家沟村	lan jia gou cun	1
+兰家坪	lan jia ping	1
+兰家桥	lan jia qiao	1
+兰家湾	lan jia wan	1
+兰庙村	lan miao cun	1
+烂庙子	lan miao zi	1
+烂泥村	lan ni cun	1
+滥泥沟	lan ni gou	1
+烂泥沟	lan ni gou	1
+烂泥沟村	lan ni gou cun	1
+蓝天白云	lan tian bai yun	1
+兰武	lan wu	1
+阆中	lang zhong	1
+阆中宾馆	lang zhong bin guan	1
+阆中市	lang zhong shi	1
+阆中市公安局	lang zhong shi gong an ju	1
+阆中市交通局	lang zhong shi jiao tong ju	1
+阆中市民政局	lang zhong shi min zheng ju	1
+阆中市人民医院	lang zhong shi ren min yi yuan	1
+阆中市人事局	lang zhong shi ren shi ju	1
+阆中市政府	lang zhong shi zheng fu	1
+老板沟	lao ban gou	1
+老北京涮羊肉	lao bei jing shuan yang rou	1
+老柴沟	lao chai gou	1
+老成山	lao cheng shan	1
+老大山	lao da shan	1
+老店村	lao dian cun	1
+劳动村	lao dong cun	1
+老房村	lao fang cun	1
+老房沟	lao fang gou	1
+老房里	lao fang li	1
+老房子	lao fang zi	1
+老房子湾	lao fang zi wan	1
+老坟山	lao fen shan	1
+老拱桥	lao gong qiao	1
+老沟	lao gou	1
+老鸹山	lao gua shan	1
+老观	lao guan	1
+老观村	lao guan cun	1
+老观咀	lao guan ju	1
+老观庙村	lao guan miao cun	1
+老鹳庙村	lao guan miao cun	1
+老观庙桥	lao guan miao qiao	1
+老观音	lao guan yin	1
+老观镇	lao guan zhen	1
+老河沟	lao he gou	1
+老河里	lao he li	1
+老虎坪	lao hu ping	1
+老荒沟	lao huang gou	1
+老家沟	lao jia gou	1
+老家沟村	lao jia gou cun	1
+老家湾	lao jia wan	1
+老家院	lao jia yuan	1
+老角垭	lao jiao ya	1
+老角垭口	lao jiao ya kou	1
+老街村	lao jie cun	1
+老君村	lao jun cun	1
+老君观	lao jun guan	1
+老君庙	lao jun miao	1
+老君山	lao jun shan	1
+老君山村	lao jun shan cun	1
+老君堂村	lao jun tang cun	1
+老君塘村	lao jun tang cun	1
+老君寨	lao jun zhai	1
+老君镇	lao jun zhen	1
+老林沟	lao lin gou	1
+老林头	lao lin tou	1
+老林湾	lao lin wan	1
+老林镇	lao lin zhen	1
+老龙山	lao long shan	1
+老马山	lao ma shan	1
+老木湾	lao mu wan	1
+老木乡	lao mu xiang	1
+老木垭	lao mu ya	1
+老木垭村	lao mu ya cun	1
+老牛沟	lao niu gou	1
+老牛沟村	lao niu gou cun	1
+老牛山	lao niu shan	1
+老牛湾	lao niu wan	1
+老人沟	lao ren gou	1
+老蛇沟	lao she gou	1
+老石坎	lao shi kan	1
+老土村	lao tu cun	1
+老挖沟	lao wa gou	1
+老塆	lao wan	1
+老湾	lao wan	1
+老湾里	lao wan li	1
+老王庙	lao wang miao	1
+老五村	lao wu cun	1
+老屋沟	lao wu gou	1
+老屋基	lao wu ji	1
+老屋坪	lao wu ping	1
+老屋坡	lao wu po	1
+老乌山	lao wu shan	1
+老屋头	lao wu tou	1
+老屋湾	lao wu wan	1
+老乌鸦	lao wu ya	1
+老屋院	lao wu yuan	1
+老西桥	lao xi qiao	1
+老鸦山	lao ya shan	1
+老鸦塘	lao ya tang	1
+老鸦寨	lao ya zhai	1
+老鸦镇	lao ya zhen	1
+老窑沟	lao yao gou	1
+老银山	lao yin shan	1
+老鹰沟	lao ying gou	1
+老鹰咀	lao ying ju	1
+老鹰岩	lao ying yan	1
+老鹰寨	lao ying zhai	1
+老油坊	lao you fang	1
+老寨	lao zhai	1
+老寨子	lao zhai zi	1
+老张家	lao zhang jia	1
+乐安村	le an cun	1
+乐安桥	le an qiao	1
+乐兴乡	le xing xiang	1
+乐园村	le yuan cun	1
+肋巴山	lei ba shan	1
+雷打石	lei da shi	1
+雷打树	lei da shu	1
+雷凤山	lei feng shan	1
+雷家坝	lei jia ba	1
+雷家沟	lei jia gou	1
+雷家沟村	lei jia gou cun	1
+雷家山	lei jia shan	1
+雷家湾	lei jia wan	1
+雷家湾村	lei jia wan cun	1
+蕾蕾幼儿园	lei lei you er yuan	1
+雷鸣村	lei ming cun	1
+雷神庙	lei shen miao	1
+雷音寺	lei yin si	1
+冷水沟	leng shui gou	1
+冷水沟村	leng shui gou cun	1
+冷水垭	leng shui ya	1
+里坝镇	li ba zhen	1
+李朝沟村	li chao gou cun	1
+里程村	li cheng cun	1
+李村沟	li cun gou	1
+李渡镇	li du zhen	1
+李国山	li guo shan	1
+利华村	li hua cun	1
+梨花村	li hua cun	1
+李基山	li ji shan	1
+李家岸	li jia an	1
+李家庵	li jia an	1
+李家坝	li jia ba	1
+黎家坝	li jia ba	1
+李家坝村	li jia ba cun	1
+李家边	li jia bian	1
+李家祠堂	li jia ci tang	1
+李家村	li jia cun	1
+李家大沟	li jia da gou	1
+李家大山	li jia da shan	1
+李家大湾	li jia da wan	1
+李家店	li jia dian	1
+黎家店村	li jia dian cun	1
+李家店子	li jia dian zi	1
+李家沟	li jia gou	1
+黎家沟	li jia gou	1
+李家沟村	li jia gou cun	1
+李家河	li jia he	1
+李家户	li jia hu	1
+李家角	li jia jiao	1
+李家井	li jia jing	1
+李家咀	li jia ju	1
+李家梁	li jia liang	1
+李家庙	li jia miao	1
+李家庙村	li jia miao cun	1
+李家排	li jia pai	1
+李家坪	li jia ping	1
+李家坪村	li jia ping cun	1
+李家坡	li jia po	1
+李家桥	li jia qiao	1
+黎家桥	li jia qiao	1
+李家桥村	li jia qiao cun	1
+李家山	li jia shan	1
+李家山村	li jia shan cun	1
+李家塆	li jia wan	1
+李家弯	li jia wan	1
+李家湾	li jia wan	1
+黎家湾	li jia wan	1
+李家湾村	li jia wan cun	1
+李家垭	li jia ya	1
+李家垭口	li jia ya kou	1
+李家堰	li jia yan	1
+李家岩	li jia yan	1
+李家院	li jia yuan	1
+李家园子	li jia yuan zi	1
+李家院子	li jia yuan zi	1
+李家寨	li jia zhai	1
+李家寨村	li jia zhai cun	1
+李家镇	li jia zhen	1
+李家嘴	li jia zui	1
+李家嘴村	li jia zui cun	1
+丽景花园	li jing hua yuan	1
+利郎男装	li lang nan zhuang	1
+利民村	li min cun	1
+黎明村	li ming cun	1
+梨木村	li mu cun	1
+李宁专卖店	li ning zhuan mai dian	1
+梨坪	li ping	1
+梨坪村	li ping cun	1
+黎坪村	li ping cun	1
+李桥乡	li qiao xiang	1
+立山	li shan	1
+立山村	li shan cun	1
+立山寨	li shan zhai	1
+立山镇	li shan zhen	1
+立石沟	li shi gou	1
+立石子	li shi zi	1
+梨树	li shu	1
+梨树村	li shu cun	1
+梨树沟	li shu gou	1
+梨树沟村	li shu gou cun	1
+梨树坪	li shu ping	1
+梨树湾	li shu wan	1
+梨树垭	li shu ya	1
+犁头山	li tou shan	1
+利溪镇	li xi zhen	1
+丽影婚纱	li ying hun sha	1
+鲤鱼	li yu	1
+鲤鱼村	li yu cun	1
+鲤鱼石	li yu shi	1
+梨园村	li yuan cun	1
+礼乐乡	li yue xiang	1
+李中山	li zhong shan	1
+李庄村	li zhuang cun	1
+梨子	li zi	1
+李子坝	li zi ba	1
+梨子坝	li zi ba	1
+栗子坝村	li zi ba cun	1
+梨子村	li zi cun	1
+李子沟	li zi gou	1
+李子沟村	li zi gou cun	1
+梨子坪	li zi ping	1
+梨子山	li zi shan	1
+李子弯	li zi wan	1
+李子湾	li zi wan	1
+李子垭	li zi ya	1
+梨子垭	li zi ya	1
+李子垭村	li zi ya cun	1
+梨子园	li zi yuan	1
+梨子园村	li zi yuan cun	1
+莲池	lian chi	1
+莲池村	lian chi cun	1
+莲池乡	lian chi xiang	1
+联工村	lian gong cun	1
+联合村	lian he cun	1
+莲花池	lian hua chi	1
+莲花村	lian hua cun	1
+莲花沟	lian hua gou	1
+莲花岭	lian hua ling	1
+莲花山	lian hua shan	1
+莲花山村	lian hua shan cun	1
+莲花石村	lian hua shi cun	1
+莲花寺	lian hua si	1
+莲花台	lian hua tai	1
+莲花台村	lian hua tai cun	1
+莲花塘村	lian hua tang cun	1
+联盟村	lian meng cun	1
+连山村	lian shan cun	1
+连山寺	lian shan si	1
+连山湾	lian shan wan	1
+联升村	lian sheng cun	1
+莲台村	lian tai cun	1
+莲台寺	lian tai si	1
+连心桥	lian xin qiao	1
+炼油厂	lian you chang	1
+两岔	liang cha	1
+两岔村	liang cha cun	1
+梁大山	liang da shan	1
+两峰	liang feng	1
+凉风村	liang feng cun	1
+凉风乡	liang feng xiang	1
+凉凤垭	liang feng ya	1
+凉风垭	liang feng ya	1
+梁桂村	liang gui cun	1
+两河村	liang he cun	1
+两河口	liang he kou	1
+两河口村	liang he kou cun	1
+两河塘	liang he tang	1
+梁家坝	liang jia ba	1
+梁家坝村	liang jia ba cun	1
+梁家槽	liang jia cao	1
+梁家店村	liang jia dian cun	1
+梁家渡	liang jia du	1
+梁家坟	liang jia fen	1
+梁家沟	liang jia gou	1
+梁家沟村	liang jia gou cun	1
+梁家河	liang jia he	1
+梁家咀	liang jia ju	1
+梁家坪	liang jia ping	1
+梁家桥	liang jia qiao	1
+梁家山	liang jia shan	1
+梁家山村	liang jia shan cun	1
+梁家弯	liang jia wan	1
+梁家湾	liang jia wan	1
+梁家堰	liang jia yan	1
+两路村	liang lu cun	1
+两路口	liang lu kou	1
+两路口村	liang lu kou cun	1
+两路乡	liang lu xiang	1
+凉桥村	liang qiao cun	1
+凉泉村	liang quan cun	1
+梁山村	liang shan cun	1
+凉水村	liang shui cun	1
+凉水井	liang shui jing	1
+凉水井村	liang shui jing cun	1
+凉水湾	liang shui wan	1
+凉水乡	liang shui xiang	1
+凉亭子	liang ting zi	1
+亮垭	liang ya	1
+亮垭村	liang ya cun	1
+凉垭乡	liang ya xiang	1
+亮垭子	liang ya zi	1
+梁子山	liang zi shan	1
+梁子上	liang zi shang	1
+廖家坝	liao jia ba	1
+廖家沟	liao jia gou	1
+廖家沟村	liao jia gou cun	1
+廖家咀	liao jia ju	1
+廖家梁	liao jia liang	1
+廖家坪	liao jia ping	1
+廖家山	liao jia shan	1
+廖家弯	liao jia wan	1
+廖家湾	liao jia wan	1
+廖家院子	liao jia yuan zi	1
+蓼叶村	liao ye cun	1
+蓼叶镇	liao ye zhen	1
+燎原村	liao yuan cun	1
+林坝村	lin ba cun	1
+林家坝	lin jia ba	1
+林家店	lin jia dian	1
+林家沟	lin jia gou	1
+蔺家沟	lin jia gou	1
+林家沟村	lin jia gou cun	1
+林家河	lin jia he	1
+林家梁	lin jia liang	1
+林家湾	lin jia wan	1
+林家院	lin jia yuan	1
+林家寨	lin jia zhai	1
+临江北路	lin jiang bei lu	1
+临江村	lin jiang cun	1
+临江坪	lin jiang ping	1
+临江乡	lin jiang xiang	1
+临江镇	lin jiang zhen	1
+琳琅村	lin lang cun	1
+霖水村	lin shui cun	1
+临溪村	lin xi cun	1
+临溪街口	lin xi jie kou	1
+林荫	lin yin	1
+林荫村	lin yin cun	1
+灵宝山	ling bao shan	1
+灵官村	ling guan cun	1
+灵官庙	ling guan miao	1
+灵观音	ling guan yin	1
+陵江村	ling jiang cun	1
+灵鹫镇	ling jiu zhen	1
+玲珑山	ling long shan	1
+玲珑乡	ling long xiang	1
+灵神村	ling shen cun	1
+灵神庙	ling shen miao	1
+灵台村	ling tai cun	1
+灵影寺	ling ying si	1
+凌云山村	ling yun shan cun	1
+凌云山风景区	ling yun shan feng jing qu	1
+凌云寺	ling yun si	1
+柳坝村	liu ba cun	1
+六方村	liu fang cun	1
+刘家坝	liu jia ba	1
+刘家坝村	liu jia ba cun	1
+刘家塝	liu jia bang	1
+刘家边	liu jia bian	1
+刘家祠堂	liu jia ci tang	1
+六家沟	liu jia gou	1
+刘家沟	liu jia gou	1
+柳家沟	liu jia gou	1
+刘家沟村	liu jia gou cun	1
+柳家沟村	liu jia gou cun	1
+刘家咀	liu jia ju	1
+刘家坎	liu jia kan	1
+刘家庙	liu jia miao	1
+刘家庙村	liu jia miao cun	1
+刘家坪	liu jia ping	1
+刘家坪村	liu jia ping cun	1
+刘家坡村	liu jia po cun	1
+刘家山	liu jia shan	1
+刘家塆	liu jia wan	1
+刘家弯	liu jia wan	1
+刘家湾	liu jia wan	1
+刘家湾村	liu jia wan cun	1
+刘家窝	liu jia wo	1
+刘家巷村	liu jia xiang cun	1
+刘家垭	liu jia ya	1
+刘家垭村	liu jia ya cun	1
+刘家院子	liu jia yuan zi	1
+刘家嘴	liu jia zui	1
+刘家嘴村	liu jia zui cun	1
+六角场	liu jiao chang	1
+六角冲	liu jiao chong	1
+六角山	liu jiao shan	1
+流金岁月	liu jin sui yue	1
+刘兰沟	liu lan gou	1
+琉璃寺村	liu li si cun	1
+柳林村	liu lin cun	1
+柳林沟	liu lin gou	1
+柳林路	liu lin lu	1
+柳林子	liu lin zi	1
+流马镇	liu ma zhen	1
+柳树村	liu shu cun	1
+柳树店	liu shu dian	1
+柳树店村	liu shu dian cun	1
+柳树沟	liu shu gou	1
+柳树塆	liu shu wan	1
+柳树弯	liu shu wan	1
+柳树湾	liu shu wan	1
+柳树湾村	liu shu wan cun	1
+柳树乡	liu shu xiang	1
+柳滩乡	liu tan xiang	1
+柳湾	liu wan	1
+柳溪桥	liu xi qiao	1
+柳垭村	liu ya cun	1
+柳垭镇	liu ya zhen	1
+六一村	liu yi cun	1
+柳驿乡	liu yi xiang	1
+柳荫村	liu yin cun	1
+龙安村	long an cun	1
+龙坝村	long ba cun	1
+龙奔村	long ben cun	1
+龙蚕镇	long can zhen	1
+龙城村	long cheng cun	1
+龙池山	long chi shan	1
+龙池乡	long chi xiang	1
+龙顶村	long ding cun	1
+龙洞村	long dong cun	1
+龙洞沟	long dong gou	1
+龙洞坪	long dong ping	1
+龙洞山	long dong shan	1
+龙洞寺	long dong si	1
+龙洞湾	long dong wan	1
+龙洞子	long dong zi	1
+龙耳山	long er shan	1
+龙凤场	long feng chang	1
+龙凤村	long feng cun	1
+龙凤山	long feng shan	1
+龙凤山村	long feng shan cun	1
+龙凤乡	long feng xiang	1
+龙佛	long fo	1
+龙佛寺	long fo si	1
+龙伏乡	long fu xiang	1
+龙岗村	long gang cun	1
+龙岗山	long gang shan	1
+龙岗寨	long gang zhai	1
+龙宫村	long gong cun	1
+龙骨村	long gu cun	1
+龙观村	long guan cun	1
+龙桂村	long gui cun	1
+龙桂乡	long gui xiang	1
+龙河桥	long he qiao	1
+龙虎村	long hu cun	1
+龙虎山	long hu shan	1
+龙华寺村	long hua si cun	1
+龙家村	long jia cun	1
+龙家沟	long jia gou	1
+龙家沟村	long jia gou cun	1
+龙家坪	long jia ping	1
+龙家桥	long jia qiao	1
+龙家湾	long jia wan	1
+龙家院子	long jia yuan zi	1
+龙角村	long jiao cun	1
+龙角山	long jiao shan	1
+龙金村	long jin cun	1
+龙井坝	long jing ba	1
+龙井村	long jing cun	1
+龙颈村	long jing cun	1
+龙井沟	long jing gou	1
+龙井湾	long jing wan	1
+龙岭镇	long ling zhen	1
+龙马村	long ma cun	1
+龙马山	long ma shan	1
+龙马镇	long ma zhen	1
+龙门出口	long men chu kou	1
+龙门村	long men cun	1
+龙门沟	long men gou	1
+龙门观	long men guan	1
+龙门桥村	long men qiao cun	1
+龙门人	long men ren	1
+龙门垭	long men ya	1
+龙门寨	long men zhai	1
+龙门镇	long men zhen	1
+龙庙乡	long miao xiang	1
+龙蟠镇	long pan zhen	1
+龙坪村	long ping cun	1
+龙坪乡	long ping xiang	1
+龙桥	long qiao	1
+龙桥村	long qiao cun	1
+龙桥乡	long qiao xiang	1
+龙泉村	long quan cun	1
+龙泉沟	long quan gou	1
+龙泉观	long quan guan	1
+龙泉山村	long quan shan cun	1
+龙泉寺	long quan si	1
+龙泉寺村	long quan si cun	1
+龙泉乡	long quan xiang	1
+龙泉镇	long quan zhen	1
+龙圈子	long quan zi	1
+龙山村	long shan cun	1
+龙山驿	long shan yi	1
+龙神庙	long shen miao	1
+龙神垭	long shen ya	1
+龙胜宾馆	long sheng bin guan	1
+龙胜村	long sheng cun	1
+龙狮村	long shi cun	1
+龙宿村	long su cun	1
+龙台村	long tai cun	1
+龙泰山	long tai shan	1
+龙滩	long tan	1
+龙潭	long tan	1
+龙滩村	long tan cun	1
+龙潭村	long tan cun	1
+龙潭沟村	long tan gou cun	1
+龙滩河	long tan he	1
+龙滩寺	long tan si	1
+龙潭子	long tan zi	1
+龙塘村	long tang cun	1
+龙塘沟	long tang gou	1
+龙塘子	long tang zi	1
+龙田湾	long tian wan	1
+龙头庵	long tou an	1
+龙头村	long tou cun	1
+龙头沟	long tou gou	1
+龙头庙	long tou miao	1
+龙头桥	long tou qiao	1
+龙头桥村	long tou qiao cun	1
+龙头山	long tou shan	1
+龙头寺	long tou si	1
+龙头寨村	long tou zhai cun	1
+龙王村	long wang cun	1
+龙王井	long wang jing	1
+龙王庙	long wang miao	1
+龙王庙村	long wang miao cun	1
+龙王山	long wang shan	1
+龙王山村	long wang shan cun	1
+龙王塘	long wang tang	1
+龙王塘村	long wang tang cun	1
+龙王寨	long wang zhai	1
+龙兴村	long xing cun	1
+龙兴寺	long xing si	1
+隆兴乡	long xing xiang	1
+龙垭	long ya	1
+龙岩村	long yan cun	1
+龙眼村	long yan cun	1
+龙吟水郡	long yin shui jun	1
+龙院村	long yuan cun	1
+龙云寺	long yun si	1
+龙云镇	long yun zhen	1
+龙珠村	long zhu cun	1
+娄房	lou fang	1
+楼房村	lou fang cun	1
+楼房沟	lou fang gou	1
+楼房沟村	lou fang gou cun	1
+楼房坪	lou fang ping	1
+楼房山	lou fang shan	1
+楼房上	lou fang shang	1
+楼房湾	lou fang wan	1
+楼房湾村	lou fang wan cun	1
+楼河村	lou he cun	1
+漏米垭	lou mi ya	1
+漏米岩村	lou mi yan cun	1
+楼子顶	lou zi ding	1
+楼子沟	lou zi gou	1
+楼子沟村	lou zi gou cun	1
+鲁班村	lu ban cun	1
+鲁班桥	lu ban qiao	1
+陆风汽车	lu feng qi che	1
+六合村	lu he cun	1
+六合桥	lu he qiao	1
+六合乡	lu he xiang	1
+六合小区	lu he xiao qu	1
+芦花村	lu hua cun	1
+鲁家坝	lu jia ba	1
+卢家沟	lu jia gou	1
+陆家沟	lu jia gou	1
+鲁家沟	lu jia gou	1
+卢家沟村	lu jia gou cun	1
+卢家咀	lu jia ju	1
+鲁家梁	lu jia liang	1
+卢家桥村	lu jia qiao cun	1
+卢家山	lu jia shan	1
+卢家湾	lu jia wan	1
+陆家弯	lu jia wan	1
+陆家湾	lu jia wan	1
+鲁家湾	lu jia wan	1
+鲁家院	lu jia yuan	1
+卢家寨	lu jia zhai	1
+渌井镇	lu jing zhen	1
+炉山村	lu shan cun	1
+泸溪村	lu xi cun	1
+芦溪镇	lu xi zhen	1
+乱石沟	luan shi gou	1
+乱石滩	luan shi tan	1
+乱葬坟	luan zang fen	1
+罗安	luo an	1
+罗安村	luo an cun	1
+罗坝沟	luo ba gou	1
+萝卜店	luo bo dian	1
+萝卜沟	luo bo gou	1
+罗成山	luo cheng shan	1
+罗大山	luo da shan	1
+锣鼓村	luo gu cun	1
+罗汉沟	luo han gou	1
+罗汉山	luo han shan	1
+罗汉山村	luo han shan cun	1
+罗汉寺	luo han si	1
+罗汉垭	luo han ya	1
+罗汉院	luo han yuan	1
+罗家	luo jia	1
+罗家庵	luo jia an	1
+罗家坝	luo jia ba	1
+罗家坝村	luo jia ba cun	1
+罗家边	luo jia bian	1
+罗家场	luo jia chang	1
+罗家村	luo jia cun	1
+罗家大院	luo jia da yuan	1
+罗家店村	luo jia dian cun	1
+罗家渡	luo jia du	1
+罗家沟	luo jia gou	1
+罗家沟村	luo jia gou cun	1
+罗家濠	luo jia hao	1
+罗家井	luo jia jing	1
+罗家咀	luo jia ju	1
+罗家梁	luo jia liang	1
+罗家梁村	luo jia liang cun	1
+罗家岭	luo jia ling	1
+罗家坪	luo jia ping	1
+罗家坡	luo jia po	1
+罗家桥	luo jia qiao	1
+罗家山	luo jia shan	1
+罗家塆	luo jia wan	1
+罗家弯	luo jia wan	1
+罗家湾	luo jia wan	1
+雒家湾	luo jia wan	1
+罗家湾村	luo jia wan cun	1
+罗家巷子	luo jia xiang zi	1
+罗家垭	luo jia ya	1
+罗家院	luo jia yuan	1
+罗家寨	luo jia zhai	1
+罗家镇	luo jia zhen	1
+罗家嘴	luo jia zui	1
+罗米亚	luo mi ya	1
+罗盘山	luo pan shan	1
+罗盘水	luo pan shui	1
+罗瑞卿纪念馆	luo rui qing ji nian guan	1
+锣山村	luo shan cun	1
+骆市镇	luo shi zhen	1
+螺丝滩	luo si tan	1
+罗田岩	luo tian yan	1
+螺溪河	luo xi he	1
+螺溪镇	luo xi zhen	1
+洛阳村	luo yang cun	1
+洛阳山	luo yang shan	1
+落阳山	luo yang shan	1
+洛阳田	luo yang tian	1
+吕家村	lv jia cun	1
+吕家沟	lv jia gou	1
+吕家沟村	lv jia gou cun	1
+吕家梁	lv jia liang	1
+吕家山村	lv jia shan cun	1
+吕家湾	lv jia wan	1
+绿水镇	lv shui zhen	1
+绿野小区	lv ye xiao qu	1
+马鞍包	ma an bao	1
+马鞍村	ma an cun	1
+马鞍梁	ma an liang	1
+马鞍岭	ma an ling	1
+马安山	ma an shan	1
+马鞍山	ma an shan	1
+马鞍山村	ma an shan cun	1
+马鞍寺	ma an si	1
+马鞍寨	ma an zhai	1
+马鞍镇	ma an zhen	1
+马背梁	ma bei liang	1
+马槽村	ma cao cun	1
+马槽沟	ma cao gou	1
+马槽沟村	ma cao gou cun	1
+马草湾	ma cao wan	1
+马池村	ma chi cun	1
+麻地湾	ma di wan	1
+马洞	ma dong	1
+马洞村	ma dong cun	1
+马儿包	ma er bao	1
+马耳山	ma er shan	1
+马房村	ma fang cun	1
+马坟村	ma fen cun	1
+马凤山	ma feng shan	1
+马官垭卫生站	ma guan ya wei sheng zhan	1
+麻光庙	ma guang miao	1
+蚂蝗堰	ma huang yan	1
+马回乡	ma hui xiang	1
+马家坝	ma jia ba	1
+马家包	ma jia bao	1
+马家边	ma jia bian	1
+马家场	ma jia chang	1
+马家祠	ma jia ci	1
+马家坟	ma jia fen	1
+马家坟村	ma jia fen cun	1
+马家沟	ma jia gou	1
+麻家沟	ma jia gou	1
+马家沟村	ma jia gou cun	1
+马家河	ma jia he	1
+马家户	ma jia hu	1
+马家咀	ma jia ju	1
+马家梁	ma jia liang	1
+马家庙	ma jia miao	1
+马家庙村	ma jia miao cun	1
+马家坪	ma jia ping	1
+马家坪村	ma jia ping cun	1
+马家坡	ma jia po	1
+马家桥村	ma jia qiao cun	1
+马家山	ma jia shan	1
+马家山村	ma jia shan cun	1
+马家山上	ma jia shan shang	1
+麻家寺	ma jia si	1
+马家弯	ma jia wan	1
+马家湾	ma jia wan	1
+马家湾村	ma jia wan cun	1
+马家乡	ma jia xiang	1
+马家垭	ma jia ya	1
+马家垭村	ma jia ya cun	1
+马家岩	ma jia yan	1
+马家嘴	ma jia zui	1
+马家嘴村	ma jia zui cun	1
+马兰坝	ma lan ba	1
+马兰沟	ma lan gou	1
+马莲沟	ma lian gou	1
+马连沟	ma lian gou	1
+马梁村	ma liang cun	1
+马铃村	ma ling cun	1
+麻柳	ma liu	1
+麻柳村	ma liu cun	1
+麻柳沟	ma liu gou	1
+麻柳坪	ma liu ping	1
+麻柳山	ma liu shan	1
+麻柳湾	ma liu wan	1
+麻柳湾村	ma liu wan cun	1
+马龙村	ma long cun	1
+马路乡	ma lu xiang	1
+马路岩	ma lu yan	1
+马马石	ma ma shi	1
+玛瑙村	ma nao cun	1
+马脑村	ma nao cun	1
+马脑壳	ma nao ke	1
+玛瑙山	ma nao shan	1
+马脑山	ma nao shan	1
+马跑泉	ma pao quan	1
+马跑泉村	ma pao quan cun	1
+马坪村	ma ping cun	1
+马桑沟	ma sang gou	1
+马桑坪	ma sang ping	1
+马桑坪村	ma sang ping cun	1
+马桑坡	ma sang po	1
+马桑垭村	ma sang ya cun	1
+马山垭	ma shan ya	1
+马上包	ma shang bao	1
+马上梁	ma shang liang	1
+马上坪	ma shang ping	1
+麻石沟	ma shi gou	1
+马市铺	ma shi pu	1
+马市铺路	ma shi pu lu	1
+麻石湾	ma shi wan	1
+麻石垭	ma shi ya	1
+马滩村	ma tan cun	1
+马蹄沟	ma ti gou	1
+马蹄岭	ma ti ling	1
+马桶盖	ma tong gai	1
+马头寨	ma tou zhai	1
+马湾村	ma wan cun	1
+马王乡	ma wang xiang	1
+马王寨	ma wang zhai	1
+马腰山	ma yao shan	1
+麻扎桥村	ma zha qiao cun	1
+马子河	ma zi he	1
+麻子河	ma zi he	1
+麻子山	ma zi shan	1
+麦香浓	mai xiang nong	1
+麦秀路	mai xiu lu	1
+满福坝	man fu ba	1
+漫莎	man sha	1
+毛坝子	mao ba zi	1
+茅坝子	mao ba zi	1
+毛坝子村	mao ba zi cun	1
+猫鼻子	mao bi zi	1
+茅草坝	mao cao ba	1
+茅草顶	mao cao ding	1
+茅草梁	mao cao liang	1
+茅草坡	mao cao po	1
+茅店子	mao dian zi	1
+猫顶	mao ding	1
+猫儿坝	mao er ba	1
+猫儿顶	mao er ding	1
+猫儿洞	mao er dong	1
+猫儿沟	mao er gou	1
+猫儿沟村	mao er gou cun	1
+猫儿井村	mao er jing cun	1
+猫儿梁	mao er liang	1
+猫儿坪	mao er ping	1
+猫儿山	mao er shan	1
+猫儿山村	mao er shan cun	1
+猫儿寺	mao er si	1
+猫儿湾	mao er wan	1
+猫儿岩	mao er yan	1
+猫儿寨	mao er zhai	1
+猫儿嘴	mao er zui	1
+毛沟	mao gou	1
+毛狗湾	mao gou wan	1
+毛官村	mao guan cun	1
+帽盒村	mao he cun	1
+冒河山	mao he shan	1
+帽盒山	mao he shan	1
+冒火山	mao huo shan	1
+毛家坝	mao jia ba	1
+毛家祠堂	mao jia ci tang	1
+毛家店	mao jia dian	1
+毛家饭店	mao jia fan dian	1
+毛家沟	mao jia gou	1
+毛家沟村	mao jia gou cun	1
+毛家咀	mao jia ju	1
+毛家庙	mao jia miao	1
+毛家桥村	mao jia qiao cun	1
+毛家弯	mao jia wan	1
+毛家湾	mao jia wan	1
+茅坪村	mao ping cun	1
+毛坡	mao po	1
+毛山沟	mao shan gou	1
+茅湾	mao wan	1
+茂溪村	mao xi cun	1
+毛垭	mao ya	1
+茂源路	mao yuan lu	1
+毛寨子	mao zhai zi	1
+帽子顶	mao zi ding	1
+毛嘴	mao zui	1
+梅家坝	mei jia ba	1
+梅家湾	mei jia wan	1
+梅家乡	mei jia xiang	1
+梅家寨村	mei jia zhai cun	1
+梅乐	mei le	1
+梅乐村	mei le cun	1
+美丽港	mei li gang	1
+梅坡	mei po	1
+梅坡村	mei po cun	1
+眉山村	mei shan cun	1
+眉山寺	mei shan si	1
+煤炭坡	mei tan po	1
+梅垭村	mei ya cun	1
+梅子沟	mei zi gou	1
+梅子河	mei zi he	1
+梅子坡	mei zi po	1
+梅子山	mei zi shan	1
+梅子滩	mei zi tan	1
+梅子湾	mei zi wan	1
+梅子垭	mei zi ya	1
+梅子垭村	mei zi ya cun	1
+门石	men shi	1
+蒙家沟	meng jia gou	1
+孟家弯	meng jia wan	1
+孟家湾	meng jia wan	1
+蒙山寨	meng shan zhai	1
+檬垭乡	meng ya xiang	1
+檬子村	meng zi cun	1
+檬子桥	meng zi qiao	1
+檬子垭	meng zi ya	1
+米家	mi jia	1
+米兰洗涤	mi lan xi di	1
+弥勒寺	mi le si	1
+弥陀寺	mi tuo si	1
+弥陀寺村	mi tuo si cun	1
+棉花店	mian hua dian	1
+棉花山	mian hua shan	1
+面面俱道	mian mian ju dao	1
+庙坝村	miao ba cun	1
+庙儿沟	miao er gou	1
+庙儿梁	miao er liang	1
+庙儿山	miao er shan	1
+庙儿嘴	miao er zui	1
+妙高镇	miao gao zhen	1
+庙沟	miao gou	1
+庙沟村	miao gou cun	1
+苗家岭	miao jia ling	1
+庙梁村	miao liang cun	1
+庙岭	miao ling	1
+庙岭村	miao ling cun	1
+庙山沟	miao shan gou	1
+庙台山	miao tai shan	1
+庙湾	miao wan	1
+庙垭村	miao ya cun	1
+庙子沟	miao zi gou	1
+庙子沟村	miao zi gou cun	1
+庙子梁	miao zi liang	1
+庙子坪	miao zi ping	1
+庙子坡	miao zi po	1
+庙子山	miao zi shan	1
+庙子弯	miao zi wan	1
+庙子湾	miao zi wan	1
+民安村	min an cun	1
+民和花园	min he hua yuan	1
+民生村	min sheng cun	1
+民兴村	min xing cun	1
+民乐村	min yue cun	1
+民主村	min zhu cun	1
+明昌	ming chang	1
+明道村	ming dao cun	1
+明德乡	ming de xiang	1
+明灯村	ming deng cun	1
+明光村	ming guang cun	1
+明家坝	ming jia ba	1
+鸣龙镇	ming long zhen	1
+明清村	ming qing cun	1
+名人超市	ming ren chao shi	1
+明天影城	ming tian ying cheng	1
+明星村	ming xing cun	1
+明垭子	ming ya zi	1
+明阳村	ming yang cun	1
+名羊天下	ming yang tian xia	1
+明宇大酒店	ming yu da jiu dian	1
+明月村	ming yue cun	1
+明月沟	ming yue gou	1
+明月山庄	ming yue shan zhuang	1
+明月小区	ming yue xiao qu	1
+明珠医院	ming zhu yi yuan	1
+缪家湾	miu jia wan	1
+磨刀岭	mo dao ling	1
+磨刀石村	mo dao shi cun	1
+磨刀溪	mo dao xi	1
+模范上街	mo fan shang jie	1
+模范下街	mo fan xia jie	1
+磨房沟	mo fang gou	1
+磨沟	mo gou	1
+磨合村	mo he cun	1
+莫家店	mo jia dian	1
+莫家沟	mo jia gou	1
+莫家桥村	mo jia qiao cun	1
+莫家山	mo jia shan	1
+莫家湾	mo jia wan	1
+磨盘村	mo pan cun	1
+磨盘沟	mo pan gou	1
+磨盘岭	mo pan ling	1
+磨盘山	mo pan shan	1
+磨盘乡	mo pan xiang	1
+磨滩村	mo tan cun	1
+磨垭	mo ya	1
+墨子沟	mo zi gou	1
+磨子沟	mo zi gou	1
+磨子山	mo zi shan	1
+磨子湾	mo zi wan	1
+磨子岩	mo zi yan	1
+牟家坝	mou jia ba	1
+牟家沟	mou jia gou	1
+牟家湾	mou jia wan	1
+睦坝	mu ba	1
+睦坝乡	mu ba xiang	1
+木厂沟	mu chang gou	1
+木场沟	mu chang gou	1
+木城村	mu cheng cun	1
+木顶乡	mu ding xiang	1
+木顶子	mu ding zi	1
+木高桥	mu gao qiao	1
+穆家坝	mu jia ba	1
+木家村	mu jia cun	1
+母家沟	mu jia gou	1
+穆家坪	mu jia ping	1
+母家湾	mu jia wan	1
+木角乡	mu jiao xiang	1
+木兰乡	mu lan xiang	1
+木老	mu lao	1
+木老乡	mu lao xiang	1
+木林森	mu lin sen	1
+木罗村	mu luo cun	1
+木马岭	mu ma ling	1
+木桥	mu qiao	1
+木桥沟	mu qiao gou	1
+木梳村	mu shu cun	1
+木樨村	mu xi cun	1
+木溪村	mu xi cun	1
+木垭镇	mu ya zhen	1
+木芋山	mu yu shan	1
+母猪洞	mu zhu dong	1
+母猪寨	mu zhu zhai	1
+母子沟	mu zi gou	1
+奶奶山	nai nai shan	1
+南部汽车站	nan bu qi che zhan	1
+南部县	nan bu xian	1
+南部县财政局	nan bu xian cai zheng ju	1
+南部县公安局	nan bu xian gong an ju	1
+南部县交通局	nan bu xian jiao tong ju	1
+南部县教育局	nan bu xian jiao yu ju	1
+南部县人民医院	nan bu xian ren min yi yuan	1
+南部县人事局	nan bu xian ren shi ju	1
+南部县邮政局	nan bu xian you zheng ju	1
+南部县政府	nan bu xian zheng fu	1
+南长沟	nan chang gou	1
+南充八中	nan chong ba zhong	1
+南充大酒店	nan chong da jiu dian	1
+南充大剧院	nan chong da ju yuan	1
+南充电大	nan chong dian da	1
+南充东方医院	nan chong dong fang yi yuan	1
+南充东站	nan chong dong zhan	1
+南充港	nan chong gang	1
+南充高中	nan chong gao zhong	1
+南充花园	nan chong hua yuan	1
+南充九中	nan chong jiu zhong	1
+南充六中	nan chong liu zhong	1
+南充女子医院	nan chong nv zi yi yuan	1
+南充汽车客运站	nan chong qi che ke yun zhan	1
+南充七中	nan chong qi zhong	1
+南充人才市场	nan chong ren cai shi chang	1
+南充日报	nan chong ri bao	1
+南充市	nan chong shi	1
+南充市白塔中学	nan chong shi bai ta zhong xue	1
+南充市财政局	nan chong shi cai zheng ju	1
+南充市地税局	nan chong shi di shui ju	1
+南充市电业局	nan chong shi dian ye ju	1
+南充市公安局	nan chong shi gong an ju	1
+南充市工商局	nan chong shi gong shang ju	1
+南充市环保局	nan chong shi huan bao ju	1
+南充市检察院	nan chong shi jian cha yuan	1
+南充市交通局	nan chong shi jiao tong ju	1
+南充市教育局	nan chong shi jiao yu ju	1
+南充市林业局	nan chong shi lin ye ju	1
+南充市人事局	nan chong shi ren shi ju	1
+南充市审计局	nan chong shi shen ji ju	1
+南充市水利局	nan chong shi shui li ju	1
+南充市委	nan chong shi wei	1
+南充市委党校	nan chong shi wei dang xiao	1
+南充市畜牧局	nan chong shi xu mu ju	1
+南充市政府	nan chong shi zheng fu	1
+南充市职工大学	nan chong shi zhi gong da xue	1
+南充十中	nan chong shi zhong	1
+南充市中心医院	nan chong shi zhong xin yi yuan	1
+南充晚报	nan chong wan bao	1
+南充卫校	nan chong wei xiao	1
+南充五中	nan chong wu zhong	1
+南充一中	nan chong yi zhong	1
+南充站	nan chong zhan	1
+南充中心医院	nan chong zhong xin yi yuan	1
+南充中专	nan chong zhong zhuan	1
+南方沟	nan fang gou	1
+南瓜顶	nan gua ding	1
+南瓜坪	nan gua ping	1
+南海村	nan hai cun	1
+南河口	nan he kou	1
+南虹路口	nan hong lu kou	1
+南虹路四段	nan hong lu si duan	1
+南江河	nan jiang he	1
+南江乡	nan jiang xiang	1
+南路村	nan lu cun	1
+南门坝村	nan men ba cun	1
+南门北街	nan men bei jie	1
+南门口	nan men kou	1
+南门生态公园	nan men sheng tai gong yuan	1
+南岷山	nan min shan	1
+楠木村	nan mu cun	1
+楠木沟	nan mu gou	1
+楠木岭	nan mu ling	1
+楠木庙	nan mu miao	1
+楠木寺	nan mu si	1
+楠木镇	nan mu zhen	1
+南前路	nan qian lu	1
+南桥村	nan qiao cun	1
+南桥乡	nan qiao xiang	1
+南山	nan shan	1
+南山村	nan shan cun	1
+南山坪	nan shan ping	1
+南山桥	nan shan qiao	1
+南山上	nan shan shang	1
+南水沟	nan shui gou	1
+南天村	nan tian cun	1
+南天门	nan tian men	1
+南溪村	nan xi cun	1
+南溪桥	nan xi qiao	1
+楠新村	nan xin cun	1
+南新路口	nan xin lu kou	1
+南垭村	nan ya cun	1
+南燕乡	nan yan xiang	1
+南阳坝	nan yang ba	1
+南阳坝村	nan yang ba cun	1
+南洋花园	nan yang hua yuan	1
+南阳田	nan yang tian	1
+楠苑翠庭	nan yuan cui ting	1
+南岳庙村	nan yue miao cun	1
+南岳山	nan yue shan	1
+南运集团驾校	nan yun ji tuan jia xiao	1
+南子沟	nan zi gou	1
+脑壳山	nao ke shan	1
+内空寺	nei kong si	1
+内燃机厂	nei ran ji chang	1
+泥土地	ni tu di	1
+碾槽沟	nian cao gou	1
+碾盘村	nian pan cun	1
+碾盘乡	nian pan xiang	1
+碾盘垭	nian pan ya	1
+碾垭村	nian ya cun	1
+碾垭乡	nian ya xiang	1
+碾子沟	nian zi gou	1
+碾子咀	nian zi ju	1
+碾子坪	nian zi ping	1
+碾子弯	nian zi wan	1
+碾子湾	nian zi wan	1
+聂家沟	nie jia gou	1
+聂家湾	nie jia wan	1
+宁安村	ning an cun	1
+宁安巷口	ning an xiang kou	1
+宁家湾	ning jia wan	1
+牛背脊	niu bei ji	1
+牛背梁	niu bei liang	1
+牛背山	niu bei shan	1
+牛鼻梁	niu bi liang	1
+牛草坪	niu cao ping	1
+牛儿桥	niu er qiao	1
+牛家沟	niu jia gou	1
+牛家坪	niu jia ping	1
+牛角龙村	niu jiao long cun	1
+牛角山	niu jiao shan	1
+牛角塆	niu jiao wan	1
+牛角湾	niu jiao wan	1
+牛角堰	niu jiao yan	1
+牛啃土	niu ken tu	1
+牛栏沟	niu lan gou	1
+牛郎坝	niu lang ba	1
+牛郎沟	niu lang gou	1
+牛马场	niu ma chang	1
+牛眠沟	niu mian gou	1
+牛牧	niu mu	1
+牛市坎	niu shi kan	1
+牛头山	niu tou shan	1
+牛头寨	niu tou zhai	1
+牛王包	niu wang bao	1
+牛王包村	niu wang bao cun	1
+牛王庙	niu wang miao	1
+牛王庙村	niu wang miao cun	1
+牛王寨	niu wang zhai	1
+牛尾村	niu wei cun	1
+牛尾寨	niu wei zhai	1
+牛项颈	niu xiang jing	1
+牛心	niu xin	1
+牛心包	niu xin bao	1
+牛心村	niu xin cun	1
+牛仔酒吧	niu zai jiu ba	1
+牛寨子	niu zhai zi	1
+农行北城支行	nong hang bei cheng zhi hang	1
+农行大厦	nong hang da sha	1
+农贸市场	nong mao shi chang	1
+农庆村	nong qing cun	1
+农胜村	nong sheng cun	1
+农校	nong xiao	1
+农药厂	nong yao chang	1
+努力村	nu li cun	1
+女儿沟	nv er gou	1
+爬山村	pa shan cun	1
+牌坊村	pai fang cun	1
+牌坊沟	pai fang gou	1
+牌楼沟	pai lou gou	1
+牌楼沟村	pai lou gou cun	1
+盘古村	pan gu cun	1
+盘古沟	pan gu gou	1
+盘古庙	pan gu miao	1
+盘河村	pan he cun	1
+潘家坝	pan jia ba	1
+潘家村	pan jia cun	1
+潘家店	pan jia dian	1
+潘家店村	pan jia dian cun	1
+潘家沟	pan jia gou	1
+盘家沟	pan jia gou	1
+潘家沟村	pan jia gou cun	1
+潘家梁	pan jia liang	1
+潘家坪	pan jia ping	1
+潘家山	pan jia shan	1
+潘家湾	pan jia wan	1
+潘家岩	pan jia yan	1
+潘家院子	pan jia yuan zi	1
+盘龙村	pan long cun	1
+蟠龙村	pan long cun	1
+盘龙山	pan long shan	1
+蟠龙山村	pan long shan cun	1
+蟠龙寺	pan long si	1
+盘龙寨	pan long zhai	1
+蟠龙寨	pan long zhai	1
+盘龙镇	pan long zhen	1
+盘马乡	pan ma xiang	1
+盘山村	pan shan cun	1
+盘石	pan shi	1
+庞大山	pang da shan	1
+庞家坝	pang jia ba	1
+庞家村	pang jia cun	1
+庞家沟	pang jia gou	1
+庞家沟村	pang jia gou cun	1
+庞家桥	pang jia qiao	1
+庞家山	pang jia shan	1
+庞家湾	pang jia wan	1
+庞家营	pang jia ying	1
+庞家寨	pang jia zhai	1
+胖土地	pang tu di	1
+炮房沟	pao fang gou	1
+炮房沟村	pao fang gou cun	1
+跑马梁	pao ma liang	1
+跑马坪	pao ma ping	1
+跑马寨	pao ma zhai	1
+炮台村	pao tai cun	1
+炮台山	pao tai shan	1
+裴家梁	pei jia liang	1
+裴家湾	pei jia wan	1
+蓬安宾馆	peng an bin guan	1
+蓬安县	peng an xian	1
+蓬安县公安局	peng an xian gong an ju	1
+蓬安县交通局	peng an xian jiao tong ju	1
+蓬安县教育局	peng an xian jiao yu ju	1
+蓬安县人民医院	peng an xian ren min yi yuan	1
+蓬安县政府	peng an xian zheng fu	1
+彭城山	peng cheng shan	1
+彭城镇	peng cheng zhen	1
+彭家坝	peng jia ba	1
+彭家坝村	peng jia ba cun	1
+彭家沟	peng jia gou	1
+彭家沟村	peng jia gou cun	1
+彭家梁	peng jia liang	1
+彭家坪	peng jia ping	1
+彭家山	peng jia shan	1
+彭家寺村	peng jia si cun	1
+彭家湾	peng jia wan	1
+彭家堰村	peng jia yan cun	1
+彭家院	peng jia yuan	1
+蓬莱村	peng lai cun	1
+蓬山	peng shan	1
+蓬山村	peng shan cun	1
+彭屋村	peng wu cun	1
+蓬溪村	peng xi cun	1
+枇杷村	pi pa cun	1
+琵琶山	pi pa shan	1
+琵琶湾	pi pa wan	1
+琵琶乡	pi pa xiang	1
+枇杷岩	pi pa yan	1
+琵琶寨	pi pa zhai	1
+偏岩子	pian yan zi	1
+偏岩子村	pian yan zi cun	1
+平安寨	ping an zhai	1
+平城街	ping cheng jie	1
+平定村	ping ding cun	1
+坪房子	ping fang zi	1
+坪房子村	ping fang zi cun	1
+平梁村	ping liang cun	1
+平桥村	ping qiao cun	1
+平桥乡	ping qiao xiang	1
+坪山	ping shan	1
+坪上	ping shang	1
+坪上村	ping shang cun	1
+平滩村	ping tan cun	1
+平滩子	ping tan zi	1
+平头乡	ping tou xiang	1
+平头寨	ping tou zhai	1
+平寨村	ping zhai cun	1
+破屋	po wu	1
+普光村	pu guang cun	1
+蒲家岸村	pu jia an cun	1
+蒲家坝	pu jia ba	1
+浦家沟	pu jia gou	1
+蒲家沟	pu jia gou	1
+蒲家沟村	pu jia gou cun	1
+蒲家河	pu jia he	1
+蒲家坪	pu jia ping	1
+蒲家山	pu jia shan	1
+蒲家湾	pu jia wan	1
+蒲家院	pu jia yuan	1
+蒲家院子	pu jia yuan zi	1
+普岭	pu ling	1
+普岭乡	pu ling xiang	1
+葡萄沟	pu tao gou	1
+菩提村	pu ti cun	1
+普贤寺	pu xian si	1
+铺垭村	pu ya cun	1
+铺垭庙村	pu ya miao cun	1
+普照寺	pu zhao si	1
+七宝村	qi bao cun	1
+七宝山	qi bao shan	1
+七宝山村	qi bao shan cun	1
+七宝寺镇	qi bao si zhen	1
+七层山	qi ceng shan	1
+七沟村	qi gou cun	1
+气鼓山	qi gu shan	1
+旗河村	qi he cun	1
+戚家沟	qi jia gou	1
+漆家沟	qi jia gou	1
+齐家庙	qi jia miao	1
+齐家桥	qi jia qiao	1
+戚家湾	qi jia wan	1
+漆家湾	qi jia wan	1
+齐家湾	qi jia wan	1
+七涧村	qi jian cun	1
+七涧乡	qi jian xiang	1
+七口村	qi kou cun	1
+七郎庙村	qi lang miao cun	1
+七里坝	qi li ba	1
+七里村	qi li cun	1
+七里沟	qi li gou	1
+七里沟村	qi li gou cun	1
+七里派出所	qi li pai chu suo	1
+七里镇	qi li zhen	1
+麒麟村	qi lin cun	1
+七龙村	qi long cun	1
+骑龙村	qi long cun	1
+骑龙山	qi long shan	1
+骑龙乡	qi long xiang	1
+骑龙寨	qi long zhai	1
+齐庙村	qi miao cun	1
+柒牌男装	qi pai nan zhuang	1
+棋盘山	qi pan shan	1
+棋盘山村	qi pan shan cun	1
+七匹狼	qi pi lang	1
+歧山村	qi shan cun	1
+漆树村	qi shu cun	1
+漆树垭	qi shu ya	1
+齐心村	qi xin cun	1
+七星桥	qi xing qiao	1
+七星桥村	qi xing qiao cun	1
+七星寨	qi xing zhai	1
+汽修厂	qi xiu chang	1
+七一村	qi yi cun	1
+前坝	qian ba	1
+千百度	qian bai du	1
+前锋村	qian feng cun	1
+千佛庵	qian fo an	1
+千佛村	qian fo cun	1
+千佛沟	qian fo gou	1
+千佛寺村	qian fo si cun	1
+千佛岩	qian fo yan	1
+千佛寨	qian fo zhai	1
+千佛镇	qian fo zhen	1
+千鹤村	qian he cun	1
+钱家沟	qian jia gou	1
+钱家桥	qian jia qiao	1
+前进村	qian jin cun	1
+千里庙	qian li miao	1
+钱粮村	qian liang cun	1
+前门山	qian men shan	1
+千年绸都第一坊	qian nian chou du di yi fang	1
+牵牛村	qian niu cun	1
+千秋塝	qian qiu bang	1
+千秋榜	qian qiu bang	1
+千丘村	qian qiu cun	1
+千丘田	qian qiu tian	1
+千秋乡	qian qiu xiang	1
+千人洞	qian ren dong	1
+前头湾	qian tou wan	1
+强光村	qiang guang cun	1
+强华村	qiang hua cun	1
+强家坪	qiang jia ping	1
+桥坝	qiao ba	1
+桥坝村	qiao ba cun	1
+桥沟	qiao gou	1
+桥河	qiao he	1
+桥河沟	qiao he gou	1
+乔家沟	qiao jia gou	1
+乔家湾	qiao jia wan	1
+桥梁村	qiao liang cun	1
+桥龙乡	qiao long xiang	1
+桥楼村	qiao lou cun	1
+桥楼乡	qiao lou xiang	1
+桥上	qiao shang	1
+桥上村	qiao shang cun	1
+桥亭	qiao ting	1
+桥亭村	qiao ting cun	1
+桥亭子	qiao ting zi	1
+秦家坝	qin jia ba	1
+秦家沟	qin jia gou	1
+秦家坡	qin jia po	1
+秦家营	qin jia ying	1
+勤俭村	qin jian cun	1
+勤劳村	qin lao cun	1
+琴台路口	qin tai lu kou	1
+沁园春	qin yuan chun	1
+沁园路口	qin yuan lu kou	1
+青草沟	qing cao gou	1
+青春村	qing chun cun	1
+清风北路	qing feng bei lu	1
+清风北路口	qing feng bei lu kou	1
+庆丰村	qing feng cun	1
+清风南路	qing feng nan lu	1
+青杠村	qing gang cun	1
+青杠岭	qing gang ling	1
+青杠弯	qing gang wan	1
+青高村	qing gao cun	1
+清河桥村	qing he qiao cun	1
+清华村	qing hua cun	1
+青华村	qing hua cun	1
+卿家沟	qing jia gou	1
+青家沟	qing jia gou	1
+青家山村	qing jia shan cun	1
+青居镇	qing ju zhen	1
+青莲场	qing lian chang	1
+青莲场口	qing lian chang kou	1
+青莲道班	qing lian dao ban	1
+青莲桥	qing lian qiao	1
+青莲寺村	qing lian si cun	1
+青莲镇	qing lian zhen	1
+青林村	qing lin cun	1
+青林寺	qing lin si	1
+青林寺村	qing lin si cun	1
+青龙村	qing long cun	1
+青龙宫	qing long gong	1
+青龙观	qing long guan	1
+青龙观村	qing long guan cun	1
+青龙咀	qing long ju	1
+青龙咀村	qing long ju cun	1
+青龙庙村	qing long miao cun	1
+青龙山	qing long shan	1
+青龙山村	qing long shan cun	1
+青龙寺	qing long si	1
+青龙乡	qing long xiang	1
+青龙寨	qing long zhai	1
+青龙嘴	qing long zui	1
+青龙嘴村	qing long zui cun	1
+青庙村	qing miao cun	1
+青木桥	qing mu qiao	1
+青年街	qing nian jie	1
+青年街口	qing nian jie kou	1
+清坪村	qing ping cun	1
+清平村	qing ping cun	1
+清泉坝	qing quan ba	1
+清泉坝村	qing quan ba cun	1
+清泉村	qing quan cun	1
+清泉寺	qing quan si	1
+清泉寺村	qing quan si cun	1
+清泉乡	qing quan xiang	1
+青山村	qing shan cun	1
+青山沟	qing shan gou	1
+青山乡	qing shan xiang	1
+青山寨	qing shan zhai	1
+青山子	qing shan zi	1
+青狮村	qing shi cun	1
+青石村	qing shi cun	1
+青狮镇	qing shi zhen	1
+清水村	qing shui cun	1
+清水乡	qing shui xiang	1
+青松	qing song	1
+青松村	qing song cun	1
+轻松酒店	qing song jiu dian	1
+青松路	qing song lu	1
+青松乡	qing song xiang	1
+青苔村	qing tai cun	1
+青天院村	qing tian yuan cun	1
+清溪村	qing xi cun	1
+清溪路	qing xi lu	1
+清溪桥	qing xi qiao	1
+青岩村	qing yan cun	1
+青烟村	qing yan cun	1
+青岩洞	qing yan dong	1
+青岩山	qing yan shan	1
+青岩寺	qing yan si	1
+青岩子	qing yan zi	1
+青羊村	qing yang cun	1
+清源乡	qing yuan xiang	1
+青云村	qing yun cun	1
+青云山	qing yun shan	1
+清真村	qing zhen cun	1
+庆祝村	qing zhu cun	1
+邱家坝	qiu jia ba	1
+邱家沟	qiu jia gou	1
+邱家河	qiu jia he	1
+邱家梁	qiu jia liang	1
+邱家弯	qiu jia wan	1
+邱家湾	qiu jia wan	1
+邱家岩	qiu jia yan	1
+秋垭	qiu ya	1
+丘垭乡	qiu ya xiang	1
+秋垭乡	qiu ya xiang	1
+屈家店村	qu jia dian cun	1
+屈家沟	qu jia gou	1
+瞿家沟	qu jia gou	1
+屈家河	qu jia he	1
+屈家湾	qu jia wan	1
+曲水镇	qu shui zhen	1
+全福村	quan fu cun	1
+全家沟	quan jia gou	1
+全家坪	quan jia ping	1
+权家湾	quan jia wan	1
+全力村	quan li cun	1
+泉水村	quan shui cun	1
+泉水沟	quan shui gou	1
+泉水沟村	quan shui gou cun	1
+阙家镇	que jia zhen	1
+群策村	qun ce cun	1
+群德乡	qun de xiang	1
+群丰村	qun feng cun	1
+群建村	qun jian cun	1
+群乐乡	qun le xiang	1
+群利村	qun li cun	1
+群力村	qun li cun	1
+群龙乡	qun long xiang	1
+群山村	qun shan cun	1
+群兴南路口	qun xing nan lu kou	1
+群英村	qun ying cun	1
+染坊村	ran fang cun	1
+冉家坝	ran jia ba	1
+冉家沟	ran jia gou	1
+冉家沟村	ran jia gou cun	1
+冉家河	ran jia he	1
+冉家坪	ran jia ping	1
+冉家湾	ran jia wan	1
+冉家寨	ran jia zhai	1
+绕城路口	rao cheng lu kou	1
+饶家湾	rao jia wan	1
+任村沟	ren cun gou	1
+仁广村	ren guang cun	1
+仁和场	ren he chang	1
+人和村	ren he cun	1
+仁合村	ren he cun	1
+仁和村	ren he cun	1
+仁和寨	ren he zhai	1
+仁和寨村	ren he zhai cun	1
+仁和镇	ren he zhen	1
+任家坝	ren jia ba	1
+任家坝村	ren jia ba cun	1
+任家边	ren jia bian	1
+任家沟	ren jia gou	1
+任家沟村	ren jia gou cun	1
+任家咀	ren jia ju	1
+任家岭	ren jia ling	1
+任家坪	ren jia ping	1
+任家坡	ren jia po	1
+任家桥村	ren jia qiao cun	1
+任家山	ren jia shan	1
+任家湾	ren jia wan	1
+仁康门诊	ren kang men zhen	1
+人民北路	ren min bei lu	1
+人民花园	ren min hua yuan	1
+人民南路小学	ren min nan lu xiao xue	1
+人民中路	ren min zhong lu	1
+人头山	ren tou shan	1
+仁义桥	ren yi qiao	1
+日兴镇	ri xing zhen	1
+日月加油站	ri yue jia you zhan	1
+荣光村	rong guang cun	1
+荣华村	rong hua cun	1
+荣家沟	rong jia gou	1
+瑞丰超市	rui feng chao shi	1
+瑞嘉地板	rui jia di ban	1
+赛金镇	sai jin zhen	1
+伞坝	san ba	1
+三坝乡	san ba xiang	1
+三百梯	san bai ti	1
+三板桥	san ban qiao	1
+三板桥村	san ban qiao cun	1
+三宝山	san bao shan	1
+三宝山村	san bao shan cun	1
+三步街	san bu jie	1
+三步街口	san bu jie kou	1
+三步桥	san bu qiao	1
+三步桥村	san bu qiao cun	1
+三叉村	san cha cun	1
+三叉沟	san cha gou	1
+三岔沟	san cha gou	1
+三叉河	san cha he	1
+三岔河	san cha he	1
+三汊河	san cha he	1
+三叉河村	san cha he cun	1
+三岔河村	san cha he cun	1
+三叉口	san cha kou	1
+三岔路	san cha lu	1
+三大炮	san da pao	1
+三道沟	san dao gou	1
+三倒拐	san dao guai	1
+三道拐	san dao guai	1
+三道坎	san dao kan	1
+三道湾	san dao wan	1
+三洞	san dong	1
+三堆村	san dui cun	1
+三堆石	san dui shi	1
+三墩村	san dun cun	1
+三房村	san fang cun	1
+三房沟	san fang gou	1
+三方山	san fang shan	1
+三房湾	san fang wan	1
+三峰村	san feng cun	1
+三根桥	san gen qiao	1
+三拱桥	san gong qiao	1
+三官村	san guan cun	1
+三官庙	san guan miao	1
+三官堂	san guan tang	1
+三官镇	san guan zhen	1
+三河	san he	1
+三河场	san he chang	1
+三和村	san he cun	1
+三河村	san he cun	1
+三合沟	san he gou	1
+三河口	san he kou	1
+三河口村	san he kou cun	1
+三合水	san he shui	1
+三合头	san he tou	1
+三和苑	san he yuan	1
+三合寨	san he zhai	1
+三合寨村	san he zhai cun	1
+三河镇	san he zhen	1
+三黄沟	san huang gou	1
+三会镇	san hui zhen	1
+三交村	san jiao cun	1
+三角沟	san jiao gou	1
+三角花园	san jiao hua yuan	1
+三教庙村	san jiao miao cun	1
+三角山	san jiao shan	1
+三角山村	san jiao shan cun	1
+三教寺	san jiao si	1
+三教寺村	san jiao si cun	1
+三教堂村	san jiao tang cun	1
+三角湾	san jiao wan	1
+三角湾村	san jiao wan cun	1
+三角寨	san jiao zhai	1
+三蛟镇	san jiao zhen	1
+三孔桥	san kong qiao	1
+三里垭	san li ya	1
+三门村	san men cun	1
+三面峰村	san mian feng cun	1
+三庙乡	san miao xiang	1
+三木桥	san mu qiao	1
+三桥村	san qiao cun	1
+三清村	san qing cun	1
+三清宫	san qing gong	1
+三清观	san qing guan	1
+三清观村	san qing guan cun	1
+三清庙	san qing miao	1
+三清庙村	san qing miao cun	1
+三清乡	san qing xiang	1
+三圣村	san sheng cun	1
+三圣宫	san sheng gong	1
+三圣庙	san sheng miao	1
+三台村	san tai cun	1
+三台山	san tai shan	1
+三台山村	san tai shan cun	1
+三条沟	san tiao gou	1
+三条沟村	san tiao gou cun	1
+三跳石	san tiao shi	1
+三通桥	san tong qiao	1
+三湾村	san wan cun	1
+三湾子	san wan zi	1
+三王庙	san wang miao	1
+三王庙村	san wang miao cun	1
+三溪坝	san xi ba	1
+三溪村	san xi cun	1
+三溪口	san xi kou	1
+三溪口村	san xi kou cun	1
+三溪桥	san xi qiao	1
+三县岭	san xian ling	1
+三星村	san xing cun	1
+三星桥	san xing qiao	1
+三星桥村	san xing qiao cun	1
+三星寨	san xing zhai	1
+三兴镇	san xing zhen	1
+三垭村	san ya cun	1
+三羊开泰	san yang kai tai	1
+三邑村	san yi cun	1
+三义口	san yi kou	1
+三元场	san yuan chang	1
+三元村	san yuan cun	1
+三元桥	san yuan qiao	1
+三元桥村	san yuan qiao cun	1
+三元乡	san yuan xiang	1
+三寨	san zhai	1
+桑树沟	sang shu gou	1
+桑树湾	sang shu wan	1
+桑园坝大市场	sang yuan ba da shi chang	1
+桑园路口	sang yuan lu kou	1
+森马	sen ma	1
+沙坝村	sha ba cun	1
+沙包店	sha bao dian	1
+沙地坪	sha di ping	1
+沙埂子	sha geng zi	1
+沙河湾	sha he wan	1
+沙家沟	sha jia gou	1
+沙梁子	sha liang zi	1
+沙坪	sha ping	1
+沙滩桥	sha tan qiao	1
+沙田边	sha tian bian	1
+沙田湾	sha tian wan	1
+沙坨子	sha tuo zi	1
+沙坨子村	sha tuo zi cun	1
+沙溪村	sha xi cun	1
+沙溪乡	sha xi xiang	1
+沙子沟	sha zi gou	1
+山北村	shan bei cun	1
+山边	shan bian	1
+山合村	shan he cun	1
+山后头	shan hou tou	1
+珊瑚酒家	shan hu jiu jia	1
+山脚岩	shan jiao yan	1
+山坪上	shan ping shang	1
+山青村	shan qing cun	1
+杉树沟	shan shu gou	1
+杉树林	shan shu lin	1
+杉树坪	shan shu ping	1
+山王寨村	shan wang zhai cun	1
+山西水饺	shan xi shui jiao	1
+山寨村	shan zhai cun	1
+山珍宝	shan zhen bao	1
+上岛咖啡	shang dao ka fei	1
+上房沟	shang fang gou	1
+上平桥	shang ping qiao	1
+上唐村	shang tang cun	1
+上塆	shang wan	1
+上弯	shang wan	1
+上王家沟	shang wang jia gou	1
+上徐村	shang xu cun	1
+商业银行大厦	shang ye yin hang da sha	1
+上游村	shang you cun	1
+上游水库	shang you shui ku	1
+上张村	shang zhang cun	1
+上中坝	shang zhong ba	1
+烧房沟	shao fang gou	1
+邵家沟	shao jia gou	1
+邵家湾	shao jia wan	1
+射洪庙	she hong miao	1
+佘家坝	she jia ba	1
+佘家湾	she jia wan	1
+社坛村	she tan cun	1
+神坝镇	shen ba zhen	1
+肾病医院	shen bing yi yuan	1
+神殿	shen dian	1
+深沟	shen gou	1
+深沟村	shen gou cun	1
+深沟河	shen gou he	1
+沈家坝	shen jia ba	1
+沈家坝村	shen jia ba cun	1
+沈家沟	shen jia gou	1
+深家沟	shen jia gou	1
+申家沟	shen jia gou	1
+沈家梁	shen jia liang	1
+沈家坪	shen jia ping	1
+申家坡	shen jia po	1
+沈家山	shen jia shan	1
+沈家湾	shen jia wan	1
+申家湾	shen jia wan	1
+深井村	shen jing cun	1
+神龙岩	shen long yan	1
+神山寺	shen shan si	1
+神童村	shen tong cun	1
+深湾	shen wan	1
+神溪村	shen xi cun	1
+深溪沟	shen xi gou	1
+什字上街口	shen zi shang jie kou	1
+什字下街	shen zi xia jie	1
+生产村	sheng chan cun	1
+圣灯寺	sheng deng si	1
+胜观镇	sheng guan zhen	1
+盛华堂百货	sheng hua tang bai huo	1
+盛家坝	sheng jia ba	1
+盛家沟	sheng jia gou	1
+盛家沟村	sheng jia gou cun	1
+盛家坪	sheng jia ping	1
+盛家湾	sheng jia wan	1
+胜利村	sheng li cun	1
+胜利桥	sheng li qiao	1
+盛坪	sheng ping	1
+圣泉山	sheng quan shan	1
+圣水村	sheng shui cun	1
+胜水村	sheng shui cun	1
+升水镇	sheng shui zhen	1
+升仙洞	sheng xian dong	1
+胜兴村	sheng xing cun	1
+圣谕亭	sheng yu ting	1
+升钟水库	sheng zhong shui ku	1
+升钟镇	sheng zhong zhen	1
+石坝村	shi ba cun	1
+石坝子	shi ba zi	1
+石坝子村	shi ba zi cun	1
+石板场	shi ban chang	1
+石板村	shi ban cun	1
+石板店	shi ban dian	1
+石板店村	shi ban dian cun	1
+石板沟	shi ban gou	1
+石板沟村	shi ban gou cun	1
+石板河	shi ban he	1
+石板河村	shi ban he cun	1
+石板梁	shi ban liang	1
+石板梁村	shi ban liang cun	1
+石板坪	shi ban ping	1
+石板坪村	shi ban ping cun	1
+石板坡	shi ban po	1
+石板滩村	shi ban tan cun	1
+石板垭	shi ban ya	1
+石板垭村	shi ban ya cun	1
+石包村	shi bao cun	1
+石宝村	shi bao cun	1
+石宝地	shi bao di	1
+石宝梁	shi bao liang	1
+石槽村	shi cao cun	1
+石槽沟	shi cao gou	1
+石长沟	shi chang gou	1
+石朝门	shi chao men	1
+石城村	shi cheng cun	1
+师大路一段	shi da lu yi duan	1
+时代电脑城	shi dai dian nao cheng	1
+石地坝	shi di ba	1
+石洞村	shi dong cun	1
+石洞沟	shi dong gou	1
+狮峰村	shi feng cun	1
+狮峰山	shi feng shan	1
+石佛村	shi fo cun	1
+石佛沟	shi fo gou	1
+石佛山村	shi fo shan cun	1
+石佛寺	shi fo si	1
+石佛寺村	shi fo si cun	1
+石佛乡	shi fo xiang	1
+石佛岩	shi fo yan	1
+石缸村	shi gang cun	1
+市工商局	shi gong shang ju	1
+市工商银行	shi gong shang yin hang	1
+石沟	shi gou	1
+石鼓村	shi gu cun	1
+石罐村	shi guan cun	1
+石罐子	shi guan zi	1
+石圭镇	shi gui zhen	1
+石海螺	shi hai luo	1
+石河	shi he	1
+石河镇	shi he zhen	1
+石虎村	shi hu cun	1
+石虎沟	shi hu gou	1
+柿花	shi hua	1
+石花	shi hua	1
+柿花村	shi hua cun	1
+石花村	shi hua cun	1
+石花山	shi hua shan	1
+实惠超市	shi hui chao shi	1
+史家坝	shi jia ba	1
+石家坝	shi jia ba	1
+史家店	shi jia dian	1
+史家沟	shi jia gou	1
+施家沟	shi jia gou	1
+石家沟	shi jia gou	1
+史家沟村	shi jia gou cun	1
+施家河	shi jia he	1
+史家梁	shi jia liang	1
+石家坡	shi jia po	1
+师家山	shi jia shan	1
+石家山	shi jia shan	1
+石家塘	shi jia tang	1
+史家弯	shi jia wan	1
+史家湾	shi jia wan	1
+施家湾	shi jia wan	1
+石家湾	shi jia wan	1
+施家堰	shi jia yan	1
+市交警大队	shi jiao jing da dui	1
+石阶子	shi jie zi	1
+市精神病医院	shi jing shen bing yi yuan	1
+石孔乡	shi kong xiang	1
+石口村	shi kou cun	1
+侍郎坝	shi lang ba	1
+十里村	shi li cun	1
+石梁村	shi liang cun	1
+石梁乡	shi liang xiang	1
+石梁子村	shi liang zi cun	1
+石岭村	shi ling cun	1
+石岭子	shi ling zi	1
+石榴村	shi liu cun	1
+十龙	shi long	1
+石龙村	shi long cun	1
+石龙坡	shi long po	1
+石龙桥	shi long qiao	1
+石龙桥村	shi long qiao cun	1
+石龙寺	shi long si	1
+石龙镇	shi long zhen	1
+石楼乡	shi lou xiang	1
+石马村	shi ma cun	1
+石马坟	shi ma fen	1
+石马坪	shi ma ping	1
+石马桥	shi ma qiao	1
+石马山	shi ma shan	1
+石马寨	shi ma zhai	1
+石门村	shi men cun	1
+石门沟村	shi men gou cun	1
+石门山	shi men shan	1
+石门寺	shi men si	1
+石门垭	shi men ya	1
+石门子	shi men zi	1
+石庙村	shi miao cun	1
+石庙沟	shi miao gou	1
+石庙子	shi miao zi	1
+石庙子村	shi miao zi cun	1
+石碾	shi nian	1
+石碾村	shi nian cun	1
+石牛村	shi niu cun	1
+石牛河	shi niu he	1
+石牛坪	shi niu ping	1
+石牛山	shi niu shan	1
+石牛山村	shi niu shan cun	1
+石牛寨	shi niu zhai	1
+石牌坊村	shi pai fang cun	1
+石盘村	shi pan cun	1
+石盘沟	shi pan gou	1
+石盘山	shi pan shan	1
+石盘子	shi pan zi	1
+狮坪村	shi ping cun	1
+世强超市	shi qiang chao shi	1
+石墙村	shi qiang cun	1
+狮桥	shi qiao	1
+石桥坝	shi qiao ba	1
+狮桥村	shi qiao cun	1
+石桥村	shi qiao cun	1
+石桥沟	shi qiao gou	1
+石桥沟村	shi qiao gou cun	1
+石桥河	shi qiao he	1
+石桥河村	shi qiao he cun	1
+石桥铺村	shi qiao pu cun	1
+石桥子村	shi qiao zi cun	1
+石曲子	shi qu zi	1
+石泉乡	shi quan xiang	1
+石人坪	shi ren ping	1
+石人湾	shi ren wan	1
+市三医院	shi san yi yuan	1
+石山包村	shi shan bao cun	1
+石山村	shi shan cun	1
+十圣	shi sheng	1
+石狮	shi shi	1
+石狮村	shi shi cun	1
+石笋村	shi sun cun	1
+石塔村	shi ta cun	1
+石滩镇	shi tan zhen	1
+石梯坎	shi ti kan	1
+石梯山	shi ti shan	1
+石梯子	shi ti zi	1
+石头河	shi tou he	1
+市委	shi wei	1
+石桅村	shi wei cun	1
+石屋沟	shi wu gou	1
+石峡子	shi xia zi	1
+石星村	shi xing cun	1
+市畜牧食品局	shi xu mu shi pin ju	1
+石垭	shi ya	1
+石垭村	shi ya cun	1
+石鸭村	shi ya cun	1
+石垭口	shi ya kou	1
+石垭子	shi ya zi	1
+石鸭子	shi ya zi	1
+石垭子村	shi ya zi cun	1
+石堰	shi yan	1
+狮岩村	shi yan cun	1
+石堰村	shi yan cun	1
+石岩村	shi yan cun	1
+石岩湾	shi yan wan	1
+石燕子	shi yan zi	1
+石羊村	shi yang cun	1
+世阳镇	shi yang zhen	1
+十一村	shi yi cun	1
+十一中学	shi yi zhong xue	1
+石油财经校	shi you cai jing xiao	1
+石油大桥	shi you da qiao	1
+石油大学	shi you da xue	1
+石油东路	shi you dong lu	1
+石油东路口	shi you dong lu kou	1
+石油后街口	shi you hou jie kou	1
+石油南路	shi you nan lu	1
+石油南路口	shi you nan lu kou	1
+石油西路	shi you xi lu	1
+石油西路口	shi you xi lu kou	1
+石鱼村	shi yu cun	1
+石院	shi yuan	1
+石院村	shi yuan cun	1
+市政府东区	shi zheng fu dong qu	1
+市政府新区	shi zheng fu xin qu	1
+石柱坝	shi zhu ba	1
+石柱沟	shi zhu gou	1
+石柱子	shi zhu zi	1
+柿子坝	shi zi ba	1
+狮子包	shi zi bao	1
+狮子村	shi zi cun	1
+狮子坟	shi zi fen	1
+柿子沟	shi zi gou	1
+狮子沟	shi zi gou	1
+十字井村	shi zi jing cun	1
+狮子咀	shi zi ju	1
+狮子口村	shi zi kou cun	1
+狮子梁	shi zi liang	1
+十字岭	shi zi ling	1
+狮子岭	shi zi ling	1
+狮子岭村	shi zi ling cun	1
+石子岭村	shi zi ling cun	1
+十字路	shi zi lu	1
+狮子坪	shi zi ping	1
+狮子桥	shi zi qiao	1
+狮子山	shi zi shan	1
+狮子头	shi zi tou	1
+狮子头村	shi zi tou cun	1
+狮子湾	shi zi wan	1
+狮子乡	shi zi xiang	1
+石子乡	shi zi xiang	1
+狮子垭	shi zi ya	1
+狮子岩	shi zi yan	1
+狮子寨	shi zi zhai	1
+狮子嘴	shi zi zui	1
+手板岩	shou ban yan	1
+收费站	shou fei zhan	1
+手爬岩	shou pa yan	1
+蔬菜村	shu cai cun	1
+书房坝	shu fang ba	1
+书房村	shu fang cun	1
+书房顶	shu fang ding	1
+书房沟	shu fang gou	1
+书房湾村	shu fang wan cun	1
+书房嘴	shu fang zui	1
+曙光村	shu guang cun	1
+蜀光村	shu guang cun	1
+舒华健身器材	shu hua jian shen qi cai	1
+舒家沟	shu jia gou	1
+舒家桥	shu jia qiao	1
+舒家湾	shu jia wan	1
+舒家寨	shu jia zhai	1
+输气队	shu qi dui	1
+树人路	shu ren lu	1
+树人路口	shu ren lu kou	1
+蜀一火锅	shu yi huo guo	1
+双坝村	shuang ba cun	1
+双柏村	shuang bai cun	1
+双柏树	shuang bai shu	1
+双柏树村	shuang bai shu cun	1
+双朝门	shuang chao men	1
+双店	shuang dian	1
+双店村	shuang dian cun	1
+双店乡	shuang dian xiang	1
+双凤村	shuang feng cun	1
+双凤山	shuang feng shan	1
+双峰乡	shuang feng xiang	1
+双凤镇	shuang feng zhen	1
+双佛镇	shuang fo zhen	1
+双福堂	shuang fu tang	1
+双拱桥村	shuang gong qiao cun	1
+双沟	shuang gou	1
+双沟村	shuang gou cun	1
+双桂村	shuang gui cun	1
+双桂镇	shuang gui zhen	1
+双合村	shuang he cun	1
+双河村	shuang he cun	1
+双河沟	shuang he gou	1
+双河口	shuang he kou	1
+双河口村	shuang he kou cun	1
+双河桥	shuang he qiao	1
+双黄村	shuang huang cun	1
+双江乡	shuang jiang xiang	1
+双井村	shuang jing cun	1
+双林村	shuang lin cun	1
+双林乡	shuang lin xiang	1
+双流村	shuang liu cun	1
+双流镇	shuang liu zhen	1
+双龙	shuang long	1
+双龙场	shuang long chang	1
+双龙村	shuang long cun	1
+双龙加油站	shuang long jia you zhan	1
+双龙庙	shuang long miao	1
+双龙桥村	shuang long qiao cun	1
+双龙镇	shuang long zhen	1
+双龙镇政府	shuang long zhen zheng fu	1
+双洛乡	shuang luo xiang	1
+双马村	shuang ma cun	1
+双庙村	shuang miao cun	1
+双庙乡	shuang miao xiang	1
+双庙子	shuang miao zi	1
+双庙子村	shuang miao zi cun	1
+双木村	shuang mu cun	1
+双木桥	shuang mu qiao	1
+双盘乡	shuang pan xiang	1
+双桥村	shuang qiao cun	1
+双桥镇	shuang qiao zhen	1
+双桥子	shuang qiao zi	1
+双桥子村	shuang qiao zi cun	1
+双庆乡	shuang qing xiang	1
+双全村	shuang quan cun	1
+双山村	shuang shan cun	1
+双山子	shuang shan zi	1
+双胜村	shuang sheng cun	1
+双胜镇	shuang sheng zhen	1
+双石	shuang shi	1
+双石村	shuang shi cun	1
+双石桥	shuang shi qiao	1
+双石桥村	shuang shi qiao cun	1
+双树村	shuang shu cun	1
+双堂村	shuang tang cun	1
+双田村	shuang tian cun	1
+双土地	shuang tu di	1
+双溪乡	shuang xi xiang	1
+双星专卖	shuang xing zhuan mai	1
+双堰	shuang yan	1
+双堰村	shuang yan cun	1
+双堰塘	shuang yan tang	1
+双鱼村	shuang yu cun	1
+双寨村	shuang zhai cun	1
+双寨子	shuang zhai zi	1
+水澄村	shui cheng cun	1
+水池坝	shui chi ba	1
+水洞村	shui dong cun	1
+水洞坪	shui dong ping	1
+水观音	shui guan yin	1
+水观音村	shui guan yin cun	1
+水观镇	shui guan zhen	1
+水井村	shui jing cun	1
+水井沟	shui jing gou	1
+水井沟村	shui jing gou cun	1
+水井坪	shui jing ping	1
+水井坡	shui jing po	1
+水井弯	shui jing wan	1
+水井湾	shui jing wan	1
+水口	shui kou	1
+水口村	shui kou cun	1
+水口庙	shui kou miao	1
+水口庙村	shui kou miao cun	1
+水磨坝	shui mo ba	1
+水磨村	shui mo cun	1
+水磨沟	shui mo gou	1
+水磨河	shui mo he	1
+水磨河村	shui mo he cun	1
+水磨滩	shui mo tan	1
+水清沟	shui qing gou	1
+水泉村	shui quan cun	1
+水塘沟	shui tang gou	1
+水田坝	shui tian ba	1
+水天丽景	shui tian li jing	1
+水西沟	shui xi gou	1
+水音乡	shui yin xiang	1
+水竹坝	shui zhu ba	1
+水竹村	shui zhu cun	1
+顺达加油站	shun da jia you zhan	1
+顺达石油	shun da shi you	1
+顺达招待所	shun da zhao dai suo	1
+顺河乡	shun he xiang	1
+顺江村	shun jiang cun	1
+顺庆区	shun qing qu	1
+顺庆区政府	shun qing qu zheng fu	1
+顺水村	shun shui cun	1
+顺天村	shun tian cun	1
+顺天寨	shun tian zhai	1
+丝绸村	si chou cun	1
+丝绸大厦	si chou da sha	1
+丝绸路口	si chou lu kou	1
+四川品信	si chuan pin xin	1
+四川子	si chuan zi	1
+思德村	si de cun	1
+思德乡	si de xiang	1
+四方包	si fang bao	1
+四方碑	si fang bei	1
+四方碑村	si fang bei cun	1
+四方村	si fang cun	1
+四方沟	si fang gou	1
+四方井	si fang jing	1
+四方井村	si fang jing cun	1
+四方梁	si fang liang	1
+四方坡	si fang po	1
+四方坡村	si fang po cun	1
+四方山	si fang shan	1
+四方山村	si fang shan cun	1
+四房湾	si fang wan	1
+四方溪	si fang xi	1
+四方寨	si fang zhai	1
+思凤	si feng	1
+四合村	si he cun	1
+四合院村	si he yuan cun	1
+四化村	si hua cun	1
+司家沟	si jia gou	1
+斯家坡	si jia po	1
+四里村	si li cun	1
+四里沟	si li gou	1
+死龙山	si long shan	1
+四龙乡	si long xiang	1
+四路村	si lu cun	1
+四马村	si ma cun	1
+驷马桥	si ma qiao	1
+四面村	si mian cun	1
+四面山	si mian shan	1
+四面山村	si mian shan cun	1
+寺庙山	si miao shan	1
+四喜乡	si xi xiang	1
+思宴	si yan	1
+思依镇	si yi zhen	1
+松柏村	song bai cun	1
+松柏岭	song bai ling	1
+松包梁	song bao liang	1
+松航路	song hang lu	1
+松花村	song hua cun	1
+宋家边	song jia bian	1
+宋家沟	song jia gou	1
+宋家河	song jia he	1
+宋家咀	song jia ju	1
+宋家梁	song jia liang	1
+宋家庙村	song jia miao cun	1
+宋家坪	song jia ping	1
+宋家坪村	song jia ping cun	1
+宋家坡	song jia po	1
+宋家山	song jia shan	1
+宋家湾	song jia wan	1
+宋家寨村	song jia zhai cun	1
+松林坝	song lin ba	1
+松林包	song lin bao	1
+松林村	song lin cun	1
+松林路	song lin lu	1
+松林路口	song lin lu kou	1
+松林坡	song lin po	1
+松林桥	song lin qiao	1
+松林山	song lin shan	1
+松林湾	song lin wan	1
+松树	song shu	1
+松树坝	song shu ba	1
+松树村	song shu cun	1
+松树咀	song shu ju	1
+松树梁	song shu liang	1
+松树坡	song shu po	1
+松树弯	song shu wan	1
+松树湾	song shu wan	1
+苏大山	su da shan	1
+苏公山	su gong shan	1
+苏家坝	su jia ba	1
+苏家店村	su jia dian cun	1
+苏家沟	su jia gou	1
+苏家沟村	su jia gou cun	1
+苏家河	su jia he	1
+苏家咀	su jia ju	1
+苏家坪	su jia ping	1
+苏家坡	su jia po	1
+苏家坡村	su jia po cun	1
+苏家桥村	su jia qiao cun	1
+苏家山	su jia shan	1
+粟家湾	su jia wan	1
+苏家湾	su jia wan	1
+苏家岩	su jia yan	1
+苏家堰村	su jia yan cun	1
+苏家院	su jia yuan	1
+苏麻沟	su ma gou	1
+孙家坝	sun jia ba	1
+孙家坝村	sun jia ba cun	1
+孙家店	sun jia dian	1
+孙家洞	sun jia dong	1
+孙家沟	sun jia gou	1
+孙家沟村	sun jia gou cun	1
+孙家梁	sun jia liang	1
+孙家庙	sun jia miao	1
+孙家庙村	sun jia miao cun	1
+孙家坪	sun jia ping	1
+孙家坡	sun jia po	1
+孙家湾	sun jia wan	1
+孙家堰	sun jia yan	1
+孙家岩	sun jia yan	1
+笋子沟	sun zi gou	1
+索家沟	suo jia gou	1
+锁口村	suo kou cun	1
+锁水村	suo shui cun	1
+梭嘴	suo zui	1
+塔梁子	ta liang zi	1
+塔山村	ta shan cun	1
+踏水村	ta shui cun	1
+塔水桥	ta shui qiao	1
+踏水桥	ta shui qiao	1
+塔水桥村	ta shui qiao cun	1
+踏水桥村	ta shui qiao cun	1
+塔子岭	ta zi ling	1
+塔子山	ta zi shan	1
+塔子山村	ta zi shan cun	1
+塔子湾	ta zi wan	1
+太安村	tai an cun	1
+太白村	tai bai cun	1
+泰宝山	tai bao shan	1
+太公村	tai gong cun	1
+太公石	tai gong shi	1
+太河村	tai he cun	1
+泰和公寓	tai he gong yu	1
+太和桥	tai he qiao	1
+太和乡	tai he xiang	1
+太洪村	tai hong cun	1
+太华村	tai hua cun	1
+太华乡	tai hua xiang	1
+太极村	tai ji cun	1
+太蓬	tai peng	1
+太蓬山	tai peng shan	1
+太蓬乡	tai peng xiang	1
+太平场	tai ping chang	1
+太平村	tai ping cun	1
+太平宫	tai ping gong	1
+太平沟	tai ping gou	1
+太平庙	tai ping miao	1
+太平桥	tai ping qiao	1
+太平桥村	tai ping qiao cun	1
+太平山	tai ping shan	1
+太平寺	tai ping si	1
+太平寺村	tai ping si cun	1
+太平岩	tai ping yan	1
+太平洋眼镜	tai ping yang yan jing	1
+太平寨	tai ping zhai	1
+太平寨村	tai ping zhai cun	1
+太平镇	tai ping zhen	1
+泰山村	tai shan cun	1
+泰山岭	tai shan ling	1
+太霞乡	tai xia xiang	1
+太阳村	tai yang cun	1
+太阳宫村	tai yang gong cun	1
+太阳沟村	tai yang gou cun	1
+太阳坪	tai yang ping	1
+太阳坡	tai yang po	1
+太阳山	tai yang shan	1
+太阳山村	tai yang shan cun	1
+太元村	tai yuan cun	1
+太子宫	tai zi gong	1
+太子龙	tai zi long	1
+台子山	tai zi shan	1
+太子山	tai zi shan	1
+太子窝	tai zi wo	1
+太子岩村	tai zi yan cun	1
+坛罐窖	tan guan jiao	1
+谭家坝	tan jia ba	1
+谭家沟	tan jia gou	1
+谭家河	tan jia he	1
+谭家咀	tan jia ju	1
+谭家梁	tan jia liang	1
+谭家坪	tan jia ping	1
+潭家山	tan jia shan	1
+谭家山	tan jia shan	1
+谭家湾	tan jia wan	1
+滩口村	tan kou cun	1
+滩口上	tan kou shang	1
+滩子沟村	tan zi gou cun	1
+塘坝	tang ba	1
+堂房村	tang fang cun	1
+糖房村	tang fang cun	1
+糖坊湾	tang fang wan	1
+糖房湾	tang fang wan	1
+唐沟	tang gou	1
+唐家庵	tang jia an	1
+唐家坝	tang jia ba	1
+汤家坝	tang jia ba	1
+唐家坝村	tang jia ba cun	1
+汤家坝村	tang jia ba cun	1
+唐家边	tang jia bian	1
+唐家祠	tang jia ci	1
+唐家大院	tang jia da yuan	1
+唐家沟	tang jia gou	1
+汤家沟	tang jia gou	1
+唐家沟村	tang jia gou cun	1
+唐家河坝	tang jia he ba	1
+唐家梁	tang jia liang	1
+唐家坪村	tang jia ping cun	1
+唐家桥	tang jia qiao	1
+唐家山	tang jia shan	1
+唐家湾	tang jia wan	1
+汤家塆	tang jia wan	1
+汤家湾	tang jia wan	1
+唐家垭	tang jia ya	1
+唐家垭口	tang jia ya kou	1
+唐家院	tang jia yuan	1
+唐家院子	tang jia yuan zi	1
+唐家寨	tang jia zhai	1
+塘口丫	tang kou ya	1
+塘口垭	tang kou ya	1
+唐湾	tang wan	1
+陶罐厂	tao guan chang	1
+桃花园	tao hua yuan	1
+陶家	tao jia	1
+陶家坝	tao jia ba	1
+陶家边	tao jia bian	1
+陶家沟	tao jia gou	1
+陶家沟村	tao jia gou cun	1
+陶家岭村	tao jia ling cun	1
+陶家湾	tao jia wan	1
+桃树村	tao shu cun	1
+桃树坪	tao shu ping	1
+桃树湾	tao shu wan	1
+桃园乡	tao yuan xiang	1
+桃子沟	tao zi gou	1
+桃子岭	tao zi ling	1
+桃子园	tao zi yuan	1
+特步	te bu	1
+藤茨沟	teng ci gou	1
+梯岩村	ti yan cun	1
+梯子村	ti zi cun	1
+梯子沟	ti zi gou	1
+梯子坎	ti zi kan	1
+梯子崖	ti zi ya	1
+梯子岩	ti zi yan	1
+田坝村	tian ba cun	1
+田坝沟	tian ba gou	1
+田坝头	tian ba tou	1
+田坝子村	tian ba zi cun	1
+天宝宫	tian bao gong	1
+天宝寺村	tian bao si cun	1
+天宝寨	tian bao zhai	1
+天宝寨村	tian bao zhai cun	1
+田边上	tian bian shang	1
+天波村	tian bo cun	1
+天成乡	tian cheng xiang	1
+天赐名店	tian ci ming dian	1
+天灯宝	tian deng bao	1
+天地山水	tian di shan shui	1
+天都宾馆	tian du bin guan	1
+天峰乡	tian feng xiang	1
+天福山庄	tian fu shan zhuang	1
+天府医院	tian fu yi yuan	1
+天宫村	tian gong cun	1
+天工街口	tian gong jie kou	1
+天公山	tian gong shan	1
+天宫乡	tian gong xiang	1
+田公乡	tian gong xiang	1
+天宫岩	tian gong yan	1
+天宫院村	tian gong yuan cun	1
+田沟	tian gou	1
+田沟头	tian gou tou	1
+天官村	tian guan cun	1
+天皇庙	tian huang miao	1
+田家坝	tian jia ba	1
+田家坝村	tian jia ba cun	1
+田家沟	tian jia gou	1
+田家沟村	tian jia gou cun	1
+田家河	tian jia he	1
+田家庙	tian jia miao	1
+田家坪	tian jia ping	1
+田家坡	tian jia po	1
+田家山	tian jia shan	1
+田家弯	tian jia wan	1
+田家湾	tian jia wan	1
+天井坝	tian jing ba	1
+天井坝村	tian jing ba cun	1
+天井村	tian jing cun	1
+天井沟	tian jing gou	1
+天乐超市	tian le chao shi	1
+天林村	tian lin cun	1
+天林乡	tian lin xiang	1
+天龙大酒店	tian long da jiu dian	1
+天马村	tian ma cun	1
+天马桥	tian ma qiao	1
+天马山	tian ma shan	1
+天马山村	tian ma shan cun	1
+甜妹耙泥鳅	tian mei ba ni qiu	1
+天门村	tian men cun	1
+天门山	tian men shan	1
+天门垭	tian men ya	1
+天目山	tian mu shan	1
+天平村	tian ping cun	1
+天平寨	tian ping zhai	1
+天桥村	tian qiao cun	1
+天桥湾	tian qiao wan	1
+天山村	tian shan cun	1
+天胜大酒店	tian sheng da jiu dian	1
+天生桥	tian sheng qiao	1
+天生桥村	tian sheng qiao cun	1
+天台村	tian tai cun	1
+天台山村	tian tai shan cun	1
+天梯村	tian ti cun	1
+天天乐超市	tian tian le chao shi	1
+田塆	tian wan	1
+田弯	tian wan	1
+田湾村	tian wan cun	1
+田湾头	tian wan tou	1
+田湾子	tian wan zi	1
+天王寺	tian wang si	1
+天下第一碗	tian xia di yi wan	1
+天星村	tian xing cun	1
+天星桥	tian xing qiao	1
+天星桥村	tian xing qiao cun	1
+天星乡	tian xing xiang	1
+天星寨	tian xing zhai	1
+天音琴行	tian yin qin hang	1
+天游观	tian you guan	1
+天源宾馆	tian yuan bin guan	1
+田园酒家	tian yuan jiu jia	1
+天主堂	tian zhu tang	1
+跳蹬村	tiao deng cun	1
+跳蹬河村	tiao deng he cun	1
+跳墩	tiao dun	1
+跳墩河	tiao dun he	1
+铁鞭乡	tie bian xiang	1
+铁昌路	tie chang lu	1
+铁昌路口	tie chang lu kou	1
+铁道大厦	tie dao da sha	1
+铁钉山	tie ding shan	1
+铁顶山	tie ding shan	1
+铁佛村	tie fo cun	1
+铁佛寺村	tie fo si cun	1
+铁佛塘镇	tie fo tang zhen	1
+铁家沟	tie jia gou	1
+铁匠湾	tie jiang wan	1
+铁龙山	tie long shan	1
+铁炉村	tie lu cun	1
+铁炉沟村	tie lu gou cun	1
+铁炉寺	tie lu si	1
+铁马山	tie ma shan	1
+铁门坎	tie men kan	1
+铁门坎村	tie men kan cun	1
+铁牌	tie pai	1
+铁山村	tie shan cun	1
+铁山寺	tie shan si	1
+铁山乡	tie shan xiang	1
+铁欣路	tie xin lu	1
+铁欣路口	tie xin lu kou	1
+铁垭	tie ya	1
+停车场	ting che chang	1
+挺进村	ting jin cun	1
+亭子沟	ting zi gou	1
+亭子岭	ting zi ling	1
+亭子山	ting zi shan	1
+亭子垭	ting zi ya	1
+亭子垭村	ting zi ya cun	1
+铜钵山	tong bo shan	1
+同春村	tong chun cun	1
+通达石油	tong da shi you	1
+同德乡	tong de xiang	1
+通耳村	tong er cun	1
+铜沟村	tong gou cun	1
+铜鼓村	tong gu cun	1
+铜鼓岭村	tong gu ling cun	1
+同古山	tong gu shan	1
+铜鼓乡	tong gu xiang	1
+铜鼓寨	tong gu zhai	1
+同济医院	tong ji yi yuan	1
+童家湾	tong jia wan	1
+童家湾村	tong jia wan cun	1
+桐麻村	tong ma cun	1
+桐麻沟	tong ma gou	1
+桐麻湾	tong ma wan	1
+同盟村	tong meng cun	1
+桐坪	tong ping	1
+桐坪乡	tong ping xiang	1
+同仁乡	tong ren xiang	1
+同仁医院	tong ren yi yuan	1
+同山寺	tong shan si	1
+桐树山	tong shu shan	1
+通天村	tong tian cun	1
+通天乡	tong tian xiang	1
+同心村	tong xin cun	1
+童装世界	tong zhuang shi jie	1
+桐子坝	tong zi ba	1
+桐子包	tong zi bao	1
+桐子沟	tong zi gou	1
+桐子坡	tong zi po	1
+桐子湾	tong zi wan	1
+头洞	tou dong	1
+头洞桥	tou dong qiao	1
+透龙村	tou long cun	1
+头山	tou shan	1
+土巴寨	tu ba zhai	1
+土坝子	tu ba zi	1
+土堡寨	tu bao zhai	1
+土城村	tu cheng cun	1
+土地坳	tu di ao	1
+土地坝	tu di ba	1
+土地坝村	tu di ba cun	1
+土地包	tu di bao	1
+土地场	tu di chang	1
+土地村	tu di cun	1
+土地沟	tu di gou	1
+土地河	tu di he	1
+土地井	tu di jing	1
+土地岭	tu di ling	1
+土地庙	tu di miao	1
+土地山	tu di shan	1
+土地垭	tu di ya	1
+土地垭村	tu di ya cun	1
+土地嘴	tu di zui	1
+兔儿梁	tu er liang	1
+兔儿坪	tu er ping	1
+兔儿嘴	tu er zui	1
+涂家沟	tu jia gou	1
+涂家咀	tu jia ju	1
+涂家山	tu jia shan	1
+涂家湾	tu jia wan	1
+涂家寨	tu jia zhai	1
+土梁村	tu liang cun	1
+土门	tu men	1
+土门村	tu men cun	1
+土门乡	tu men xiang	1
+土门垭	tu men ya	1
+土门镇	tu men zhen	1
+土庙子	tu miao zi	1
+土墙沟	tu qiang gou	1
+土桥	tu qiao	1
+土桥村	tu qiao cun	1
+土桥子	tu qiao zi	1
+土桥子村	tu qiao zi cun	1
+土山子	tu shan zi	1
+土石坝	tu shi ba	1
+土塘村	tu tang cun	1
+土垭村	tu ya cun	1
+土垭乡	tu ya xiang	1
+土寨村	tu zhai cun	1
+土寨子	tu zhai zi	1
+土主庙	tu zhu miao	1
+兔子湾	tu zi wan	1
+土祖	tu zu	1
+团坝子	tuan ba zi	1
+团包村	tuan bao cun	1
+团堡村	tuan bao cun	1
+团包岭	tuan bao ling	1
+团包山	tuan bao shan	1
+团结村	tuan jie cun	1
+团结商务大酒店	tuan jie shang wu da jiu dian	1
+团山村	tuan shan cun	1
+拖木村	tuo mu cun	1
+拖木沟	tuo mu gou	1
+瓦厂坝	wa chang ba	1
+瓦场坝	wa chang ba	1
+瓦厂沟	wa chang gou	1
+瓦店	wa dian	1
+瓦店村	wa dian cun	1
+瓦店子	wa dian zi	1
+瓦店子村	wa dian zi cun	1
+挖断山村	wa duan shan cun	1
+瓦房沟	wa fang gou	1
+瓦房沟村	wa fang gou cun	1
+瓦房子	wa fang zi	1
+瓦舍沟	wa she gou	1
+瓦窑坝	wa yao ba	1
+瓦窑村	wa yao cun	1
+瓦窑沟	wa yao gou	1
+瓦窑坪	wa yao ping	1
+瓦窑坪村	wa yao ping cun	1
+瓦子沟	wa zi gou	1
+瓦子坪村	wa zi ping cun	1
+瓦子镇	wa zi zhen	1
+外文音像书店	wai wen yin xiang shu dian	1
+外语学院	wai yu xue yuan	1
+万丰超市	wan feng chao shi	1
+万丰花园	wan feng hua yuan	1
+万佛桥	wan fo qiao	1
+万福来	wan fu lai	1
+万和乡	wan he xiang	1
+万红村	wan hong cun	1
+万家坝	wan jia ba	1
+万家村	wan jia cun	1
+万家沟	wan jia gou	1
+万家沟村	wan jia gou cun	1
+万家乐超市	wan jia le chao shi	1
+万家梁	wan jia liang	1
+万家坡	wan jia po	1
+万家桥	wan jia qiao	1
+万家湾	wan jia wan	1
+万家湾村	wan jia wan cun	1
+万家乡	wan jia xiang	1
+万家寨	wan jia zhai	1
+万卷楼景区	wan juan lou jing qu	1
+万客隆超市	wan ke long chao shi	1
+万隆酒家	wan long jiu jia	1
+弯路子	wan lu zi	1
+万年村	wan nian cun	1
+万年东路	wan nian dong lu	1
+万年山	wan nian shan	1
+万年寺	wan nian si	1
+万年西路	wan nian xi lu	1
+万年镇	wan nian zhen	1
+万泉村	wan quan cun	1
+万山寺	wan shan si	1
+万寿村	wan shou cun	1
+万寿桥	wan shou qiao	1
+万寿寺	wan shou si	1
+碗水村	wan shui cun	1
+万泰大酒店	wan tai da jiu dian	1
+湾滩	wan tan	1
+湾滩村	wan tan cun	1
+湾湾田	wan wan tian	1
+万星村	wan xing cun	1
+万缘村	wan yuan cun	1
+万众村	wan zhong cun	1
+王宝园	wang bao yuan	1
+望城坡	wang cheng po	1
+王大沟	wang da gou	1
+王大山	wang da shan	1
+王府花园	wang fu hua yuan	1
+王府会所	wang fu hui suo	1
+望鹤路一段	wang he lu yi duan	1
+王家	wang jia	1
+汪家坝	wang jia ba	1
+王家坝	wang jia ba	1
+汪家坝村	wang jia ba cun	1
+王家坝村	wang jia ba cun	1
+王家塝	wang jia bang	1
+王家边	wang jia bian	1
+王家祠村	wang jia ci cun	1
+王家村	wang jia cun	1
+王家大山	wang jia da shan	1
+王家店	wang jia dian	1
+汪家店村	wang jia dian cun	1
+王家店村	wang jia dian cun	1
+汪家沟	wang jia gou	1
+王家沟	wang jia gou	1
+王家沟村	wang jia gou cun	1
+王家河	wang jia he	1
+王家户	wang jia hu	1
+王家咀	wang jia ju	1
+王家咀村	wang jia ju cun	1
+汪家梁	wang jia liang	1
+王家梁	wang jia liang	1
+王家林	wang jia lin	1
+汪家岭	wang jia ling	1
+王家岭	wang jia ling	1
+王家庙村	wang jia miao cun	1
+汪家坪	wang jia ping	1
+王家坪	wang jia ping	1
+王家坪村	wang jia ping cun	1
+汪家坡村	wang jia po cun	1
+王家坡村	wang jia po cun	1
+王家桥	wang jia qiao	1
+王家桥村	wang jia qiao cun	1
+汪家山	wang jia shan	1
+王家山	wang jia shan	1
+王家山村	wang jia shan cun	1
+汪家湾	wang jia wan	1
+王家弯	wang jia wan	1
+王家湾	wang jia wan	1
+王家垭	wang jia ya	1
+王家垭村	wang jia ya cun	1
+王家堰	wang jia yan	1
+王家岩	wang jia yan	1
+王家堰村	wang jia yan cun	1
+王家岩村	wang jia yan cun	1
+王家银	wang jia yin	1
+王家院	wang jia yuan	1
+王家院子	wang jia yuan zi	1
+王家寨	wang jia zhai	1
+王家镇	wang jia zhen	1
+王家庄村	wang jia zhuang cun	1
+王家嘴	wang jia zui	1
+王家嘴村	wang jia zui cun	1
+望江村	wang jiang cun	1
+望君山	wang jun shan	1
+望龙村	wang long cun	1
+望龙桥	wang long qiao	1
+王庙村	wang miao cun	1
+望南村	wang nan cun	1
+王桥	wang qiao	1
+望水村	wang shui cun	1
+望水垭	wang shui ya	1
+望乡村	wang xiang cun	1
+望垭镇	wang ya zhen	1
+王爷庙	wang ye miao	1
+王爷山	wang ye shan	1
+王义沟	wang yi gou	1
+望远村	wang yuan cun	1
+望月村	wang yue cun	1
+卫东村	wei dong cun	1
+桅杆坝	wei gan ba	1
+桅杆坝村	wei gan ba cun	1
+桅杆坪	wei gan ping	1
+桅杆湾	wei gan wan	1
+渭河村	wei he cun	1
+魏家坝	wei jia ba	1
+魏家沟	wei jia gou	1
+魏家梁	wei jia liang	1
+魏家庙	wei jia miao	1
+魏家坪	wei jia ping	1
+魏家桥	wei jia qiao	1
+魏家山	wei jia shan	1
+魏家山村	wei jia shan cun	1
+魏家湾	wei jia wan	1
+魏家湾村	wei jia wan cun	1
+维康路二段	wei kang lu er duan	1
+维康路三段	wei kang lu san duan	1
+卫星村	wei xing cun	1
+伟志	wei zhi	1
+围子村	wei zi cun	1
+围子坪	wei zi ping	1
+围子山	wei zi shan	1
+文笔村	wen bi cun	1
+文笔山	wen bi shan	1
+文笔山村	wen bi shan cun	1
+文昌	wen chang	1
+文昌村	wen chang cun	1
+文昌宫	wen chang gong	1
+文昌宫村	wen chang gong cun	1
+文昌庙	wen chang miao	1
+文成村	wen cheng cun	1
+文城镇	wen cheng zhen	1
+文村街	wen cun jie	1
+文峰	wen feng	1
+文峰村	wen feng cun	1
+文锋村	wen feng cun	1
+文峰大道	wen feng da dao	1
+文峰街	wen feng jie	1
+文峰镇	wen feng zhen	1
+文化路口	wen hua lu kou	1
+文家坝	wen jia ba	1
+温家坝	wen jia ba	1
+文家坝村	wen jia ba cun	1
+文家大柏树	wen jia da bai shu	1
+文家沟	wen jia gou	1
+温家沟	wen jia gou	1
+文家沟村	wen jia gou cun	1
+文家河	wen jia he	1
+文家咀	wen jia ju	1
+文家梁	wen jia liang	1
+文家梁村	wen jia liang cun	1
+文家岭	wen jia ling	1
+文家坪	wen jia ping	1
+文家桥	wen jia qiao	1
+文家山	wen jia shan	1
+文家弯	wen jia wan	1
+文家湾	wen jia wan	1
+温家湾	wen jia wan	1
+文家营	wen jia ying	1
+文家寨	wen jia zhai	1
+文庙梁	wen miao liang	1
+文明街口	wen ming jie kou	1
+文明堂	wen ming tang	1
+文殊乡	wen shu xiang	1
+文武村	wen wu cun	1
+文星村	wen xing cun	1
+文星镇	wen xing zhen	1
+文渊街	wen yuan jie	1
+文正街	wen zheng jie	1
+窝底下	wo di xia	1
+卧虎	wo hu	1
+卧虎村	wo hu cun	1
+卧龙山	wo long shan	1
+卧龙山村	wo long shan cun	1
+卧牛山	wo niu shan	1
+卧牛山村	wo niu shan cun	1
+卧牛石	wo niu shi	1
+五爱村	wu ai cun	1
+武安村	wu an cun	1
+吴大山	wu da shan	1
+五洞桥	wu dong qiao	1
+五洞桥村	wu dong qiao cun	1
+五丰村	wu feng cun	1
+舞凤山	wu feng shan	1
+五峰山村	wu feng shan cun	1
+舞凤山村	wu feng shan cun	1
+舞凤镇	wu feng zhen	1
+舞凤中学	wu feng zhong xue	1
+五佛寺	wu fo si	1
+五福村	wu fu cun	1
+五福镇	wu fu zhen	1
+五谷堂	wu gu tang	1
+乌龟包	wu gui bao	1
+乌龟坡	wu gui po	1
+乌龟山	wu gui shan	1
+乌龟石	wu gui shi	1
+五环大酒店	wu huan da jiu dian	1
+五环花园	wu huan hua yuan	1
+屋基村	wu ji cun	1
+屋基湾	wu ji wan	1
+伍家坝	wu jia ba	1
+吴家坝	wu jia ba	1
+武家坝	wu jia ba	1
+吴家城	wu jia cheng	1
+伍家大院	wu jia da yuan	1
+吴家店村	wu jia dian cun	1
+吴家坟	wu jia fen	1
+伍家沟	wu jia gou	1
+吴家沟	wu jia gou	1
+吴家沟村	wu jia gou cun	1
+吴家咀	wu jia ju	1
+五家梁	wu jia liang	1
+伍家良	wu jia liang	1
+吴家梁	wu jia liang	1
+吴家庙	wu jia miao	1
+吴家坪	wu jia ping	1
+伍家坡	wu jia po	1
+吴家坡	wu jia po	1
+五家桥	wu jia qiao	1
+五家桥村	wu jia qiao cun	1
+伍家山	wu jia shan	1
+吴家山	wu jia shan	1
+吴家山村	wu jia shan cun	1
+伍家湾	wu jia wan	1
+吴家弯	wu jia wan	1
+吴家湾	wu jia wan	1
+武家湾	wu jia wan	1
+邬家湾	wu jia wan	1
+伍家垭	wu jia ya	1
+吴家堰	wu jia yan	1
+吴家嘴	wu jia zui	1
+五块石	wu kuai shi	1
+五块石村	wu kuai shi cun	1
+五郎庙	wu lang miao	1
+五郎坪	wu lang ping	1
+五里村	wu li cun	1
+五里店	wu li dian	1
+五里店村	wu li dian cun	1
+五里墩	wu li dun	1
+五里沟	wu li gou	1
+五里牌	wu li pai	1
+五里桥	wu li qiao	1
+五岭村	wu ling cun	1
+五灵乡	wu ling xiang	1
+五龙场	wu long chang	1
+五龙村	wu long cun	1
+五龙观	wu long guan	1
+五龙桥	wu long qiao	1
+五龙桥村	wu long qiao cun	1
+五马村	wu ma cun	1
+五马桥村	wu ma qiao cun	1
+五马石	wu ma shi	1
+五马乡	wu ma xiang	1
+五马寨	wu ma zhai	1
+五面山	wu mian shan	1
+武棚乡	wu peng xiang	1
+五坪村	wu ping cun	1
+舞旗山	wu qi shan	1
+武曲村	wu qu cun	1
+吴山村	wu shan cun	1
+武胜村	wu sheng cun	1
+五圣宫	wu sheng gong	1
+五四村	wu si cun	1
+五台村	wu tai cun	1
+五台山村	wu tai shan cun	1
+五通村	wu tong cun	1
+梧桐沟	wu tong gou	1
+五通庙	wu tong miao	1
+五通庙村	wu tong miao cun	1
+五通山村	wu tong shan cun	1
+五通堂村	wu tong tang cun	1
+五显村	wu xian cun	1
+五显庙	wu xian miao	1
+五显庙村	wu xian miao cun	1
+五星宾馆	wu xing bin guan	1
+五星村	wu xing cun	1
+五星大厦	wu xing da sha	1
+五星大药房	wu xing da yao fang	1
+五星花园	wu xing hua yuan	1
+五星小学	wu xing xiao xue	1
+乌鸦嘴	wu ya zui	1
+五羊	wu yang	1
+五羊村	wu yang cun	1
+五一村	wu yi cun	1
+五一加油站	wu yi jia you zhan	1
+五一桥	wu yi qiao	1
+五医院	wu yi yuan	1
+五岳宫村	wu yue gong cun	1
+五指沟	wu zhi gou	1
+西安村	xi an cun	1
+西禅寺村	xi chan si cun	1
+西充县	xi chong xian	1
+西充县公安局	xi chong xian gong an ju	1
+西充县交通局	xi chong xian jiao tong ju	1
+西充县人民医院	xi chong xian ren min yi yuan	1
+西充县政府	xi chong xian zheng fu	1
+西充县中医院	xi chong xian zhong yi yuan	1
+西沟	xi gou	1
+西河	xi he	1
+西河边	xi he bian	1
+西河宾馆	xi he bin guan	1
+西河村	xi he cun	1
+西河大桥	xi he da qiao	1
+西河加油站	xi he jia you zhan	1
+西河口	xi he kou	1
+西河路小学	xi he lu xiao xue	1
+西河南路	xi he nan lu	1
+西河南路口	xi he nan lu kou	1
+西河塘	xi he tang	1
+西河乡	xi he xiang	1
+西河中路	xi he zhong lu	1
+西河中路口	xi he zhong lu kou	1
+西华村	xi hua cun	1
+西华路	xi hua lu	1
+西华寺	xi hua si	1
+西华医院	xi hua yi yuan	1
+席家村	xi jia cun	1
+席家沟	xi jia gou	1
+溪家沟	xi jia gou	1
+席家观村	xi jia guan cun	1
+席家山	xi jia shan	1
+席家湾	xi jia wan	1
+洗脚河	xi jiao he	1
+喜来居	xi lai ju	1
+西门坝街	xi men ba jie	1
+西门村	xi men cun	1
+西门市场	xi men shi chang	1
+西门旺角	xi men wang jiao	1
+西南加油站	xi nan jia you zhan	1
+西南山	xi nan shan	1
+西南石油学院	xi nan shi you xue yuan	1
+西碾乡	xi nian xiang	1
+犀牛村	xi niu cun	1
+犀牛石	xi niu shi	1
+犀牛湾	xi niu wan	1
+西坪村	xi ping cun	1
+西桥镇	xi qiao zhen	1
+西沙坝	xi sha ba	1
+西山	xi shan	1
+锡山	xi shan	1
+西山坝	xi shan ba	1
+锡山村	xi shan cun	1
+西山风景区	xi shan feng jing qu	1
+西山广场	xi shan guang chang	1
+西山加油站	xi shan jia you zhan	1
+西山坪村	xi shan ping cun	1
+西山坡	xi shan po	1
+西山湾	xi shan wan	1
+西山乡	xi shan xiang	1
+西山乡卫生院	xi shan xiang wei sheng yuan	1
+西山运动场	xi shan yun dong chang	1
+西山寨	xi shan zhai	1
+西水村	xi shui cun	1
+溪水沟	xi shui gou	1
+西寺	xi si	1
+溪头乡	xi tou xiang	1
+希望小学	xi wang xiao xue	1
+希望学院	xi wang xue yuan	1
+西溪河	xi xi he	1
+西兴小学	xi xing xiao xue	1
+西兴医院	xi xing yi yuan	1
+西兴镇	xi xing zhen	1
+西阳桥	xi yang qiao	1
+西阳山	xi yang shan	1
+西藏路	xi zang lu	1
+西寨村	xi zhai cun	1
+夕照村	xi zhao cun	1
+下坝	xia ba	1
+下沟	xia gou	1
+下河村	xia he cun	1
+夏家坝	xia jia ba	1
+夏家沟	xia jia gou	1
+夏家沟村	xia jia gou cun	1
+夏家坪	xia jia ping	1
+夏家湾	xia jia wan	1
+峡马口	xia ma kou	1
+下唐村	xia tang cun	1
+下塘湾	xia tang wan	1
+下弯	xia wan	1
+下徐村	xia xu cun	1
+下张村	xia zhang cun	1
+下中坝	xia zhong ba	1
+线坝	xian ba	1
+县财政局	xian cai zheng ju	1
+鲜店乡	xian dian xiang	1
+仙洞村	xian dong cun	1
+仙鹅村	xian e cun	1
+先锋村	xian feng cun	1
+先锋镇	xian feng zhen	1
+县公安局	xian gong an ju	1
+县工商局	xian gong shang ju	1
+仙鹤街	xian he jie	1
+仙鹤街口	xian he jie kou	1
+鲜花村	xian hua cun	1
+鲜家坝	xian jia ba	1
+线家沟	xian jia gou	1
+鲜家沟	xian jia gou	1
+鲜家坪	xian jia ping	1
+鲜家湾	xian jia wan	1
+鲜江村	xian jiang cun	1
+县交警大队	xian jiao jing da dui	1
+县交通局	xian jiao tong ju	1
+县教育局	xian jiao yu ju	1
+先进村	xian jin cun	1
+仙林镇	xian lin zhen	1
+县民政局	xian min zheng ju	1
+仙女山	xian nv shan	1
+仙女石	xian nv shi	1
+县人民医院	xian ren min yi yuan	1
+仙山村	xian shan cun	1
+先生沟	xian sheng gou	1
+县卫生局	xian wei sheng ju	1
+县物价局	xian wu jia ju	1
+县烟草专卖局	xian yan cao zhuan mai ju	1
+鲜鱼村	xian yu cun	1
+仙寨	xian zhai	1
+县中医院	xian zhong yi yuan	1
+向坝村	xiang ba cun	1
+象鼻山	xiang bi shan	1
+向东乡	xiang dong xiang	1
+翔凤村	xiang feng cun	1
+祥和居	xiang he ju	1
+祥和小区	xiang he xiao qu	1
+香积寺村	xiang ji si cun	1
+向家坝	xiang jia ba	1
+相家坝	xiang jia ba	1
+项家坝	xiang jia ba	1
+向家村	xiang jia cun	1
+向家沟	xiang jia gou	1
+项家沟	xiang jia gou	1
+向家沟村	xiang jia gou cun	1
+向家咀	xiang jia ju	1
+向家梁	xiang jia liang	1
+向家坪	xiang jia ping	1
+向家坪村	xiang jia ping cun	1
+向家坡	xiang jia po	1
+向家桥	xiang jia qiao	1
+向家山	xiang jia shan	1
+向家湾	xiang jia wan	1
+项家湾	xiang jia wan	1
+祥龙乡	xiang long xiang	1
+香炉村	xiang lu cun	1
+香炉顶	xiang lu ding	1
+香炉沟	xiang lu gou	1
+香炉山	xiang lu shan	1
+香炉山村	xiang lu shan cun	1
+香炉寺	xiang lu si	1
+香炉寨	xiang lu zhai	1
+相如饭店	xiang ru fan dian	1
+香山	xiang shan	1
+香山村	xiang shan cun	1
+向山寨	xiang shan zhai	1
+响水	xiang shui	1
+响水坝	xiang shui ba	1
+响水村	xiang shui cun	1
+响水洞	xiang shui dong	1
+响水河	xiang shui he	1
+响水滩	xiang shui tan	1
+响水滩村	xiang shui tan cun	1
+响滩村	xiang tan cun	1
+响滩子	xiang tan zi	1
+响滩子村	xiang tan zi cun	1
+香香粥	xiang xiang zhou	1
+香榭春天	xiang xie chun tian	1
+向阳坝	xiang yang ba	1
+向阳宾馆	xiang yang bin guan	1
+向阳村	xiang yang cun	1
+向阳大厦	xiang yang da sha	1
+小庵子	xiao an zi	1
+小坝河	xiao ba he	1
+小坝子	xiao ba zi	1
+小坝子村	xiao ba zi cun	1
+小板桥村	xiao ban qiao cun	1
+小北村	xiao bei cun	1
+小槽沟	xiao cao gou	1
+硝厂	xiao chang	1
+硝厂村	xiao chang cun	1
+小长沟	xiao chang gou	1
+小顶山	xiao ding shan	1
+小东门	xiao dong men	1
+小东山	xiao dong shan	1
+小二沟	xiao er gou	1
+小佛乡	xiao fo xiang	1
+小沟	xiao gou	1
+小沟村	xiao gou cun	1
+小沟头	xiao gou tou	1
+小沟子	xiao gou zi	1
+小河	xiao he	1
+小河坝	xiao he ba	1
+小河坝村	xiao he ba cun	1
+小河边	xiao he bian	1
+小河村	xiao he cun	1
+小河沟	xiao he gou	1
+小河坎	xiao he kan	1
+小河口	xiao he kou	1
+小河口村	xiao he kou cun	1
+小河溪	xiao he xi	1
+小河子	xiao he zi	1
+小鸡山	xiao ji shan	1
+肖家坝	xiao jia ba	1
+肖家祠堂	xiao jia ci tang	1
+肖家沟	xiao jia gou	1
+肖家沟村	xiao jia gou cun	1
+肖家咀	xiao jia ju	1
+肖家梁	xiao jia liang	1
+肖家庙	xiao jia miao	1
+肖家桥	xiao jia qiao	1
+肖家桥村	xiao jia qiao cun	1
+肖家塆	xiao jia wan	1
+肖家湾	xiao jia wan	1
+肖家乡	xiao jia xiang	1
+小金山	xiao jin shan	1
+小康超市	xiao kang chao shi	1
+小李沟	xiao li gou	1
+小李沟村	xiao li gou cun	1
+小梁村	xiao liang cun	1
+小梁子	xiao liang zi	1
+小岭村	xiao ling cun	1
+小玲珑	xiao ling long	1
+小龙	xiao long	1
+小龙门	xiao long men	1
+小龙门村	xiao long men cun	1
+小龙镇	xiao long zhen	1
+小马鞍	xiao ma an	1
+小魔鱼	xiao mo yu	1
+小南海	xiao nan hai	1
+小坪村	xiao ping cun	1
+小坪子	xiao ping zi	1
+小桥	xiao qiao	1
+小桥村	xiao qiao cun	1
+小桥镇	xiao qiao zhen	1
+小桥子	xiao qiao zi	1
+小山村	xiao shan cun	1
+小山寨	xiao shan zhai	1
+小深沟	xiao shen gou	1
+小神庙	xiao shen miao	1
+小石口	xiao shi kou	1
+小石门	xiao shi men	1
+消水沟	xiao shui gou	1
+消水镇	xiao shui zhen	1
+小塔村	xiao ta cun	1
+小唐沟	xiao tang gou	1
+小田湾	xiao tian wan	1
+小塆	xiao wan	1
+小湾	xiao wan	1
+小湾村	xiao wan cun	1
+小弯子	xiao wan zi	1
+小湾子	xiao wan zi	1
+小王沟	xiao wang gou	1
+小屋基	xiao wu ji	1
+小溪村	xiao xi cun	1
+小溪沟	xiao xi gou	1
+小西街	xiao xi jie	1
+小西街口	xiao xi jie kou	1
+小西门	xiao xi men	1
+小垭村	xiao ya cun	1
+小垭口	xiao ya kou	1
+小垭乡	xiao ya xiang	1
+小垭子	xiao ya zi	1
+小堰村	xiao yan cun	1
+小燕村	xiao yan cun	1
+晓阳村	xiao yang cun	1
+小营	xiao ying	1
+小玉村	xiao yu cun	1
+小元乡	xiao yuan xiang	1
+小运山村	xiao yun shan cun	1
+小寨子	xiao zhai zi	1
+小寨子村	xiao zhai zi cun	1
+小中坝	xiao zhong ba	1
+协和门诊	xie he men zhen	1
+谢河镇	xie he zhen	1
+谢家	xie jia	1
+谢家坝	xie jia ba	1
+谢家坝村	xie jia ba cun	1
+谢家边	xie jia bian	1
+谢家村	xie jia cun	1
+谢家店村	xie jia dian cun	1
+谢家沟	xie jia gou	1
+谢家沟村	xie jia gou cun	1
+谢家咀	xie jia ju	1
+谢家楼村	xie jia lou cun	1
+谢家庙	xie jia miao	1
+谢家庙村	xie jia miao cun	1
+谢家坪	xie jia ping	1
+谢家坪村	xie jia ping cun	1
+谢家坡	xie jia po	1
+谢家桥	xie jia qiao	1
+谢家山	xie jia shan	1
+谢家弯	xie jia wan	1
+谢家湾	xie jia wan	1
+谢家垭	xie jia ya	1
+谢家院子	xie jia yuan zi	1
+谢家寨	xie jia zhai	1
+谢家寨村	xie jia zhai cun	1
+协力村	xie li cun	1
+歇马桥村	xie ma qiao cun	1
+斜石村	xie shi cun	1
+新安村	xin an cun	1
+新场	xin chang	1
+新长	xin chang	1
+新场村	xin chang cun	1
+新场乡	xin chang xiang	1
+新场垭村	xin chang ya cun	1
+新城加油站	xin cheng jia you zhan	1
+新城乡	xin cheng xiang	1
+新祠堂村	xin ci tang cun	1
+新村	xin cun	1
+新店村	xin dian cun	1
+新店镇	xin dian zhen	1
+新店子	xin dian zi	1
+新店子村	xin dian zi cun	1
+新东豪园	xin dong hao yuan	1
+新渡	xin du	1
+新渡村	xin du cun	1
+新房山	xin fang shan	1
+新房湾	xin fang wan	1
+新房子	xin fang zi	1
+新复乡	xin fu xiang	1
+新拱桥	xin gong qiao	1
+新拱桥村	xin gong qiao cun	1
+新观音	xin guan yin	1
+新光村	xin guang cun	1
+鑫海苑	xin hai yuan	1
+新河	xin he	1
+新河坝	xin he ba	1
+新河村	xin he cun	1
+信合公寓	xin he gong yu	1
+新河口	xin he kou	1
+新河乡	xin he xiang	1
+新红村	xin hong cun	1
+新华村	xin hua cun	1
+新华饭店	xin hua fan dian	1
+新华小区	xin hua xiao qu	1
+辛家沟	xin jia gou	1
+辛家湾	xin jia wan	1
+辛家寨	xin jia zhai	1
+新建村	xin jian cun	1
+新建镇	xin jian zhen	1
+新街口	xin jie kou	1
+新金湾	xin jin wan	1
+新井村	xin jing cun	1
+鑫磊科技	xin lei ke ji	1
+新龙村	xin long cun	1
+新庙	xin miao	1
+新庙村	xin miao cun	1
+新庙乡	xin miao xiang	1
+新庙子	xin miao zi	1
+新庙子村	xin miao zi cun	1
+新民村	xin min cun	1
+新民区	xin min qu	1
+新民乡	xin min xiang	1
+新南村	xin nan cun	1
+新埝村	xin nian cun	1
+新牌坊	xin pai fang	1
+新平村	xin ping cun	1
+新桥	xin qiao	1
+新桥村	xin qiao cun	1
+新桥河	xin qiao he	1
+新生村	xin sheng cun	1
+新市沟	xin shi gou	1
+新石桥	xin shi qiao	1
+新狮子	xin shi zi	1
+新田坝村	xin tian ba cun	1
+新田湾	xin tian wan	1
+新塆	xin wan	1
+新学堂村	xin xue tang cun	1
+鑫苑宾馆	xin yuan bin guan	1
+新园乡	xin yuan xiang	1
+新寨村	xin zhai cun	1
+新寨子	xin zhai zi	1
+新政镇	xin zheng zhen	1
+星巴克咖啡	xing ba ke ka fei	1
+杏儿村	xing er cun	1
+兴福村	xing fu cun	1
+幸福村	xing fu cun	1
+幸福水库	xing fu shui ku	1
+兴福寺	xing fu si	1
+幸福乡	xing fu xiang	1
+幸福院	xing fu yuan	1
+星光村	xing guang cun	1
+星宏数码广场	xing hong shu ma guang chang	1
+杏花山	xing hua shan	1
+星火村	xing huo cun	1
+星火镇	xing huo zhen	1
+邢家沟	xing jia gou	1
+邢家湾	xing jia wan	1
+兴乐村	xing le cun	1
+兴隆庵	xing long an	1
+兴隆村	xing long cun	1
+兴龙大酒店	xing long da jiu dian	1
+兴隆沟	xing long gou	1
+兴隆湾村	xing long wan cun	1
+兴隆垭	xing long ya	1
+兴隆寨	xing long zhai	1
+兴南村	xing nan cun	1
+兴盛乡	xing sheng xiang	1
+杏树垭	xing shu ya	1
+兴旺村	xing wang cun	1
+兴旺镇	xing wang zhen	1
+星星村	xing xing cun	1
+杏垭村	xing ya cun	1
+兴源街口	xing yuan jie kou	1
+兴云村	xing yun cun	1
+杏子坪	xing zi ping	1
+熊家坝村	xiong jia ba cun	1
+熊家沟	xiong jia gou	1
+熊家梁	xiong jia liang	1
+熊家桥	xiong jia qiao	1
+熊家湾	xiong jia wan	1
+熊山村	xiong shan cun	1
+雄狮乡	xiong shi xiang	1
+绣花村	xiu hua cun	1
+徐家坝	xu jia ba	1
+许家坝	xu jia ba	1
+徐家坝村	xu jia ba cun	1
+许家边	xu jia bian	1
+徐家店	xu jia dian	1
+徐家沟	xu jia gou	1
+胥家沟	xu jia gou	1
+许家沟	xu jia gou	1
+徐家沟村	xu jia gou cun	1
+许家户	xu jia hu	1
+徐家梁	xu jia liang	1
+徐家坪	xu jia ping	1
+徐家桥	xu jia qiao	1
+许家桥	xu jia qiao	1
+徐家桥村	xu jia qiao cun	1
+许家桥村	xu jia qiao cun	1
+徐家山	xu jia shan	1
+许家山	xu jia shan	1
+徐家弯	xu jia wan	1
+徐家湾	xu jia wan	1
+胥家湾	xu jia wan	1
+许家湾	xu jia wan	1
+许家垭	xu jia ya	1
+徐家镇	xu jia zhen	1
+徐家庄子	xu jia zhuang zi	1
+许青路	xu qing lu	1
+许青路口	xu qing lu kou	1
+旭日村	xu ri cun	1
+玄天观	xuan tian guan	1
+雪洞村	xue dong cun	1
+学房村	xue fang cun	1
+雪峰村	xue feng cun	1
+雪峰顶	xue feng ding	1
+学沟湾	xue gou wan	1
+薛家坝	xue jia ba	1
+薛家沟	xue jia gou	1
+薛家沟村	xue jia gou cun	1
+薛家滩	xue jia tan	1
+薛家湾	xue jia wan	1
+学堂坝	xue tang ba	1
+学堂沟	xue tang gou	1
+学堂咀	xue tang ju	1
+学堂田	xue tang tian	1
+学苑宾馆	xue yuan bin guan	1
+学院大道	xue yuan da dao	1
+学院街	xue yuan jie	1
+薰奈儿	xun nai er	1
+哑巴河	ya ba he	1
+哑巴河村	ya ba he cun	1
+雅芳	ya fang	1
+雅凤路口	ya feng lu kou	1
+鸭咀	ya ju	1
+垭口乡	ya kou xiang	1
+鸦雀沟	ya que gou	1
+鸭子沟	ya zi gou	1
+垭子口村	ya zi kou cun	1
+延安路	yan an lu	1
+延安路口	yan an lu kou	1
+延安路小学	yan an lu xiao xue	1
+严包	yan bao	1
+烟洞山	yan dong shan	1
+烟堆山	yan dui shan	1
+燕儿窝	yan er wo	1
+堰沟	yan gou	1
+燕沟	yan gou	1
+堰沟村	yan gou cun	1
+沿河	yan he	1
+沿河村	yan he cun	1
+燕河村	yan he cun	1
+雁家	yan jia	1
+严家坝	yan jia ba	1
+晏家坝	yan jia ba	1
+雁家村	yan jia cun	1
+严家沟	yan jia gou	1
+晏家沟	yan jia gou	1
+阎家沟	yan jia gou	1
+颜家沟	yan jia gou	1
+严家沟村	yan jia gou cun	1
+严家河	yan jia he	1
+严家咀	yan jia ju	1
+严家里	yan jia li	1
+严家梁	yan jia liang	1
+颜家梁	yan jia liang	1
+严家坪	yan jia ping	1
+晏家坪	yan jia ping	1
+鄢家坡	yan jia po	1
+严家桥	yan jia qiao	1
+严家桥村	yan jia qiao cun	1
+严家山	yan jia shan	1
+严家湾	yan jia wan	1
+晏家湾	yan jia wan	1
+严家湾村	yan jia wan cun	1
+晏家乡	yan jia xiang	1
+鄢家乡	yan jia xiang	1
+沿江村	yan jiang cun	1
+宴金	yan jin	1
+盐井坝	yan jing ba	1
+盐井沟村	yan jing gou cun	1
+盐井乡	yan jing xiang	1
+盐库	yan ku	1
+盐龙村	yan long cun	1
+沿码乡	yan ma xiang	1
+沿山村	yan shan cun	1
+烟山村	yan shan cun	1
+燕山村	yan shan cun	1
+燕山寨	yan shan zhai	1
+延寿村	yan shou cun	1
+延寿寺	yan shou si	1
+堰水沟	yan shui gou	1
+砚台村	yan tai cun	1
+堰塘坝	yan tang ba	1
+堰塘沟	yan tang gou	1
+堰塘湾	yan tang wan	1
+堰湾	yan wan	1
+岩塆	yan wan	1
+阎王坡	yan wang po	1
+燕窝村	yan wo cun	1
+燕窝山	yan wo shan	1
+燕窝穴	yan wo xue	1
+堰溪沟	yan xi gou	1
+盐溪乡	yan xi xiang	1
+堰垭村	yan ya cun	1
+燕子坝	yan zi ba	1
+燕子坝村	yan zi ba cun	1
+燕子村	yan zi cun	1
+岩子河	yan zi he	1
+燕子河	yan zi he	1
+燕子山	yan zi shan	1
+燕子山村	yan zi shan cun	1
+燕子湾	yan zi wan	1
+燕子窝	yan zi wo	1
+燕子窝村	yan zi wo cun	1
+燕子岩	yan zi yan	1
+燕子岩村	yan zi yan cun	1
+杨柏村	yang bai cun	1
+杨邦	yang bang	1
+杨场村	yang chang cun	1
+阳春路	yang chun lu	1
+阳春路口	yang chun lu kou	1
+杨村坝	yang cun ba	1
+杨村沟	yang cun gou	1
+杨大山	yang da shan	1
+羊儿山	yang er shan	1
+杨沟	yang gou	1
+杨沟村	yang gou cun	1
+阳关村	yang guan cun	1
+阳光村	yang guang cun	1
+阳光大道	yang guang da dao	1
+阳光妇科医院	yang guang fu ke yi yuan	1
+阳光小区	yang guang xiao qu	1
+杨海坝	yang hai ba	1
+杨河湾	yang he wan	1
+杨洪村	yang hong cun	1
+养活村	yang huo cun	1
+秧鸡沟村	yang ji gou cun	1
+杨家庵	yang jia an	1
+杨家坝	yang jia ba	1
+杨家坝村	yang jia ba cun	1
+杨家扁	yang jia bian	1
+杨家边	yang jia bian	1
+杨家朝	yang jia chao	1
+杨家祠村	yang jia ci cun	1
+杨家祠堂	yang jia ci tang	1
+杨家村	yang jia cun	1
+杨家大湾	yang jia da wan	1
+杨家店	yang jia dian	1
+杨家店村	yang jia dian cun	1
+杨家洞	yang jia dong	1
+杨家坟	yang jia fen	1
+杨家沟	yang jia gou	1
+阳家沟	yang jia gou	1
+杨家沟村	yang jia gou cun	1
+杨家河	yang jia he	1
+杨家户	yang jia hu	1
+杨家咀	yang jia ju	1
+杨家咀村	yang jia ju cun	1
+杨家坎	yang jia kan	1
+杨家梁	yang jia liang	1
+杨家林	yang jia lin	1
+杨家岭	yang jia ling	1
+杨家庙	yang jia miao	1
+杨家庙村	yang jia miao cun	1
+杨家坪	yang jia ping	1
+杨家坡	yang jia po	1
+杨家坡村	yang jia po cun	1
+杨家桥	yang jia qiao	1
+杨家桥村	yang jia qiao cun	1
+杨家山	yang jia shan	1
+杨家山村	yang jia shan cun	1
+杨家寺村	yang jia si cun	1
+杨家塆	yang jia wan	1
+杨家弯	yang jia wan	1
+杨家湾	yang jia wan	1
+杨家湾村	yang jia wan cun	1
+杨家窝	yang jia wo	1
+杨家巷	yang jia xiang	1
+杨家垭	yang jia ya	1
+杨家垭村	yang jia ya cun	1
+杨家岩	yang jia yan	1
+杨家院	yang jia yuan	1
+杨家院村	yang jia yuan cun	1
+杨家寨	yang jia zhai	1
+杨家寨村	yang jia zhai cun	1
+杨家镇	yang jia zhen	1
+羊角坝	yang jiao ba	1
+羊角山	yang jiao shan	1
+羊角山村	yang jiao shan cun	1
+羊角石	yang jiao shi	1
+羊角弯	yang jiao wan	1
+羊角嘴	yang jiao zui	1
+羊口村	yang kou cun	1
+羊口乡	yang kou xiang	1
+杨林寺	yang lin si	1
+杨柳村	yang liu cun	1
+杨柳沟	yang liu gou	1
+杨柳湾村	yang liu wan cun	1
+羊鹿村	yang lu cun	1
+杨庙	yang miao	1
+杨庙村	yang miao cun	1
+扬名村	yang ming cun	1
+杨桥	yang qiao	1
+杨桥镇	yang qiao zhen	1
+羊山村	yang shan cun	1
+杨上沟	yang shang gou	1
+杨石岩	yang shi yan	1
+杨四坝	yang si ba	1
+阳塘村	yang tang cun	1
+阳通	yang tong	1
+阳通乡	yang tong xiang	1
+杨子沟	yang zi gou	1
+羊子庙	yang zi miao	1
+窑坝	yao ba	1
+药柏村	yao bai cun	1
+窑场乡	yao chang xiang	1
+幺店村	yao dian cun	1
+幺店子	yao dian zi	1
+窑沟	yao gou	1
+窑沟村	yao gou cun	1
+窑罐厂	yao guan chang	1
+姚家坝	yao jia ba	1
+姚家坝村	yao jia ba cun	1
+姚家店	yao jia dian	1
+姚家沟	yao jia gou	1
+姚家沟村	yao jia gou cun	1
+姚家庙	yao jia miao	1
+姚家坪	yao jia ping	1
+姚家坡	yao jia po	1
+姚家山	yao jia shan	1
+姚家寺	yao jia si	1
+姚家湾	yao jia wan	1
+姚家湾村	yao jia wan cun	1
+姚家垭	yao jia ya	1
+窑口村	yao kou cun	1
+耀目路	yao mu lu	1
+窑坪	yao ping	1
+瑶坪村	yao ping cun	1
+窑湾	yao wan	1
+窑湾村	yao wan cun	1
+窑湾头	yao wan tou	1
+鹞子岩	yao zi yan	1
+野鹤	ye he	1
+叶家沟	ye jia gou	1
+叶家湾	ye jia wan	1
+野马村	ye ma cun	1
+野猫岭	ye mao ling	1
+野猫山	ye mao shan	1
+野人沟	ye ren gou	1
+野鸭村	ye ya cun	1
+野猪沟	ye zhu gou	1
+野猪沟村	ye zhu gou cun	1
+野猪湾	ye zhu wan	1
+野猪寨	ye zhu zhai	1
+宜川街	yi chuan jie	1
+宜川街口	yi chuan jie kou	1
+以纯	yi chun	1
+意大利华伦天奴	yi da li hua lun tian nu	1
+依东村	yi dong cun	1
+移动通信大厦	yi dong tong xin da sha	1
+意尔康	yi er kang	1
+仪凤街	yi feng jie	1
+义丰乡	yi feng xiang	1
+义和村	yi he cun	1
+怡和花园	yi he hua yuan	1
+义和乡	yi he xiang	1
+义和寨	yi he zhai	1
+宜家电器	yi jia dian qi	1
+易家沟	yi jia gou	1
+亿家乐超市	yi jia le chao shi	1
+易家湾	yi jia wan	1
+一立路口	yi li lu kou	1
+一立镇	yi li zhen	1
+仪陇县	yi long xian	1
+仪陇县公安局	yi long xian gong an ju	1
+仪陇县教育局	yi long xian jiao yu ju	1
+仪陇县人民医院	yi long xian ren min yi yuan	1
+仪陇县人事局	yi long xian ren shi ju	1
+仪陇县政府	yi long xian zheng fu	1
+义路镇	yi lu zhen	1
+义门乡	yi men xiang	1
+一米阳光	yi mi yang guang	1
+艺人造型	yi ren zao xing	1
+移山乡	yi shan xiang	1
+一碗水	yi wan shui	1
+一碗水村	yi wan shui cun	1
+一笑堂大药房	yi xiao tang da yao fang	1
+颐馨苑	yi xin yuan	1
+义兴镇	yi xing zhen	1
+衣之纯	yi zhi chun	1
+椅子湾	yi zi wan	1
+银宝村	yin bao cun	1
+音凤	yin feng	1
+银汉镇	yin han zhen	1
+银行大厦	yin hang da sha	1
+印盒村	yin he cun	1
+印盒山	yin he shan	1
+银花村	yin hua cun	1
+殷家坝	yin jia ba	1
+尹家沟	yin jia gou	1
+殷家沟	yin jia gou	1
+阴家沟	yin jia gou	1
+尹家沟村	yin jia gou cun	1
+殷家坡	yin jia po	1
+殷家桥	yin jia qiao	1
+尹家湾	yin jia wan	1
+殷家湾	yin jia wan	1
+殷家湾村	yin jia wan cun	1
+殷家岩	yin jia yan	1
+银匠沟	yin jiang gou	1
+银坡	yin po	1
+阴坡梁	yin po liang	1
+印山村	yin shan cun	1
+银山村	yin shan cun	1
+银山乡	yin shan xiang	1
+银水	yin shui	1
+银水村	yin shui cun	1
+印台村	yin tai cun	1
+银窝村	yin wo cun	1
+阴阳沟	yin yang gou	1
+银子包	yin zi bao	1
+英才街口	ying cai jie kou	1
+迎春村	ying chun cun	1
+潆康北路	ying kang bei lu	1
+潆康北路口	ying kang bei lu kou	1
+迎龙桥	ying long qiao	1
+营门口	ying men kou	1
+营盘村	ying pan cun	1
+营盘沟	ying pan gou	1
+营盘梁	ying pan liang	1
+营山县	ying shan xian	1
+营山县公安局	ying shan xian gong an ju	1
+营山县交通局	ying shan xian jiao tong ju	1
+营山县民政局	ying shan xian min zheng ju	1
+营山县人民医院	ying shan xian ren min yi yuan	1
+营山县人事局	ying shan xian ren shi ju	1
+营山县政府	ying shan xian zheng fu	1
+营山站	ying shan zhan	1
+潆溪	ying xi	1
+潆兴北街	ying xing bei jie	1
+潆兴北街口	ying xing bei jie kou	1
+潆兴西街口	ying xing xi jie kou	1
+英雄村	ying xiong cun	1
+永安村	yong an cun	1
+永安沟	yong an gou	1
+永安寨	yong an zhai	1
+永安镇	yong an zhen	1
+永定村	yong ding cun	1
+永定镇	yong ding zhen	1
+永丰村	yong feng cun	1
+永丰乡	yong feng xiang	1
+永福庵	yong fu an	1
+永福庵村	yong fu an cun	1
+勇敢村	yong gan cun	1
+永光村	yong guang cun	1
+永光乡	yong guang xiang	1
+永和大酒店	yong he da jiu dian	1
+永红乡	yong hong xiang	1
+永久村	yong jiu cun	1
+永康桥	yong kang qiao	1
+永乐村	yong le cun	1
+永乐镇	yong le zhen	1
+永立村	yong li cun	1
+永林村	yong lin cun	1
+永林寺	yong lin si	1
+永清村	yong qing cun	1
+永庆乡	yong qing xiang	1
+永清乡	yong qing xiang	1
+涌泉	yong quan	1
+涌泉村	yong quan cun	1
+涌泉乡	yong quan xiang	1
+永荣街	yong rong jie	1
+永荣街口	yong rong jie kou	1
+永山村	yong shan cun	1
+永胜村	yong sheng cun	1
+永通桥村	yong tong qiao cun	1
+永兴村	yong xing cun	1
+永兴桥	yong xing qiao	1
+永兴寨	yong xing zhai	1
+永远村	yong yuan cun	1
+踊跃村	yong yue cun	1
+油坊坝	you fang ba	1
+油坊村	you fang cun	1
+油房村	you fang cun	1
+油坊沟	you fang gou	1
+油房沟	you fang gou	1
+油坊沟村	you fang gou cun	1
+油房沟村	you fang gou cun	1
+油坊河	you fang he	1
+油坊坡	you fang po	1
+油坊桥	you fang qiao	1
+油坊滩	you fang tan	1
+油坊湾	you fang wan	1
+油房湾	you fang wan	1
+油房湾村	you fang wan cun	1
+友合市场	you he shi chang	1
+游乐村	you le cun	1
+游龙村	you long cun	1
+友谊村	you yi cun	1
+油榨坪	you zha ping	1
+油榨湾	you zha wan	1
+邮政宾馆	you zheng bin guan	1
+油竹山	you zhu shan	1
+玉宝村	yu bao cun	1
+于陛路口	yu bi lu kou	1
+玉成村	yu cheng cun	1
+鱼池村	yu chi cun	1
+鱼池沟	yu chi gou	1
+玉带北路	yu dai bei lu	1
+玉带花园	yu dai hua yuan	1
+玉带路口	yu dai lu kou	1
+玉带明珠	yu dai ming zhu	1
+玉带南路	yu dai nan lu	1
+玉带南路口	yu dai nan lu kou	1
+玉带桥	yu dai qiao	1
+玉带苑	yu dai yuan	1
+玉带中路	yu dai zhong lu	1
+玉带中路口	yu dai zhong lu kou	1
+玉帝庙	yu di miao	1
+玉顶村	yu ding cun	1
+誉峰小区	yu feng xiao qu	1
+玉桂苑	yu gui yuan	1
+宇豪酒店	yu hao jiu dian	1
+御河村	yu he cun	1
+玉河沟	yu he gou	1
+玉华庙村	yu hua miao cun	1
+裕华乡	yu hua xiang	1
+玉皇村	yu huang cun	1
+玉皇宫	yu huang gong	1
+玉皇沟	yu huang gou	1
+玉皇观	yu huang guan	1
+玉皇观村	yu huang guan cun	1
+玉皇岭	yu huang ling	1
+玉皇岭村	yu huang ling cun	1
+玉皇庙	yu huang miao	1
+玉皇庙村	yu huang miao cun	1
+玉皇寺	yu huang si	1
+余家坝	yu jia ba	1
+余家坝村	yu jia ba cun	1
+于家沟	yu jia gou	1
+余家沟	yu jia gou	1
+喻家沟	yu jia gou	1
+玉家沟	yu jia gou	1
+余家河	yu jia he	1
+余家户	yu jia hu	1
+余家坡	yu jia po	1
+喻家桥	yu jia qiao	1
+于家湾	yu jia wan	1
+余家弯	yu jia wan	1
+余家湾	yu jia wan	1
+喻家乡	yu jia xiang	1
+鱼箭滩村	yu jian tan cun	1
+玉兰村	yu lan cun	1
+与狼共舞	yu lang gong wu	1
+玉龙村	yu long cun	1
+玉龙桥	yu long qiao	1
+玉龙山	yu long shan	1
+玉龙山村	yu long shan cun	1
+鱼龙乡	yu long xiang	1
+玉龙小区	yu long xiao qu	1
+裕民村	yu min cun	1
+玉明村	yu ming cun	1
+裕农乡	yu nong xiang	1
+玉屏村	yu ping cun	1
+玉屏公园	yu ping gong yuan	1
+玉屏山	yu ping shan	1
+玉桥村	yu qiao cun	1
+玉清村	yu qing cun	1
+玉泉村	yu quan cun	1
+玉泉寺	yu quan si	1
+玉山村	yu shan cun	1
+玉山沟	yu shan gou	1
+玉山寺	yu shan si	1
+御史乡	yu shi xiang	1
+玉台场	yu tai chang	1
+玉台村	yu tai cun	1
+雨台山	yu tai shan	1
+雨台山村	yu tai shan cun	1
+玉台镇	yu tai zhen	1
+玉堂村	yu tang cun	1
+鱼塘沟	yu tang gou	1
+禹王庙	yu wang miao	1
+禹王庙村	yu wang miao cun	1
+渔溪坝	yu xi ba	1
+渔溪乡	yu xi xiang	1
+玉仙宫	yu xian gong	1
+玉星村	yu xing cun	1
+育英路	yu ying lu	1
+玉镇乡	yu zhen xiang	1
+元坝村	yuan ba cun	1
+园坝子村	yuan ba zi cun	1
+园柏树	yuan bai shu	1
+园柏树村	yuan bai shu cun	1
+元包	yuan bao	1
+园包包	yuan bao bao	1
+圆包村	yuan bao cun	1
+元宝街	yuan bao jie	1
+元宝街口	yuan bao jie kou	1
+元宝山	yuan bao shan	1
+圆包山	yuan bao shan	1
+圆宝山	yuan bao shan	1
+元宝山村	yuan bao shan cun	1
+园包子	yuan bao zi	1
+袁家坝	yuan jia ba	1
+袁家坝村	yuan jia ba cun	1
+袁家堡	yuan jia bao	1
+袁家村	yuan jia cun	1
+袁家房	yuan jia fang	1
+袁家沟	yuan jia gou	1
+袁家沟村	yuan jia gou cun	1
+袁家河	yuan jia he	1
+袁家梁	yuan jia liang	1
+袁家庙	yuan jia miao	1
+袁家庙村	yuan jia miao cun	1
+袁家坪	yuan jia ping	1
+袁家桥村	yuan jia qiao cun	1
+袁家台	yuan jia tai	1
+袁家湾	yuan jia wan	1
+袁家岩	yuan jia yan	1
+袁家院子	yuan jia yuan zi	1
+袁家寨	yuan jia zhai	1
+袁家嘴	yuan jia zui	1
+元井	yuan jing	1
+元井村	yuan jing cun	1
+远景村	yuan jing cun	1
+圆觉村	yuan jue cun	1
+园门洞	yuan men dong	1
+元庙	yuan miao	1
+元庙村	yuan miao cun	1
+源泉小区	yuan quan xiao qu	1
+元山村	yuan shan cun	1
+园山顶	yuan shan ding	1
+元山寺	yuan shan si	1
+元山乡	yuan shan xiang	1
+圆通村	yuan tong cun	1
+鸳鸯村	yuan yang cun	1
+远征村	yuan zheng cun	1
+缘之源	yuan zhi yuan	1
+园子坪	yuan zi ping	1
+院子墙	yuan zi qiang	1
+院子岩	yuan zi yan	1
+月宝山	yue bao shan	1
+月儿弯	yue er wan	1
+岳家坝	yue jia ba	1
+岳家沟	yue jia gou	1
+岳家沟村	yue jia gou cun	1
+岳家咀	yue jia ju	1
+岳家坪	yue jia ping	1
+岳家山	yue jia shan	1
+岳家山村	yue jia shan cun	1
+跃进村	yue jin cun	1
+悦来村	yue lai cun	1
+月亮阁	yue liang ge	1
+月亮湾小区	yue liang wan xiao qu	1
+跃龙村	yue long cun	1
+跃龙山	yue long shan	1
+岳坪村	yue ping cun	1
+岳王洞	yue wang dong	1
+岳王庙	yue wang miao	1
+月形村	yue xing cun	1
+月星村	yue xing cun	1
+月形山	yue xing shan	1
+悦中乡	yue zhong xiang	1
+云安村	yun an cun	1
+云顶山	yun ding shan	1
+云丰村	yun feng cun	1
+云盖山	yun gai shan	1
+云华村	yun hua cun	1
+云华山	yun hua shan	1
+云盘梁	yun pan liang	1
+云台村	yun tai cun	1
+云台山	yun tai shan	1
+云台乡	yun tai xiang	1
+云雾村	yun wu cun	1
+云雾山	yun wu shan	1
+云阳村	yun yang cun	1
+枣碧乡	zao bi xiang	1
+枣儿乡	zao er xiang	1
+枣儿垭	zao er ya	1
+皂角村	zao jiao cun	1
+皂角树村	zao jiao shu cun	1
+皂角湾	zao jiao wan	1
+皂角乡	zao jiao xiang	1
+皂角垭	zao jiao ya	1
+灶王庙	zao wang miao	1
+枣子沟	zao zi gou	1
+枣子坡	zao zi po	1
+枣子树	zao zi shu	1
+枣子湾	zao zi wan	1
+增产乡	zeng chan xiang	1
+曾家坝	zeng jia ba	1
+曾家坝村	zeng jia ba cun	1
+曾家沟	zeng jia gou	1
+曾家沟村	zeng jia gou cun	1
+曾家梁	zeng jia liang	1
+曾家院子	zeng jia yuan zi	1
+曾家寨	zeng jia zhai	1
+榨房沟	zha fang gou	1
+榨房沟村	zha fang gou cun	1
+寨包梁	zhai bao liang	1
+斋公山	zhai gong shan	1
+寨沟	zhai gou	1
+翟家沟	zhai jia gou	1
+寨门村	zhai men cun	1
+寨坡村	zhai po cun	1
+寨山	zhai shan	1
+寨山村	zhai shan cun	1
+寨山坪	zhai shan ping	1
+寨崖	zhai ya	1
+寨岩	zhai yan	1
+寨子村	zhai zi cun	1
+寨子沟	zhai zi gou	1
+寨子沟村	zhai zi gou cun	1
+寨子坡	zhai zi po	1
+寨子山	zhai zi shan	1
+寨子岩	zhai zi yan	1
+战斗村	zhan dou cun	1
+斩龙垭	zhan long ya	1
+斩龙垭村	zhan long ya cun	1
+毡帽山	zhan mao shan	1
+占山乡	zhan shan xiang	1
+长包	zhang bao	1
+张村沟	zhang cun gou	1
+张拱桥	zhang gong qiao	1
+张公桥村	zhang gong qiao cun	1
+张公镇	zhang gong zhen	1
+张家庵村	zhang jia an cun	1
+张家坝	zhang jia ba	1
+张家坝村	zhang jia ba cun	1
+张家塝	zhang jia bang	1
+张家扁	zhang jia bian	1
+张家边	zhang jia bian	1
+张家祠堂	zhang jia ci tang	1
+张家大院	zhang jia da yuan	1
+张家店	zhang jia dian	1
+张家店村	zhang jia dian cun	1
+张家盖	zhang jia gai	1
+张家沟	zhang jia gou	1
+张家沟村	zhang jia gou cun	1
+张家河	zhang jia he	1
+张家河坝	zhang jia he ba	1
+张家河村	zhang jia he cun	1
+张家户	zhang jia hu	1
+张家井	zhang jia jing	1
+张家咀	zhang jia ju	1
+张家咀村	zhang jia ju cun	1
+张家口	zhang jia kou	1
+张家梁	zhang jia liang	1
+张家庙	zhang jia miao	1
+张家庙村	zhang jia miao cun	1
+张家坪	zhang jia ping	1
+张家坪村	zhang jia ping cun	1
+张家坡	zhang jia po	1
+张家桥	zhang jia qiao	1
+张家桥村	zhang jia qiao cun	1
+张家山	zhang jia shan	1
+张家山村	zhang jia shan cun	1
+张家滩	zhang jia tan	1
+张家塆	zhang jia wan	1
+张家弯	zhang jia wan	1
+张家湾	zhang jia wan	1
+张家湾村	zhang jia wan cun	1
+张家溪	zhang jia xi	1
+张家垭	zhang jia ya	1
+张家垭口	zhang jia ya kou	1
+张家岩	zhang jia yan	1
+张家院	zhang jia yuan	1
+张家院子	zhang jia yuan zi	1
+张口石	zhang kou shi	1
+张澜纪念馆	zhang lan ji nian guan	1
+樟木村	zhang mu cun	1
+樟树村	zhang shu cun	1
+樟树坡	zhang shu po	1
+张湾村	zhang wan cun	1
+张爷庙	zhang ye miao	1
+张仲景医院	zhang zhong jing yi yuan	1
+长子山	zhang zi shan	1
+赵河沟	zhao he gou	1
+赵洪村	zhao hong cun	1
+赵家坝	zhao jia ba	1
+赵家坝村	zhao jia ba cun	1
+赵家祠	zhao jia ci	1
+赵家大院	zhao jia da yuan	1
+赵家店	zhao jia dian	1
+赵家沟	zhao jia gou	1
+赵家沟村	zhao jia gou cun	1
+赵家河	zhao jia he	1
+赵家角	zhao jia jiao	1
+赵家街	zhao jia jie	1
+赵家咀	zhao jia ju	1
+赵家梁	zhao jia liang	1
+赵家庙	zhao jia miao	1
+赵家庙村	zhao jia miao cun	1
+赵家坡	zhao jia po	1
+赵家山	zhao jia shan	1
+赵家山村	zhao jia shan cun	1
+赵家弯	zhao jia wan	1
+赵家湾	zhao jia wan	1
+赵家湾村	zhao jia wan cun	1
+赵家窝	zhao jia wo	1
+赵家垭	zhao jia ya	1
+赵家崖	zhao jia ya	1
+赵家堰	zhao jia yan	1
+赵家岩	zhao jia yan	1
+赵家营	zhao jia ying	1
+赵家嘴	zhao jia zui	1
+赵王庙	zhao wang miao	1
+朝阳庵	zhao yang an	1
+朝阳村	zhao yang cun	1
+朝阳洞	zhao yang dong	1
+朝阳旅馆	zhao yang lv guan	1
+朝阳桥	zhao yang qiao	1
+赵子河	zhao zi he	1
+镇江东路一段	zhen jiang dong lu yi duan	1
+真如寺	zhen ru si	1
+镇泰大酒店	zhen tai da jiu dian	1
+镇泰路	zhen tai lu	1
+镇泰路口	zhen tai lu kou	1
+真武村	zhen wu cun	1
+真武殿	zhen wu dian	1
+真武宫村	zhen wu gong cun	1
+真武庙村	zhen wu miao cun	1
+珍珠村	zhen zhu cun	1
+正大花园	zheng da hua yuan	1
+政府花园	zheng fu hua yuan	1
+正沟	zheng gou	1
+争光村	zheng guang cun	1
+郑家坝	zheng jia ba	1
+郑家坝村	zheng jia ba cun	1
+郑家沟	zheng jia gou	1
+郑家沟村	zheng jia gou cun	1
+郑家河	zheng jia he	1
+郑家咀	zheng jia ju	1
+郑家梁	zheng jia liang	1
+郑家庙	zheng jia miao	1
+郑家庙村	zheng jia miao cun	1
+郑家坪	zheng jia ping	1
+郑家山	zheng jia shan	1
+郑家湾	zheng jia wan	1
+郑家湾村	zheng jia wan cun	1
+郑家垭村	zheng jia ya cun	1
+郑家营	zheng jia ying	1
+郑家寨村	zheng jia zhai cun	1
+正教寺	zheng jiao si	1
+正觉寺	zheng jue si	1
+正阳路	zheng yang lu	1
+正阳路口	zheng yang lu kou	1
+正源镇	zheng yuan zhen	1
+织布厂	zhi bu chang	1
+纸厂坝	zhi chang ba	1
+纸厂沟	zhi chang gou	1
+纸厂湾	zhi chang wan	1
+智达路	zhi da lu	1
+致富村	zhi fu cun	1
+指挥村	zhi hui cun	1
+指路碑村	zhi lu bei cun	1
+芝麻沟	zhi ma gou	1
+指南村	zhi nan cun	1
+治平村	zhi ping cun	1
+治平寺	zhi ping si	1
+治平乡	zhi ping xiang	1
+志强村	zhi qiang cun	1
+直属村	zhi shu cun	1
+蜘蛛坡	zhi zhu po	1
+栀子村	zhi zi cun	1
+中坝	zhong ba	1
+中坝村	zhong ba cun	1
+中坝乡	zhong ba xiang	1
+中峰村	zhong feng cun	1
+中沟	zhong gou	1
+中沟头	zhong gou tou	1
+中观音	zhong guan yin	1
+中国燃油	zhong guo ran you	1
+中行文化路支行	zhong hang wen hua lu zhi hang	1
+中和场	zhong he chang	1
+中合村	zhong he cun	1
+中和村	zhong he cun	1
+中和寨	zhong he zhai	1
+中华村	zhong hua cun	1
+中华观村	zhong hua guan cun	1
+中华乡	zhong hua xiang	1
+中家	zhong jia	1
+钟家坝	zhong jia ba	1
+钟家沟	zhong jia gou	1
+钟家梁	zhong jia liang	1
+钟家桥村	zhong jia qiao cun	1
+钟家湾	zhong jia wan	1
+中间沟	zhong jian gou	1
+钟咀	zhong ju	1
+中梁村	zhong liang cun	1
+中岭村	zhong ling cun	1
+中岭山	zhong ling shan	1
+中岭乡	zhong ling xiang	1
+肿瘤医院	zhong liu yi yuan	1
+钟鸣村	zhong ming cun	1
+中南乡	zhong nan xiang	1
+钟坪	zhong ping	1
+钟山	zhong shan	1
+中山包	zhong shan bao	1
+钟山村	zhong shan cun	1
+中山坪	zhong shan ping	1
+中台村	zhong tai cun	1
+中台山	zhong tai shan	1
+中堂村	zhong tang cun	1
+中弯	zhong wan	1
+中心村	zhong xin cun	1
+中心乡	zhong xin xiang	1
+中心医院	zhong xin yi yuan	1
+中心寨	zhong xin zhai	1
+忠义山	zhong yi shan	1
+中原村	zhong yuan cun	1
+中元贯村	zhong yuan guan cun	1
+中寨子	zhong zhai zi	1
+中嘴村	zhong zui cun	1
+粥大妈	zhou da ma	1
+周河镇	zhou he zhen	1
+周家坝	zhou jia ba	1
+周家坝村	zhou jia ba cun	1
+周家店村	zhou jia dian cun	1
+周家沟	zhou jia gou	1
+周家沟村	zhou jia gou cun	1
+周家河	zhou jia he	1
+周家河村	zhou jia he cun	1
+周家咀	zhou jia ju	1
+周家梁	zhou jia liang	1
+周家庙	zhou jia miao	1
+周家坪	zhou jia ping	1
+周家坡	zhou jia po	1
+周家桥村	zhou jia qiao cun	1
+周家山	zhou jia shan	1
+周家塆	zhou jia wan	1
+周家弯	zhou jia wan	1
+周家湾	zhou jia wan	1
+周口镇	zhou kou zhen	1
+洲艳服饰	zhou yan fu shi	1
+驻春路	zhu chun lu	1
+猪儿石	zhu er shi	1
+诸葛寺	zhu ge si	1
+朱家坝	zhu jia ba	1
+朱家壁	zhu jia bi	1
+朱家沟	zhu jia gou	1
+祝家沟	zhu jia gou	1
+朱家户	zhu jia hu	1
+朱家街	zhu jia jie	1
+朱家咀	zhu jia ju	1
+朱家梁	zhu jia liang	1
+朱家庙	zhu jia miao	1
+朱家坪	zhu jia ping	1
+朱家坡	zhu jia po	1
+朱家山	zhu jia shan	1
+朱家滩	zhu jia tan	1
+朱家塆	zhu jia wan	1
+朱家弯	zhu jia wan	1
+朱家湾	zhu jia wan	1
+诸家乡	zhu jia xiang	1
+朱家垭口	zhu jia ya kou	1
+朱家寨	zhu jia zhai	1
+竹林村	zhu lin cun	1
+竹林桥	zhu lin qiao	1
+竹林寺村	zhu lin si cun	1
+竹林湾	zhu lin wan	1
+竹林湾村	zhu lin wan cun	1
+猪山	zhu shan	1
+竹山观村	zhu shan guan cun	1
+竹溪村	zhu xi cun	1
+住友小区	zhu you xiao qu	1
+朱镇乡	zhu zhen xiang	1
+竹子顶	zhu zi ding	1
+转湾塘	zhuan wan tang	1
+庄房沟	zhuang fang gou	1
+庄家湾	zhuang jia wan	1
+状元村	zhuang yuan cun	1
+庄子坝	zhuang zi ba	1
+庄子村	zhuang zi cun	1
+桩子村	zhuang zi cun	1
+庄子沟	zhuang zi gou	1
+庄子沟村	zhuang zi gou cun	1
+庄子坪	zhuang zi ping	1
+庄子湾	zhuang zi wan	1
+紫府路	zi fu lu	1
+紫府路口	zi fu lu kou	1
+紫府路中段	zi fu lu zhong duan	1
+子沟村	zi gou cun	1
+紫金山	zi jin shan	1
+紫荆村	zi jing cun	1
+紫荆沟	zi jing gou	1
+紫荆桥	zi jing qiao	1
+字库	zi ku	1
+字库村	zi ku cun	1
+自力村	zi li cun	1
+子龙村	zi long cun	1
+自生村	zi sheng cun	1
+自生桥	zi sheng qiao	1
+梓橦村	zi tong cun	1
+梓潼村	zi tong cun	1
+梓橦庙	zi tong miao	1
+梓潼庙	zi tong miao	1
+梓童庙	zi tong miao	1
+梓童山	zi tong shan	1
+紫岩乡	zi yan xiang	1
+子游寺	zi you si	1
+棕坝	zong ba	1
+邹家沟	zou jia gou	1
+邹家河	zou jia he	1
+邹家坡	zou jia po	1
+邹家湾	zou jia wan	1
+走马村	zou ma cun	1
+走马梁	zou ma liang	1
+走马梁村	zou ma liang cun	1
+走马岭	zou ma ling	1
+走马岭村	zou ma ling cun	1
+走马乡	zou ma xiang	1
+祖师庙	zu shi miao	1
+左岸枫景	zuo an feng jing	1
+酢房	zuo fang	1
+作坊沟	zuo fang gou	1
+作坊湾	zuo fang wan	1
+左家坝	zuo jia ba	1
+左家村	zuo jia cun	1
+左家沟	zuo jia gou	1
+左家湾	zuo jia wan	1

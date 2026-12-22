@@ -13,7 +13,7 @@ BRANCH="my-skin-sync"
 RIME_DIR="${HOME}/.local/share/fcitx5/rime"
 OVERLAY_DIR="${HOME}/.local/share/fcitx5/rime-my"
 THEMES_DIR="${HOME}/.local/share/fcitx5/themes"
-MY_DICTS=(custom_dict_1 custom_dict_2 custom_dict_3 custom_dict_4 local_extra)
+MY_DICTS=(custom_dict_1 custom_dict_2 custom_dict_3 custom_dict_4 custom_dict_5 local_extra local_extra_2)
 
 say() { printf '\n==> %s\n' "$*"; }
 die() { printf '\n[ERROR] %s\n' "$*" >&2; exit 1; }

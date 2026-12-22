@@ -40,7 +40,7 @@ irm https://raw.githubusercontent.com/zongolia/rime-auto-deploy/my-skin-sync/one
 
 ### 个人扩展层包含
 
-- `cn_dicts/custom_dict_1.dict.yaml` ~ `custom_dict_4.dict.yaml`（4 个自定义分类词库）
-- `cn_dicts/local_extra.dict.yaml`（本地补充词库）
+- `cn_dicts/custom_dict_1.dict.yaml` ~ `custom_dict_5.dict.yaml`（5 个自定义分类词库）
+- `cn_dicts/local_extra.dict.yaml`、`cn_dicts/local_extra_2.dict.yaml`（本地补充词库）
 - `my-skins/themes/`（主题皮肤，Linux）
 - `custom/*.yaml`、`my-skins/rime/custom_phrase.txt`（自定义配置与固定词条）
